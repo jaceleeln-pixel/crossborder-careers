@@ -1,0 +1,2512 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#0A66C2" />
+<title>CrossBorder Careers · 中韩跨境求职雷达</title>
+<meta name="description" content="面向在韩外国留学生的中韩求职与实习监控门户：D-2/D-10 签证合规、AI 匹配度排序、三语检索。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { brand: { DEFAULT: '#0A66C2', dark: '#0857A6', light: '#EAF2FB' } },
+        fontFamily: { sans: ['Inter', 'Noto Sans SC', 'Noto Sans KR', 'system-ui', 'sans-serif'] }
+      }
+    }
+  };
+</script>
+<style>
+  [v-cloak] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body { background: #F3F4F6; }
+  ::selection { background: #DCEBFB; }
+
+  .card {
+    background: #fff;
+    border: 1px solid #E5E7EB;
+    border-radius: 14px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, .05);
+  }
+  .card-hover { transition: box-shadow .18s ease, border-color .18s ease, transform .18s ease; }
+  .card-hover:hover {
+    box-shadow: 0 10px 28px -14px rgba(10, 102, 194, .35);
+    border-color: #BFDBFE;
+    transform: translateY(-1px);
+  }
+
+  .chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 12px; border-radius: 9999px;
+    border: 1px solid #E5E7EB; background: #fff;
+    font-size: 12.5px; line-height: 1.3; color: #334155;
+    cursor: pointer; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .chip:hover { border-color: #93C5FD; color: #0A66C2; background: #F8FBFF; }
+  .chip-on { background: #EAF2FB !important; border-color: #0A66C2 !important; color: #0A66C2 !important; font-weight: 600; }
+  .chip-xs { padding: 4px 9px; font-size: 11.5px; }
+
+  .tag {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 3px 8px; border-radius: 9999px;
+    border: 1px solid transparent; font-size: 11px; font-weight: 500;
+    line-height: 1.4; white-space: nowrap;
+  }
+  .tag-neutral { background: #F8FAFC; border-color: #E2E8F0; color: #475569; }
+  .source-chip {
+    display: inline-flex; align-items: center;
+    padding: 1px 6px; border-radius: 5px;
+    background: #F1F5F9; color: #64748B;
+    border: 1px solid #E2E8F0;
+    font-size: 9.5px; font-weight: 600; letter-spacing: .02em;
+    white-space: nowrap;
+  }
+
+  .field-label {
+    font-size: 10.5px; font-weight: 600; letter-spacing: .05em;
+    text-transform: uppercase; color: #94A3B8;
+  }
+  .sec-title { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 600; color: #0F172A; margin-bottom: 9px; }
+  .sec-title::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: #0A66C2; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border-radius: 10px; font-size: 12.5px; font-weight: 600;
+    padding: 9px 14px; transition: all .15s ease; cursor: pointer;
+  }
+  .btn-primary { background: #0A66C2; color: #fff; box-shadow: 0 1px 2px rgba(10, 102, 194, .3); }
+  .btn-primary:hover { background: #0857A6; box-shadow: 0 6px 16px -6px rgba(10, 102, 194, .5); }
+  .btn-ghost { background: #fff; border: 1px solid #E2E8F0; color: #334155; }
+  .btn-ghost:hover { background: #F8FAFC; border-color: #CBD5E1; }
+
+  .breathing { animation: breathe 1.6s ease-in-out infinite; }
+  @keyframes breathe {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: .35; transform: scale(.65); }
+  }
+  .ping-slow { animation: ping-slow 2.2s cubic-bezier(0, 0, .2, 1) infinite; }
+  @keyframes ping-slow {
+    0% { transform: scale(1); opacity: .55; }
+    70%, 100% { transform: scale(1.75); opacity: 0; }
+  }
+
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+  .toast-enter-active, .toast-leave-active { transition: opacity .2s ease, transform .2s ease; }
+  .toast-enter-from, .toast-leave-to { opacity: 0; transform: translate(-50%, 8px); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .breathing, .ping-slow { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body class="font-sans text-slate-900 antialiased">
+<div id="app" v-cloak>
+
+  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2.5 min-w-0" @click.prevent="scrollTop">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#0A66C2] to-[#0E4F96] text-white grid place-items-center font-bold text-[13px] shadow-sm shrink-0">CB</span>
+        <span class="leading-tight min-w-0">
+          <span class="block font-semibold text-[15px] tracking-tight text-slate-900 truncate">{{ t('brand') }}</span>
+          <span class="block text-[11px] text-slate-500 truncate">{{ t('tagline') }}</span>
+        </span>
+      </a>
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <span class="hidden md:inline-flex items-center gap-1.5 text-[10.5px] font-semibold tracking-wider text-slate-400 uppercase">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>LIVE
+        </span>
+        <div class="bg-slate-100 p-1 rounded-full flex items-center">
+          <button v-for="l in langs" :key="l.code" @click="setLang(l.code)"
+            :class="lang === l.code ? 'bg-white text-[#0A66C2] shadow-sm' : 'text-slate-500 hover:text-slate-800'"
+            class="px-2.5 sm:px-3 py-1.5 rounded-full text-[12px] font-medium transition-colors">
+            <span class="sm:hidden">{{ l.short }}</span>
+            <span class="hidden sm:inline">{{ l.label }}</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <template v-if="!activeJob">
+  <div class="max-w-6xl mx-auto px-4 pt-5">
+    <div class="card relative overflow-hidden px-4 sm:px-5 py-3.5 flex items-center gap-3 border-[#D6E6F5] bg-gradient-to-r from-[#EAF3FB] via-white to-[#F7FAFD]">
+      <div class="relative w-9 h-9 shrink-0 grid place-items-center rounded-full bg-[#0A66C2]/10 text-[#0A66C2]">
+        <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.5" /><line x1="12" y1="12" x2="19.4" y2="6.6" />
+        </svg>
+        <span class="absolute inset-0 rounded-full border border-[#0A66C2]/30 ping-slow"></span>
+      </div>
+      <div class="min-w-0 flex-1">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="text-[10.5px] font-semibold text-[#0A66C2] uppercase tracking-[.12em]">{{ t('radarLabel') }}</span>
+          <span class="inline-flex items-center gap-1 rounded-full bg-white border border-[#D6E6F5] px-2 py-0.5 text-[10px] font-medium text-slate-600">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>{{ tmpl('radarCount', liveCount) }}
+          </span>
+        </div>
+        <p class="text-[12.5px] sm:text-[13px] text-slate-600 mt-0.5 leading-snug">{{ monitorStatusText }}</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="max-w-6xl mx-auto px-4 pt-6">
+    <h1 class="text-[21px] sm:text-[27px] font-bold tracking-tight text-slate-900 leading-tight">{{ t('heroTitle') }}</h1>
+    <p class="mt-1.5 text-[12.5px] sm:text-[13.5px] text-slate-500">{{ t('heroSub') }}</p>
+
+    <div class="mt-4 relative">
+      <svg class="w-[18px] h-[18px] absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="11" cy="11" r="7" /><line x1="16.2" y1="16.2" x2="21" y2="21" />
+      </svg>
+      <input v-model="filters.q" type="search" :placeholder="t('searchPlaceholder')" :aria-label="t('searchPlaceholder')"
+        class="w-full h-12 sm:h-[52px] pl-11 pr-11 rounded-xl border border-slate-200 bg-white shadow-sm text-[13.5px] focus:outline-none focus:ring-2 focus:ring-[#0A66C2]/20 focus:border-[#0A66C2] transition placeholder:text-slate-400" />
+      <button v-if="filters.q" @click="filters.q = ''" :aria-label="t('clearSearch')"
+        class="absolute right-3 top-1/2 -translate-y-1/2 w-7 h-7 grid place-items-center rounded-full text-slate-400 hover:bg-slate-100 hover:text-slate-600 transition">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18" /><line x1="18" y1="6" x2="6" y2="18" /></svg>
+      </button>
+    </div>
+
+    <div class="mt-3 flex items-start gap-2">
+      <span class="text-[10.5px] font-semibold text-slate-400 mt-2 shrink-0 uppercase tracking-[.1em]">{{ t('scenariosLabel') }}</span>
+      <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1">
+        <button v-for="s in scenarioList" :key="s.key" @click="toggleScenario(s.key)"
+          :class="activeScenario === s.key ? 'chip-on' : ''" class="chip">
+          {{ t(s.label) }}
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 py-6 grid lg:grid-cols-[288px_minmax(0,1fr)] gap-6 items-start">
+    <aside class="space-y-3 lg:sticky lg:top-20" :class="mobileFiltersOpen ? 'block' : 'hidden lg:block'">
+
+      <div class="card p-4">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="w-8 h-8 rounded-lg bg-[#0A66C2]/10 text-[#0A66C2] grid place-items-center shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 4.6 4.6 1.9-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z" /><path d="M18.5 15.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z" />
+              </svg>
+            </span>
+            <div class="min-w-0">
+              <p class="text-[13px] font-semibold text-slate-800 truncate">{{ t('profileTitle') }}</p>
+              <p class="text-[10.5px] text-slate-400 truncate">{{ t('profileSub') }}</p>
+            </div>
+          </div>
+          <button @click="profileOpen = !profileOpen" class="w-7 h-7 grid place-items-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-600 transition shrink-0" :aria-expanded="profileOpen">
+            <svg class="w-4 h-4 transition-transform" :class="profileOpen ? 'rotate-180' : ''" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9" /></svg>
+          </button>
+        </div>
+
+        <div v-show="profileOpen" class="mt-4 space-y-3.5">
+          <div>
+            <p class="field-label">{{ t('profileVisa') }}</p>
+            <div class="flex gap-1.5 mt-1.5 flex-wrap">
+              <button v-for="v in ['D-2', 'D-10 / E-7']" :key="v" @click="setPref('visa', v === 'D-2' ? 'D-2' : 'D-10')"
+                :class="(v === 'D-2') === (prefs.visa === 'D-2') ? 'chip-on' : ''" class="chip chip-xs">{{ v }}</button>
+            </div>
+          </div>
+          <div>
+            <p class="field-label">{{ t('profileTopik') }}</p>
+            <div class="flex flex-wrap gap-1.5 mt-1.5">
+              <button v-for="lvl in ['2', '3', '4', '5', '6']" :key="lvl" @click="setPref('topik', lvl)"
+                :class="prefs.topik === lvl ? 'chip-on' : ''" class="chip chip-xs">TOPIK {{ lvl }}</button>
+            </div>
+          </div>
+          <div>
+            <p class="field-label">{{ t('profileFn') }}</p>
+            <div class="flex flex-wrap gap-1.5 mt-1.5">
+              <button v-for="f in functionOptions" :key="f" @click="togglePrefFn(f)"
+                :class="prefs.functions.includes(f) ? 'chip-on' : ''" class="chip chip-xs">{{ t('function.' + f) }}</button>
+            </div>
+          </div>
+          <div>
+            <p class="field-label">{{ t('profileBg') }}</p>
+            <div class="flex flex-wrap gap-1.5 mt-1.5">
+              <button v-for="b in bgOptions" :key="b" @click="togglePrefBg(b)"
+                :class="prefs.background.includes(b) ? 'chip-on' : ''" class="chip chip-xs">{{ t('bg.' + b) }}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card p-4">
+        <div class="flex items-center justify-between mb-3">
+          <p class="text-[13px] font-semibold text-slate-800">{{ t('filtersTitle') }}</p>
+          <button @click="resetFilters" class="text-[11.5px] font-medium text-[#0A66C2] hover:underline flex items-center gap-1 shrink-0" :title="t('resetHint')">
+            <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7" /><polyline points="3 4 3 10 9 10" /></svg>
+            {{ t('reset') }}
+          </button>
+        </div>
+        <div class="space-y-4">
+          <div v-for="g in filterGroups" :key="g.key">
+            <p class="field-label">{{ t(g.title) }}</p>
+            <div class="flex flex-wrap gap-1.5 mt-1.5">
+              <button v-for="opt in g.options" :key="opt" @click="setFilter(g.key, opt)"
+                :class="filters[g.key] === opt ? 'chip-on' : ''" class="chip chip-xs">{{ t(g.prefix + opt) }}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+
+    <section class="min-w-0">
+      <div v-if="dataMode === 'live'" class="mb-3 flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-2.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span>
+        <span class="text-[11.5px] font-medium text-emerald-800">{{ tmpl('liveDataNotice', jobs.length) }}</span>
+        <span class="text-[10.5px] text-emerald-700/70 truncate">{{ liveSources.join(' · ') }}</span>
+      </div>
+      <div v-else-if="fallbackUsed" class="mb-3 flex items-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-amber-500 shrink-0"></span>
+        <span class="text-[11.5px] font-medium text-amber-800">{{ t('demoFallbackNotice') }}</span>
+      </div>
+
+      <div class="card p-1.5 flex items-center gap-1 overflow-x-auto no-scrollbar mb-4">
+        <button v-for="m in marketOptions" :key="m" @click="setFilter('market', m)"
+          :class="filters.market === m ? 'bg-[#0A66C2] text-white shadow-sm' : 'text-slate-600 hover:bg-slate-50'"
+          class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-[12px] font-medium whitespace-nowrap transition-colors">
+          {{ t('market.' + m) }}
+          <span v-if="marketCount(m)" :class="filters.market === m ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-500'"
+            class="text-[10px] font-semibold px-1.5 py-0.5 rounded-full">{{ marketCount(m) }}</span>
+        </button>
+      </div>
+
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <p class="text-[12.5px] text-slate-500">
+          <span class="font-semibold text-slate-900">{{ tmpl('resultsLine', filteredJobs.length) }}</span>
+          <span class="mx-1 text-slate-300">·</span>{{ t('sortedBy') }}
+        </p>
+        <button @click="mobileFiltersOpen = !mobileFiltersOpen" class="lg:hidden chip chip-xs shrink-0">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6" /><line x1="7" y1="12" x2="17" y2="12" /><line x1="10" y1="18" x2="14" y2="18" /></svg>
+          {{ t('filterBtn') }}
+        </button>
+      </div>
+
+      <div class="space-y-3">
+        <article v-for="job in filteredJobs" :key="job.id" @click="openJob(job)"
+          class="card card-hover p-4 sm:p-5 cursor-pointer group">
+          <div class="flex gap-3 sm:gap-4">
+            <div class="shrink-0 w-11 h-11 sm:w-12 sm:h-12 rounded-xl grid place-items-center font-bold text-[12px] tracking-tight shadow-sm"
+              :style="{ background: job.logoBg, color: job.logoFg || '#fff' }">{{ job.logo }}</div>
+
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span class="text-[12.5px] font-medium text-slate-600">{{ L(job.company) }}</span>
+                <span :class="badgeClass(job.badge)" class="text-[10.5px] font-medium px-2 py-0.5 rounded-md border">{{ t('badge.' + job.badge) }}</span>
+                <span v-if="job.isDemo" class="text-[9px] font-bold tracking-[.12em] px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 border border-slate-200" :title="t('demoBadgeHint')">{{ t('demoBadge') }}</span>
+                <span v-if="job.isHarvested" class="source-chip">{{ job.sourceName }}</span>
+                <span class="sm:hidden text-[10.5px] font-semibold px-1.5 py-0.5 rounded-md bg-slate-100" :style="{ color: scoreColor(job) }">{{ scoreOf(job).total }}%</span>
+              </div>
+
+              <h3 class="mt-1 text-[15px] sm:text-[16.5px] font-semibold text-slate-900 group-hover:text-[#0A66C2] transition-colors leading-snug pr-1">{{ L(job.title) }}</h3>
+
+              <div class="mt-1.5 flex items-center gap-1 text-[11.5px] text-slate-500 min-w-0">
+                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                <span class="truncate">{{ L(job.location) }}<template v-if="L(job.district)"> · {{ L(job.district) }}</template></span>
+              </div>
+
+              <div class="mt-3 flex flex-wrap gap-1.5">
+                <span :class="visaChipClass(job.visa)" class="tag">{{ t('vtag.' + job.visa) }}</span>
+                <span class="tag tag-neutral">
+                  <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2" /><line x1="16" y1="3" x2="16" y2="7" /><line x1="8" y1="3" x2="8" y2="7" /><line x1="3" y1="11" x2="21" y2="11" /></svg>
+                  {{ t('dtag.' + job.period) }}
+                </span>
+                <span v-if="job.jobType === 'intern'" :class="typeChipClass(job.type)" class="tag">{{ t('dtag.' + job.type) }}</span>
+                <span v-else :class="jobTypeChipClass(job.jobType)" class="tag">{{ t('jobtype.' + job.jobType) }}</span>
+                <span class="tag tag-neutral">
+                  <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3.6 9h16.8M3.6 15h16.8M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z" /></svg>
+                  {{ t('dtag.' + job.language) }}
+                </span>
+              </div>
+
+              <div class="mt-3.5 flex items-center justify-between gap-3 flex-wrap">
+                <span :class="deadlineClass(job)" class="inline-flex items-center gap-1.5 text-[11.5px] font-medium px-2 py-1 rounded-lg border">
+                  <span v-if="daysLeft(job) <= 10" class="w-1.5 h-1.5 rounded-full bg-current breathing"></span>
+                  {{ deadlineText(job) }}
+                </span>
+
+                <div class="flex items-center gap-1.5">
+                  <button @click.stop="toggleBookmark(job.id)"
+                    :class="bookmarks.includes(job.id) ? 'text-[#0A66C2] bg-[#EAF2FB] border-blue-200' : 'text-slate-500 border-slate-200 hover:bg-slate-50'"
+                    class="inline-flex items-center gap-1 text-[11.5px] font-medium px-2.5 py-1.5 rounded-lg border transition-colors">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" :fill="bookmarks.includes(job.id) ? 'currentColor' : 'none'" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z" /></svg>
+                    <span class="hidden sm:inline">{{ bookmarks.includes(job.id) ? t('bookmarked') : t('bookmark') }}</span>
+                  </button>
+                  <button @click.stop="toggleApplied(job.id)"
+                    :class="applied.includes(job.id) ? 'text-emerald-700 bg-emerald-50 border-emerald-200' : 'text-slate-500 border-slate-200 hover:bg-slate-50'"
+                    class="inline-flex items-center gap-1 text-[11.5px] font-medium px-2.5 py-1.5 rounded-lg border transition-colors">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span class="hidden sm:inline">{{ applied.includes(job.id) ? t('appliedState') : t('markApplied') }}</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="shrink-0 hidden sm:flex flex-col items-center gap-1 pt-0.5">
+              <div class="relative w-[52px] h-[52px]">
+                <svg viewBox="0 0 36 36" class="w-[52px] h-[52px] -rotate-90">
+                  <circle cx="18" cy="18" r="15.5" fill="none" stroke="#EEF2F7" stroke-width="2.6" />
+                  <circle cx="18" cy="18" r="15.5" fill="none" :stroke="scoreColor(job)" stroke-width="2.6"
+                    stroke-linecap="round" :stroke-dasharray="ringDash(job)" />
+                </svg>
+                <div class="absolute inset-0 grid place-items-center">
+                  <span class="text-[13px] font-bold" :style="{ color: scoreColor(job) }">{{ scoreOf(job).total }}</span>
+                </div>
+              </div>
+              <span class="text-[9.5px] text-slate-400 font-medium">{{ t('matchLabel') }}</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div v-if="!filteredJobs.length" class="card px-6 py-12 text-center">
+        <div class="w-12 h-12 mx-auto rounded-full bg-slate-100 grid place-items-center text-slate-400">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><line x1="16.2" y1="16.2" x2="21" y2="21" /></svg>
+        </div>
+        <p class="mt-3 text-[14px] font-semibold text-slate-700">{{ t('emptyTitle') }}</p>
+        <p class="mt-1 text-[12.5px] text-slate-500">{{ t('emptySub') }}</p>
+        <button class="btn btn-primary mt-4" @click="resetFilters">{{ t('reset') }}</button>
+      </div>
+    </section>
+  </main>
+
+  </template>
+
+<main v-if="activeJob" class="max-w-6xl mx-auto px-4 py-6">
+    <button @click="closeJob" class="inline-flex items-center gap-1.5 text-[12.5px] font-medium text-slate-500 hover:text-[#0A66C2] transition-colors mb-4">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="12 19 5 12 12 5" /></svg>
+      {{ t('backToList') }}
+    </button>
+
+    <div class="card overflow-hidden">
+      <div class="px-5 sm:px-6 py-5 sm:py-6 border-b border-slate-200 bg-gradient-to-br from-white via-white to-[#F5F9FD]">
+        <div class="flex gap-4">
+          <div class="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-xl grid place-items-center font-bold text-[13px] sm:text-[15px] tracking-tight shadow-sm"
+            :style="{ background: activeJob.logoBg, color: activeJob.logoFg || '#fff' }">{{ activeJob.logo }}</div>
+          <div class="min-w-0 flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-[12.5px] font-medium text-slate-600">{{ L(activeJob.company) }}</span>
+              <span :class="badgeClass(activeJob.badge)" class="text-[10.5px] font-medium px-2 py-0.5 rounded-md border">{{ t('badge.' + activeJob.badge) }}</span>
+              <span v-if="activeJob.isDemo" class="text-[9.5px] font-bold tracking-[.14em] px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 border border-slate-200" :title="t('demoBadgeHint')">{{ t('demoBadge') }}</span>
+              <span v-if="activeJob.isHarvested" class="source-chip">{{ activeJob.sourceName }}</span>
+            </div>
+            <h1 class="mt-1.5 text-[19px] sm:text-[24px] font-bold tracking-tight text-slate-900 leading-snug">{{ L(activeJob.title) }}</h1>
+            <div class="mt-1.5 flex items-center gap-1 text-[12px] text-slate-500 min-w-0">
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0z" /><circle cx="12" cy="10" r="2.5" /></svg>
+              <span class="truncate">{{ L(activeJob.location) }}<template v-if="L(activeJob.district)"> · {{ L(activeJob.district) }}</template></span>
+            </div>
+            <div class="mt-3 flex flex-wrap gap-1.5">
+              <span :class="visaChipClass(activeJob.visa)" class="tag">{{ t('vtag.' + activeJob.visa) }}</span>
+              <span class="tag tag-neutral">{{ t('dtag.' + activeJob.period) }}</span>
+              <span v-if="activeJob.jobType === 'intern'" :class="typeChipClass(activeJob.type)" class="tag">{{ t('dtag.' + activeJob.type) }}</span>
+              <span v-else :class="jobTypeChipClass(activeJob.jobType)" class="tag">{{ t('jobtype.' + activeJob.jobType) }}</span>
+              <span class="tag tag-neutral">{{ t('dtag.' + activeJob.language) }}</span>
+            </div>
+            <div class="mt-4 flex flex-wrap items-center gap-2">
+              <span :class="deadlineClass(activeJob)" class="inline-flex items-center gap-1.5 text-[11.5px] font-medium px-2 py-1 rounded-lg border">
+                <span v-if="daysLeft(activeJob) <= 10" class="w-1.5 h-1.5 rounded-full bg-current breathing"></span>
+                {{ deadlineText(activeJob) }}
+              </span>
+              <button @click="toggleBookmark(activeJob.id)"
+                :class="bookmarks.includes(activeJob.id) ? 'text-[#0A66C2] bg-[#EAF2FB] border-blue-200' : 'text-slate-500 border-slate-200 hover:bg-slate-50'"
+                class="inline-flex items-center gap-1 text-[11.5px] font-medium px-2.5 py-1.5 rounded-lg border transition-colors">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" :fill="bookmarks.includes(activeJob.id) ? 'currentColor' : 'none'" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z" /></svg>
+                {{ bookmarks.includes(activeJob.id) ? t('bookmarked') : t('bookmark') }}
+              </button>
+              <button @click="toggleApplied(activeJob.id)"
+                :class="applied.includes(activeJob.id) ? 'text-emerald-700 bg-emerald-50 border-emerald-200' : 'text-slate-500 border-slate-200 hover:bg-slate-50'"
+                class="inline-flex items-center gap-1 text-[11.5px] font-medium px-2.5 py-1.5 rounded-lg border transition-colors">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                {{ applied.includes(activeJob.id) ? t('appliedState') : t('markApplied') }}
+              </button>
+            </div>
+          </div>
+          <div class="hidden sm:flex flex-col items-center gap-1 shrink-0">
+            <div class="relative w-[64px] h-[64px]">
+              <svg viewBox="0 0 36 36" class="w-[64px] h-[64px] -rotate-90">
+                <circle cx="18" cy="18" r="15.5" fill="none" stroke="#EEF2F7" stroke-width="2.6" />
+                <circle cx="18" cy="18" r="15.5" fill="none" :stroke="scoreColor(activeJob)" stroke-width="2.6"
+                  stroke-linecap="round" :stroke-dasharray="ringDash(activeJob)" />
+              </svg>
+              <div class="absolute inset-0 grid place-items-center">
+                <span class="text-[16px] font-bold" :style="{ color: scoreColor(activeJob) }">{{ scoreOf(activeJob).total }}</span>
+              </div>
+            </div>
+            <span class="text-[10px] text-slate-400 font-medium">{{ t('matchLabel') }}</span>
+          </div>
+        </div>
+      </div>
+
+      <div v-if="activeJob.isDemo || !activeJob.applyUrl" class="px-5 sm:px-6 py-3.5 bg-amber-50 border-b border-amber-100 flex items-start gap-2.5">
+        <svg class="w-4 h-4 text-amber-500 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" /><line x1="12" y1="9" x2="12" y2="13" /><line x1="12" y1="17" x2="12.01" y2="17" /></svg>
+        <div class="min-w-0">
+          <p class="text-[12px] font-semibold text-amber-800">{{ t('demoNoticeTitle') }}</p>
+          <p class="text-[11.5px] text-amber-700 mt-0.5 leading-relaxed">{{ t('demoNoticeBody') }}</p>
+        </div>
+      </div>
+
+      <div class="p-5 sm:p-6 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-7 items-start">
+        <div class="min-w-0 space-y-7">
+          <section>
+            <p class="sec-title">{{ t('applyEntryTitle') }}</p>
+            <div class="grid sm:grid-cols-2 gap-2.5">
+              <div class="rounded-xl border border-slate-200 bg-slate-50/50 p-3.5">
+                <a v-if="activeJob.applyUrl" :href="activeJob.applyUrl" target="_blank" rel="noopener noreferrer" class="btn btn-primary w-full">
+                  {{ t('applyToPosting') }}
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /><polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" /></svg>
+                </a>
+                <div v-else class="rounded-lg border border-dashed border-amber-300 bg-amber-50 px-3 py-2.5 text-center text-[11.5px] font-medium text-amber-700">
+                  {{ t('noApplyUrl') }}
+                </div>
+                <p class="mt-2 text-[10.5px] text-slate-400 leading-snug">{{ t('applyToPostingHint') }}</p>
+              </div>
+              <div class="rounded-xl border border-slate-200 bg-white p-3.5">
+                <a :href="activeJob.careerHomeUrl" target="_blank" rel="noopener noreferrer" class="btn btn-ghost w-full">
+                  {{ t('careerHome') }}
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /><polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" /></svg>
+                </a>
+                <p class="mt-2 text-[10.5px] text-slate-400 leading-snug">{{ t('careerHomeHint') }}</p>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <p class="sec-title">{{ t('detailOverview') }}</p>
+            <p class="text-[12.5px] leading-relaxed text-slate-600">{{ L(activeJob.summary) }}</p>
+          </section>
+
+          <section>
+            <p class="sec-title">{{ t('jdTitle') }}</p>
+            <p class="text-[12.5px] leading-relaxed text-slate-600">{{ jdOf(activeJob).intro }}</p>
+            <template v-if="jdOf(activeJob).responsibilities.length">
+              <h3 class="mt-4 mb-1.5 text-[12px] font-semibold text-slate-800">{{ t('jdResponsibilities') }}</h3>
+              <ul class="space-y-1.5">
+                <li v-for="(x, i) in jdOf(activeJob).responsibilities" :key="i" class="flex gap-2 text-[12.5px] leading-relaxed text-slate-600">
+                  <span class="mt-[7px] w-1 h-1 rounded-full bg-[#0A66C2] shrink-0"></span><span>{{ x }}</span>
+                </li>
+              </ul>
+            </template>
+            <template v-if="jdOf(activeJob).requirements.length">
+              <h3 class="mt-4 mb-1.5 text-[12px] font-semibold text-slate-800">{{ t('jdRequirements') }}</h3>
+              <ul class="space-y-1.5">
+                <li v-for="(x, i) in jdOf(activeJob).requirements" :key="i" class="flex gap-2 text-[12.5px] leading-relaxed text-slate-600">
+                  <span class="mt-[7px] w-1 h-1 rounded-full bg-slate-400 shrink-0"></span><span>{{ x }}</span>
+                </li>
+              </ul>
+            </template>
+            <template v-if="jdOf(activeJob).preferred && jdOf(activeJob).preferred.length">
+              <h3 class="mt-4 mb-1.5 text-[12px] font-semibold text-slate-800">{{ t('jdPreferred') }}</h3>
+              <ul class="space-y-1.5">
+                <li v-for="(x, i) in jdOf(activeJob).preferred" :key="i" class="flex gap-2 text-[12.5px] leading-relaxed text-slate-600">
+                  <span class="mt-[7px] w-1 h-1 rounded-full bg-emerald-400 shrink-0"></span><span>{{ x }}</span>
+                </li>
+              </ul>
+            </template>
+          </section>
+
+          <section>
+            <p class="sec-title">{{ t('noticeTitle') }}</p>
+            <div class="rounded-xl border border-slate-200 overflow-hidden">
+              <div v-for="row in noticeRows(activeJob)" :key="row.key"
+                class="grid grid-cols-[96px_minmax(0,1fr)] sm:grid-cols-[130px_minmax(0,1fr)] gap-3 px-3.5 py-2.5 border-b border-slate-100 last:border-b-0">
+                <span class="text-[11px] font-medium text-slate-400">{{ t('notice.' + row.key) }}</span>
+                <span class="text-[12px] text-slate-700 leading-relaxed">{{ row.value }}</span>
+              </div>
+            </div>
+            <p v-if="jdOf(activeJob).noticeNote" class="mt-2 text-[10.5px] text-slate-400 leading-relaxed">{{ jdOf(activeJob).noticeNote }}</p>
+          </section>
+
+          <section v-if="L(activeJob.applicationPath).length">
+            <p class="sec-title">{{ t('applicationPathTitle') }}</p>
+            <ol class="space-y-2.5">
+              <li v-for="(step, i) in L(activeJob.applicationPath)" :key="i" class="flex gap-3">
+                <span class="w-6 h-6 rounded-full bg-[#EAF2FB] text-[#0A66C2] text-[11px] font-bold grid place-items-center shrink-0">{{ i + 1 }}</span>
+                <span class="text-[12.5px] text-slate-700 leading-relaxed pt-0.5">{{ step }}</span>
+              </li>
+            </ol>
+          </section>
+        </div>
+
+        <aside class="space-y-4 lg:sticky lg:top-20">
+          <section v-if="activeJob.isHarvested" class="rounded-xl border border-amber-200 bg-amber-50 p-4">
+            <p class="text-[11.5px] leading-relaxed text-amber-800">{{ t('liveInsightNote') }}</p>
+          </section>
+
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+            <div class="flex items-center justify-between">
+              <p class="text-[12.5px] font-semibold text-slate-800 flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-[#0A66C2]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6 4.6 1.9-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z" /></svg>
+                {{ t('drawerMatch') }}
+              </p>
+              <span class="text-[20px] font-bold leading-none" :style="{ color: scoreColor(activeJob) }">
+                {{ scoreOf(activeJob).total }}<span class="text-[10px] text-slate-400 font-medium">/100</span>
+              </span>
+            </div>
+            <div class="mt-3 space-y-2.5">
+              <div v-for="b in breakdown(activeJob)" :key="b.key">
+                <div class="flex items-center justify-between text-[10.5px]">
+                  <span class="text-slate-600 font-medium">{{ t(b.label) }}</span>
+                  <span class="text-slate-400">{{ b.value }}/{{ b.max }}</span>
+                </div>
+                <div class="mt-1 h-1.5 rounded-full bg-slate-200 overflow-hidden">
+                  <div class="h-full rounded-full transition-all duration-500" :style="{ width: (b.value / b.max * 100) + '%', background: scoreColor(activeJob) }"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <section class="rounded-xl border border-slate-200 bg-white p-4">
+            <p class="sec-title">{{ t('keyFacts') }}</p>
+            <dl class="space-y-2">
+              <div v-for="f in facts(activeJob)" :key="f.label" class="flex items-start justify-between gap-3">
+                <dt class="text-[10.5px] text-slate-400 shrink-0">{{ f.label }}</dt>
+                <dd class="text-[11px] font-medium text-slate-700 text-right leading-snug">{{ f.value }}</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section v-if="!activeJob.isHarvested" class="rounded-xl border border-slate-200 bg-white p-4">
+            <p class="sec-title">{{ t('drawerAlumni') }}</p>
+            <div class="flex items-center gap-3">
+              <div class="rounded-lg bg-[#EAF2FB] border border-blue-100 px-3 py-2 text-center shrink-0">
+                <p class="text-[18px] font-bold text-[#0A66C2] leading-tight">{{ activeJob.alumni.foreign }}%</p>
+                <p class="text-[9.5px] text-slate-500 leading-tight mt-0.5">{{ t('foreignRatio') }}</p>
+              </div>
+              <div class="min-w-0">
+                <p class="text-[10px] text-slate-400">{{ t('workLanguage') }}</p>
+                <p class="text-[11.5px] font-medium text-slate-700 mt-0.5 leading-snug">{{ L(activeJob.alumni.lang) }}</p>
+              </div>
+            </div>
+            <p class="mt-2.5 text-[11px] leading-relaxed text-slate-500">{{ L(activeJob.alumni.culture) }}</p>
+          </section>
+
+          <section v-if="L(activeJob.skills).length" class="rounded-xl border border-slate-200 bg-white p-4">
+            <p class="sec-title">{{ t('drawerSkills') }}</p>
+            <ol class="space-y-2">
+              <li v-for="(s, i) in L(activeJob.skills)" :key="i" class="flex gap-2.5 items-start">
+                <span class="w-5 h-5 rounded-full bg-[#0A66C2]/10 text-[#0A66C2] text-[10px] font-bold grid place-items-center shrink-0 mt-0.5">{{ i + 1 }}</span>
+                <span class="text-[11.5px] text-slate-700 leading-relaxed">{{ s }}</span>
+              </li>
+            </ol>
+            <p class="mt-2 text-[10px] text-slate-400">{{ t('aiNote') }}</p>
+          </section>
+
+          <section v-if="L(activeJob.pitch)" class="rounded-xl border border-blue-100 bg-gradient-to-br from-[#F4F9FE] to-white p-4">
+            <p class="sec-title">{{ t('drawerPitch') }}</p>
+            <p class="text-[11.5px] leading-relaxed text-slate-700">{{ L(activeJob.pitch) }}</p>
+          </section>
+
+          <section v-if="L(activeJob.checklist).length" class="rounded-xl border border-slate-200 bg-white p-4">
+            <p class="sec-title">{{ t('drawerChecklist') }}</p>
+            <ul class="space-y-0.5">
+              <li v-for="(item, i) in L(activeJob.checklist)" :key="i">
+                <label class="flex items-start gap-2.5 px-1 py-1.5 rounded-lg hover:bg-slate-50 cursor-pointer">
+                  <input type="checkbox" class="mt-0.5 w-3.5 h-3.5 shrink-0 rounded border-slate-300" style="accent-color:#0A66C2"
+                    :checked="isChecked(activeJob.id, i)" @change="toggleCheck(activeJob.id, i)" />
+                  <span class="text-[11.5px] leading-relaxed transition-colors"
+                    :class="isChecked(activeJob.id, i) ? 'text-slate-400 line-through' : 'text-slate-700'">{{ item }}</span>
+                </label>
+              </li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </div>
+
+    <p v-if="activeJob.isDemo" class="mt-4 text-center text-[10.5px] text-slate-400">{{ t('detailFooterNote') }}</p>
+  </main>
+
+  <transition name="toast">
+    <div v-if="toast.show" class="fixed left-1/2 -translate-x-1/2 bottom-6 z-[60] bg-slate-900 text-white text-[12.5px] px-4 py-2.5 rounded-full shadow-xl whitespace-nowrap max-w-[90vw] truncate">{{ toast.msg }}</div>
+  </transition>
+
+  <footer class="max-w-6xl mx-auto px-4 pb-10 pt-2 text-center text-[10.5px] text-slate-400 leading-relaxed">
+    {{ t('footer') }}
+  </footer>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+<script>
+const RELATED = {
+  marketing: ['sales', 'design', 'pm'],
+  supply: ['sales', 'pm', 'tech'],
+  sales: ['marketing', 'supply', 'pm'],
+  tech: ['pm', 'supply'],
+  pm: ['tech', 'sales', 'marketing'],
+  finance: ['pm', 'supply'],
+  design: ['marketing'],
+  hr: ['pm', 'sales']
+};
+
+const I18N = {
+  zh: {
+    brand: 'CrossBorder Careers',
+    tagline: '中韩跨境求职雷达',
+    radarLabel: '招聘季雷达',
+    radarText: '2026-27 冬季实习窗口开放中 · 2027 首尔暑期实习预计 3 月中旬启动',
+    monitorStatus: '上次扫描：{last} | 下次自动扫描：3 天后 | 最新扫描新增 {n} 个岗位',
+    radarCount: '{n} 个在招窗口',
+    heroTitle: '为在韩留学生而生的求职雷达',
+    heroSub: 'D-2 / D-10 签证合规筛查 · 中韩岗位双轨混排 · AI 匹配度实时排序',
+    searchPlaceholder: '输入中文 / 한국어 / English 检索岗位、企业或商圈…',
+    clearSearch: '清空搜索',
+    scenariosLabel: '快捷场景',
+    'sc.summer27': '2027 暑期',
+    'sc.seoulOffice': '外企首尔 Office',
+    'sc.globalTrack': '留学生专场',
+    'sc.chinaReturnee': '中国海归专区',
+    'sc.remote': '远程可实习',
+    'sc.noKorean': '不限韩语',
+    filtersTitle: '多维筛选',
+    reset: '重置筛选',
+    resetHint: '恢复默认偏好',
+    marketTitle: '目标市场',
+    'market.all': '全部',
+    'market.seoul': '韩国首尔圈',
+    'market.china': '中国海归专区',
+    'market.remote': '远程可实习',
+    industryTitle: '行业赛道',
+    'industry.all': '全部',
+    'industry.fmcg': '消费品与美妆',
+    'industry.logistics': '国际物流与海运',
+    'industry.tech': '互联网与电商',
+    'industry.auto': '智能汽车与出行',
+    'industry.semi': '半导体与硬件',
+    'industry.pharma': '生物医药与大健康',
+    'industry.finance': '金融与银行',
+    'industry.food': '食品饮料',
+    'industry.consulting': '专业咨询与服务',
+    functionTitle: '专业职能',
+    'function.all': '全部',
+    'function.marketing': '市场营销与公关',
+    'function.supply': '供应链与物流',
+    'function.sales': '国际业务与销售',
+    'function.tech': '软件与算法',
+    'function.pm': '项目管理与战略',
+    'function.finance': '金融与财会',
+    'function.design': '创意设计与本地化',
+    'function.hr': '人力与法务',
+    periodTitle: '实习时段',
+    'period.all': '全部',
+    'period.winter': '2026-27 寒假',
+    'period.summer': '2027 暑期',
+    'period.anytime': '全年滚动',
+    typeTitle: '实习性质',
+    'type.all': '全部',
+    'type.experience': '体验型',
+    'type.convert': '转正型',
+    visaTitle: '签证合规',
+    'visa.all': '全部',
+    'visa.L1': 'L1 专属通道',
+    'visa.L2': 'L2 结构性友好',
+    'visa.L3': 'L3 条件匹配',
+    'visa.L4': 'L4 硬性排斥',
+    langTitle: '语言门槛',
+    'lang.all': '全部',
+    'lang.en': '英语办公',
+    'lang.ko3': 'TOPIK 3+',
+    'lang.ko5': 'TOPIK 5+',
+    profileTitle: '我的档案',
+    profileSub: '实时影响 AI 匹配度',
+    profileVisa: '签证类型',
+    profileTopik: '韩语水平',
+    profileFn: '意向职能',
+    profileBg: '背景经历',
+    bgTitle: '背景经历',
+    'bg.business': '商科 / 市场',
+    'bg.tech': '理工 / 数据',
+    'bg.logistics': '物流 / 贸易',
+    'bg.design': '设计 / 传媒',
+    resultsLine: '{n} 个在招窗口',
+    sortedBy: '实习优先 · 按 AI 匹配度降序',
+    jobTypeTitle: '岗位类型',
+    'jobtype.all': '全部',
+    'jobtype.intern': '实习',
+    'jobtype.contract': '合同制',
+    'jobtype.full-time': '全职',
+    'jobtype.unknown': '未知',
+    filterBtn: '筛选条件',
+    emptyTitle: '暂无符合条件的岗位',
+    emptySub: '试着放宽筛选条件，或一键恢复默认偏好',
+    matchLabel: '匹配度',
+    bookmark: '收藏',
+    bookmarked: '已收藏',
+    markApplied: '标为已投',
+    appliedState: '已投递',
+    deadlinePrefix: '截止',
+    daysUnit: '天后截止',
+    todayDeadline: '今日截止',
+    expired: '已截止',
+    'badge.fortune': '🏆 财富500强外企',
+    'badge.chaebol': '🏢 韩国Top5财阀',
+    'badge.unicorn': '🦄 跨境出海独角兽',
+    'badge.leader': '🏭 行业龙头',
+    'vtag.L1': 'L1 留学生专属',
+    'vtag.L2': 'L2 结构性友好',
+    'vtag.L3': 'L3 需高阶韩语',
+    'vtag.L4': 'L4 硬性排斥',
+    'dtag.experience': '体验型',
+    'dtag.convert': '转正型',
+    'dtag.winter': '2026-27 寒假',
+    'dtag.summer': '2027 暑期',
+    'dtag.anytime': '全年滚动',
+    'dtag.en': '英语办公',
+    'dtag.ko3': 'TOPIK 3+',
+    'dtag.ko5': 'TOPIK 5+',
+    drawerOverview: '岗位概览',
+    drawerAlumni: '往年录用画像',
+    drawerSkills: 'AI 核心考核点',
+    drawerPitch: '留学生自荐策略',
+    drawerChecklist: '投递物料清单',
+    drawerOfficial: '韩国官方分支直达',
+    drawerApply: '前往官方投递',
+    drawerMatch: 'AI 匹配度拆解',
+    drawerLocation: '地点',
+    drawerPeriod: '时段',
+    drawerType: '性质',
+    drawerVisa: '签证',
+    drawerLanguage: '语言',
+    drawerDeadline: '截止时间',
+    foreignRatio: '留学生占比',
+    workLanguage: '工作语言',
+    cultureNote: '组织文化建议',
+    aiNote: '基于往年录用数据与岗位要求的 AI 提炼',
+    toastSaved: '已加入收藏',
+    toastUnsaved: '已取消收藏',
+    toastApplied: '已标记为已投递',
+    toastUnapplied: '已取消投递标记',
+    toastReset: '已恢复默认偏好：全部在招 · 按匹配度排序',
+    close: '关闭',
+    backToList: '返回岗位列表',
+    demoBadge: 'DEMO',
+    demoBadgeHint: '演示数据 · 暂无官方岗位链接',
+    demoNoticeTitle: '演示岗位 · 暂无官方招聘公告',
+    demoNoticeBody: '当前为产品演示数据，尚未生成官方岗位深度链接。以下 JD 与雇佣公告为示例内容；请以公司招聘主页的最新公告为准，并按「申请流程」自行检索与投递。',
+    applyEntryTitle: '申请入口',
+    applyToPosting: '前往岗位申请页',
+    applyToPostingHint: '直达该岗位的官方投递页面（如有）',
+    careerHome: '查看公司招聘主页',
+    careerHomeHint: '进入企业官方招聘入口，按岗位关键词检索',
+    noApplyUrl: '暂无官方岗位申请页',
+    keyFacts: '关键信息',
+    detailOverview: '岗位概览',
+    jdTitle: '完整 JD（岗位说明）',
+    jdResponsibilities: '岗位职责',
+    jdRequirements: '任职要求',
+    jdPreferred: '加分项',
+    noticeTitle: '雇佣公告（채용공고）',
+    'notice.period': '招募期限',
+    'notice.hours': '工作形态',
+    'notice.stipend': '实习津贴',
+    'notice.visa': '签证要求',
+    'notice.conversion': '转正条件',
+    applicationPathTitle: '申请流程',
+    detailFooterNote: '本页面为演示内容，JD 与雇佣公告文本仅供展示，最终以企业官方发布为准。',
+    'badge.live': '🌐 实时抓取',
+    liveDataNotice: '已载入 {n} 条实时岗位',
+    demoFallbackNotice: '实时数据暂不可用，正在展示演示岗位',
+    liveInsightNote: '该岗位来自公开渠道实时抓取，暂无往年录用画像与 AI 自荐策略；JD 与雇佣公告以原文为准。',
+    drawerPosted: '发布时间',
+    rollingDeadline: '常年开放',
+    'notice.location': '工作地点',
+    'industry.other': '其他行业',
+    'function.other': '其他职能',
+    footer: '演示数据，请以企业官方招聘页面为准 · 签证政策以韩国法务部最新公告为准'
+  },
+  ko: {
+    brand: 'CrossBorder Careers',
+    tagline: '한중 커리어 레이더',
+    radarLabel: '채용 시즌 레이더',
+    radarText: '2026-27 겨울 인턴십 모집 중 · 2027 서울 여름 인턴십은 3월 중순 개시 예정',
+    monitorStatus: '마지막 스캔: {last} | 다음 자동 스캔: 3일 후 | 최신 스캔 신규 공고 {n}건',
+    radarCount: '{n}개 모집 중',
+    heroTitle: '한국 유학생을 위한 커리어 레이더',
+    heroSub: 'D-2 / D-10 비자 적합성 검증 · 한중 듀얼 트랙 · AI 매칭 점수 실시간 정렬',
+    searchPlaceholder: '중국어 / 한국어 / English로 직무·기업·상권 검색…',
+    clearSearch: '검색어 지우기',
+    scenariosLabel: '빠른 시나리오',
+    'sc.summer27': '2027 여름',
+    'sc.seoulOffice': '외국계 서울 오피스',
+    'sc.globalTrack': '유학생 전용',
+    'sc.chinaReturnee': '중국 귀국 트랙',
+    'sc.remote': '원격 인턴',
+    'sc.noKorean': '한국어 무관',
+    filtersTitle: '다차원 필터',
+    reset: '필터 초기화',
+    resetHint: '기본 선호로 복원',
+    marketTitle: '목표 시장',
+    'market.all': '전체',
+    'market.seoul': '서울권',
+    'market.china': '중국 귀국 트랙',
+    'market.remote': '원격 인턴',
+    industryTitle: '산업군',
+    'industry.all': '전체',
+    'industry.fmcg': '소비재·뷰티',
+    'industry.logistics': '국제물류·해운',
+    'industry.tech': '인터넷·이커머스',
+    'industry.auto': '스마트 모빌리티',
+    'industry.semi': '반도체·하드웨어',
+    'industry.pharma': '바이오·헬스케어',
+    'industry.finance': '금융·은행',
+    'industry.food': '식음료',
+    'industry.consulting': '컨설팅·전문서비스',
+    functionTitle: '직무',
+    'function.all': '전체',
+    'function.marketing': '마케팅·PR',
+    'function.supply': '공급망·물류',
+    'function.sales': '글로벌 영업·BD',
+    'function.tech': '소프트웨어·알고리즘',
+    'function.pm': 'PM·경영전략',
+    'function.finance': '금융·회계',
+    'function.design': '디자인·로컬라이제이션',
+    'function.hr': '인사·법무',
+    periodTitle: '인턴 시기',
+    'period.all': '전체',
+    'period.winter': '2026-27 겨울',
+    'period.summer': '2027 여름',
+    'period.anytime': '상시',
+    typeTitle: '인턴 유형',
+    'type.all': '전체',
+    'type.experience': '체험형',
+    'type.convert': '채용연계형',
+    visaTitle: '비자 적합성',
+    'visa.all': '전체',
+    'visa.L1': 'L1 유학생 전용',
+    'visa.L2': 'L2 구조적 우호',
+    'visa.L3': 'L3 조건부 적합',
+    'visa.L4': 'L4 지원 불가',
+    langTitle: '언어 요건',
+    'lang.all': '전체',
+    'lang.en': '영어 업무',
+    'lang.ko3': 'TOPIK 3+',
+    'lang.ko5': 'TOPIK 5+',
+    profileTitle: '내 프로필',
+    profileSub: 'AI 매칭에 실시간 반영',
+    profileVisa: '비자 유형',
+    profileTopik: '한국어 수준',
+    profileFn: '관심 직무',
+    profileBg: '배경 경험',
+    bgTitle: '배경 경험',
+    'bg.business': '경상·마케팅',
+    'bg.tech': '이공·데이터',
+    'bg.logistics': '물류·무역',
+    'bg.design': '디자인·미디어',
+    resultsLine: '{n}개 모집 중 공고',
+    sortedBy: '인턴 우선 · AI 매칭 점수순',
+    jobTypeTitle: '채용 유형',
+    'jobtype.all': '전체',
+    'jobtype.intern': '인턴',
+    'jobtype.contract': '계약직',
+    'jobtype.full-time': '정규직',
+    'jobtype.unknown': '미상',
+    filterBtn: '필터',
+    emptyTitle: '조건에 맞는 공고가 없습니다',
+    emptySub: '필터를 완화하거나 기본 선호로 초기화해 보세요',
+    matchLabel: '매칭도',
+    bookmark: '저장',
+    bookmarked: '저장됨',
+    markApplied: '지원 완료 표시',
+    appliedState: '지원 완료',
+    deadlinePrefix: '마감',
+    daysUnit: '일 남음',
+    todayDeadline: '오늘 마감',
+    expired: '마감됨',
+    'badge.fortune': '🏆 포춘 500 외국계',
+    'badge.chaebol': '🏢 한국 톱5 재벌',
+    'badge.unicorn': '🦄 크로스보더 유니콘',
+    'badge.leader': '🏭 업계 리더',
+    'vtag.L1': 'L1 유학생 전용',
+    'vtag.L2': 'L2 구조적 우호',
+    'vtag.L3': 'L3 고급 한국어',
+    'vtag.L4': 'L4 지원 불가',
+    'dtag.experience': '체험형',
+    'dtag.convert': '채용연계형',
+    'dtag.winter': '2026-27 겨울',
+    'dtag.summer': '2027 여름',
+    'dtag.anytime': '상시',
+    'dtag.en': '영어 업무',
+    'dtag.ko3': 'TOPIK 3+',
+    'dtag.ko5': 'TOPIK 5+',
+    drawerOverview: '공고 개요',
+    drawerAlumni: '합격자 프로필',
+    drawerSkills: 'AI 핵심 평가 포인트',
+    drawerPitch: '유학생 자기소개 전략',
+    drawerChecklist: '지원 필수 서류',
+    drawerOfficial: '한국 법인 공식 채널',
+    drawerApply: '공식 지원하기',
+    drawerMatch: 'AI 매칭 점수 분석',
+    drawerLocation: '근무지',
+    drawerPeriod: '시기',
+    drawerType: '유형',
+    drawerVisa: '비자',
+    drawerLanguage: '언어',
+    drawerDeadline: '마감일',
+    foreignRatio: '유학생 비중',
+    workLanguage: '업무 언어',
+    cultureNote: '조직 문화 팁',
+    aiNote: '합격 데이터와 직무 요건을 바탕으로 AI가 정리했습니다',
+    toastSaved: '저장되었습니다',
+    toastUnsaved: '저장을 취소했습니다',
+    toastApplied: '지원 완료로 표시했습니다',
+    toastUnapplied: '지원 표시를 취소했습니다',
+    toastReset: '기본 선호로 복원했습니다 · 매칭 점수순',
+    close: '닫기',
+    backToList: '공고 목록으로',
+    demoBadge: 'DEMO',
+    demoBadgeHint: '데모 데이터 · 공식 공고 링크 없음',
+    demoNoticeTitle: '데모 공고 · 공식 채용 공고가 아직 없습니다',
+    demoNoticeBody: '현재는 제품 데모 데이터로, 공식 공고 딥링크가 생성되지 않았습니다. 아래 JD와 채용 공고는 예시이며, 기업 채용 홈페이지의 최신 공고를 기준으로 「지원 절차」를 따라 직접 검색·지원하세요.',
+    applyEntryTitle: '지원 경로',
+    applyToPosting: '공고 지원 페이지로 이동',
+    applyToPostingHint: '해당 공고의 공식 지원 페이지로 바로 이동합니다 (있는 경우)',
+    careerHome: '기업 채용 홈페이지 보기',
+    careerHomeHint: '기업 공식 채용 페이지에서 직무 키워드로 검색하세요',
+    noApplyUrl: '공식 공고 지원 페이지 없음',
+    keyFacts: '핵심 정보',
+    detailOverview: '공고 개요',
+    jdTitle: '전체 JD (직무기술서)',
+    jdResponsibilities: '주요 업무',
+    jdRequirements: '자격 요건',
+    jdPreferred: '우대 사항',
+    noticeTitle: '채용 공고',
+    'notice.period': '모집 기간',
+    'notice.hours': '근무 형태',
+    'notice.stipend': '인턴 수당',
+    'notice.visa': '비자 요건',
+    'notice.conversion': '전환 조건',
+    applicationPathTitle: '지원 절차',
+    detailFooterNote: '이 페이지는 데모 콘텐츠입니다. JD와 채용 공고 텍스트는 예시이며, 최종 기준은 기업 공식 공고입니다.',
+    'badge.live': '🌐 실시간 수집',
+    liveDataNotice: '실시간 공고 {n}건을 불러왔습니다',
+    demoFallbackNotice: '실시간 데이터를 불러오지 못해 데모 공고를 표시합니다',
+    liveInsightNote: '공개 채널에서 실시간 수집한 공고로, 합격자 프로필과 AI 자기소개 전략은 제공되지 않습니다. JD와 채용 공고는 원문 기준입니다.',
+    drawerPosted: '게시일',
+    rollingDeadline: '상시 모집',
+    'notice.location': '근무지',
+    'industry.other': '기타 산업',
+    'function.other': '기타 직무',
+    footer: '데모 데이터입니다. 기업 공식 채용 페이지를 기준으로 하세요 · 비자 정책은 법무부 최신 고시 기준입니다'
+  },
+  en: {
+    brand: 'CrossBorder Careers',
+    tagline: 'Korea–China Career Radar',
+    radarLabel: 'Hiring season radar',
+    radarText: 'Winter 2026–27 internship windows are open · 2027 Seoul summer internships expected to start mid-March',
+    monitorStatus: 'Last scanned: {last} | Next auto-scan: in 3 days | {n} new jobs added in latest scan',
+    radarCount: '{n} live',
+    heroTitle: 'The job radar built for international students in Korea',
+    heroSub: 'D-2 / D-10 visa compliance screening · Dual-track Korea & China roles · Real-time AI match ranking',
+    searchPlaceholder: 'Search roles, companies or districts in 中文 / 한국어 / English…',
+    clearSearch: 'Clear search',
+    scenariosLabel: 'Quick filters',
+    'sc.summer27': 'Summer 2027',
+    'sc.seoulOffice': 'Global firms in Seoul',
+    'sc.globalTrack': 'Student-only track',
+    'sc.chinaReturnee': 'China returnee',
+    'sc.remote': 'Remote-friendly',
+    'sc.noKorean': 'No Korean needed',
+    filtersTitle: 'Filters',
+    reset: 'Reset',
+    resetHint: 'Restore defaults',
+    marketTitle: 'Target market',
+    'market.all': 'All',
+    'market.seoul': 'Seoul area',
+    'market.china': 'China returnee',
+    'market.remote': 'Remote',
+    industryTitle: 'Industry',
+    'industry.all': 'All',
+    'industry.fmcg': 'FMCG & Beauty',
+    'industry.logistics': 'Logistics & Shipping',
+    'industry.tech': 'Tech & E-commerce',
+    'industry.auto': 'Auto & Mobility',
+    'industry.semi': 'Semiconductors',
+    'industry.pharma': 'Pharma & Biotech',
+    'industry.finance': 'Finance & Banking',
+    'industry.food': 'Food & Beverage',
+    'industry.consulting': 'Consulting',
+    functionTitle: 'Function',
+    'function.all': 'All',
+    'function.marketing': 'Marketing & PR',
+    'function.supply': 'Supply Chain & Logistics',
+    'function.sales': 'Global Sales & BD',
+    'function.tech': 'Software & AI',
+    'function.pm': 'PM & Strategy',
+    'function.finance': 'Finance & Accounting',
+    'function.design': 'Design & Localization',
+    'function.hr': 'HR & Legal',
+    periodTitle: 'Internship timing',
+    'period.all': 'All',
+    'period.winter': 'Winter 2026–27',
+    'period.summer': 'Summer 2027',
+    'period.anytime': 'Rolling',
+    typeTitle: 'Internship type',
+    'type.all': 'All',
+    'type.experience': 'Exploratory',
+    'type.convert': 'Conversion track',
+    visaTitle: 'Visa compliance',
+    'visa.all': 'All',
+    'visa.L1': 'L1 Student-only',
+    'visa.L2': 'L2 Friendly',
+    'visa.L3': 'L3 Conditional',
+    'visa.L4': 'L4 Excluded',
+    langTitle: 'Language requirement',
+    'lang.all': 'All',
+    'lang.en': 'English office',
+    'lang.ko3': 'TOPIK 3+',
+    'lang.ko5': 'TOPIK 5+',
+    profileTitle: 'My profile',
+    profileSub: 'Drives your AI match score',
+    profileVisa: 'Visa type',
+    profileTopik: 'Korean level',
+    profileFn: 'Target functions',
+    profileBg: 'Background',
+    bgTitle: 'Background',
+    'bg.business': 'Business / Marketing',
+    'bg.tech': 'STEM / Data',
+    'bg.logistics': 'Logistics / Trade',
+    'bg.design': 'Design / Media',
+    resultsLine: '{n} live openings',
+    sortedBy: 'Internships first · sorted by AI match',
+    jobTypeTitle: 'Job type',
+    'jobtype.all': 'All',
+    'jobtype.intern': 'Internship',
+    'jobtype.contract': 'Contract',
+    'jobtype.full-time': 'Full-time',
+    'jobtype.unknown': 'Unknown',
+    filterBtn: 'Filters',
+    emptyTitle: 'No roles match your filters',
+    emptySub: 'Try widening the filters or resetting to defaults',
+    matchLabel: 'Match',
+    bookmark: 'Save',
+    bookmarked: 'Saved',
+    markApplied: 'Mark applied',
+    appliedState: 'Applied',
+    deadlinePrefix: 'Deadline',
+    daysUnit: ' days left',
+    todayDeadline: 'Closes today',
+    expired: 'Closed',
+    'badge.fortune': '🏆 Fortune 500 global firm',
+    'badge.chaebol': '🏢 Korea Top-5 chaebol',
+    'badge.unicorn': '🦄 Cross-border unicorn',
+    'badge.leader': '🏭 Industry leader',
+    'vtag.L1': 'L1 Student-only',
+    'vtag.L2': 'L2 Structurally friendly',
+    'vtag.L3': 'L3 Advanced Korean',
+    'vtag.L4': 'L4 Excluded',
+    'dtag.experience': 'Exploratory',
+    'dtag.convert': 'Conversion track',
+    'dtag.winter': 'Winter 2026–27',
+    'dtag.summer': 'Summer 2027',
+    'dtag.anytime': 'Rolling',
+    'dtag.en': 'English office',
+    'dtag.ko3': 'TOPIK 3+',
+    'dtag.ko5': 'TOPIK 5+',
+    drawerOverview: 'Role overview',
+    drawerAlumni: 'Hiring profile',
+    drawerSkills: 'AI assessment points',
+    drawerPitch: 'Your pitch strategy',
+    drawerChecklist: 'Application checklist',
+    drawerOfficial: 'Korea branch official page',
+    drawerApply: 'Apply on official site',
+    drawerMatch: 'AI match breakdown',
+    drawerLocation: 'Location',
+    drawerPeriod: 'Timing',
+    drawerType: 'Type',
+    drawerVisa: 'Visa',
+    drawerLanguage: 'Language',
+    drawerDeadline: 'Deadline',
+    foreignRatio: 'Int’l student share',
+    workLanguage: 'Working language',
+    cultureNote: 'Culture tip',
+    aiNote: 'Distilled by AI from hiring data and role requirements',
+    toastSaved: 'Saved to your list',
+    toastUnsaved: 'Removed from saved',
+    toastApplied: 'Marked as applied',
+    toastUnapplied: 'Application mark removed',
+    toastReset: 'Defaults restored · sorted by match score',
+    close: 'Close',
+    backToList: 'Back to all roles',
+    demoBadge: 'DEMO',
+    demoBadgeHint: 'Demo data · no official posting link yet',
+    demoNoticeTitle: 'Demo role · no official posting yet',
+    demoNoticeBody: 'This is product demo data with no official job-posting deep link. The JD and hiring notice below are illustrative; always refer to the latest notice on the company careers site and follow the application steps to search and apply yourself.',
+    applyEntryTitle: 'Application entry',
+    applyToPosting: 'Go to job application page',
+    applyToPostingHint: 'Deep link to the official posting (when available)',
+    careerHome: 'View company careers site',
+    careerHomeHint: 'Open the official careers portal and search by role keyword',
+    noApplyUrl: 'No official application page yet',
+    keyFacts: 'Key facts',
+    detailOverview: 'Role overview',
+    jdTitle: 'Full job description',
+    jdResponsibilities: 'Responsibilities',
+    jdRequirements: 'Requirements',
+    jdPreferred: 'Nice to have',
+    noticeTitle: 'Hiring notice',
+    'notice.period': 'Application window',
+    'notice.hours': 'Working pattern',
+    'notice.stipend': 'Internship allowance',
+    'notice.visa': 'Visa requirement',
+    'notice.conversion': 'Conversion',
+    applicationPathTitle: 'How to apply',
+    detailFooterNote: 'Demo content. The JD and hiring notice text are illustrative; the company’s official posting prevails.',
+    'badge.live': '🌐 Live listing',
+    liveDataNotice: '{n} live roles loaded',
+    demoFallbackNotice: 'Live data unavailable — showing demo roles',
+    liveInsightNote: 'This role was harvested from a public source. Alumni profiles and AI pitch guidance are not available; the original posting prevails.',
+    drawerPosted: 'Posted',
+    rollingDeadline: 'Rolling',
+    'notice.location': 'Location',
+    'industry.other': 'Other',
+    'function.other': 'Other',
+    footer: 'Demo data — always verify on the company’s official careers page · Visa policy per the latest Korean Ministry of Justice notice'
+  }
+};
+
+const DAY = 86400000;
+const BASE_NOW = new Date();
+const deadlineIn = (n) => new Date(BASE_NOW.getTime() + n * DAY);
+
+const JOBS = [
+  {
+    id: 'pg-sno',
+    logo: 'P&G',
+    logoBg: '#003DA5',
+    badge: 'fortune',
+    company: { zh: '宝洁韩国', ko: 'P&G 코리아', en: 'P&G Korea' },
+    title: {
+      zh: '供应链 SNO 暑期实习生',
+      ko: '공급망 SNO 서머 인턴',
+      en: 'Supply Network Operations (SNO) Summer Intern'
+    },
+    location: { zh: '首尔 · 江南', ko: '서울 · 강남', en: 'Seoul · Gangnam' },
+    district: { zh: 'ASEM Tower · 驿三', ko: 'ASEM Tower · 역삼', en: 'ASEM Tower · Yeoksam' },
+    markets: ['seoul'],
+    industry: 'fmcg',
+    function: 'supply',
+    period: 'summer',
+    type: 'convert',
+    visa: 'L2',
+    language: 'en',
+    background: ['business'],
+    deadline: deadlineIn(12),
+    keywords: ['供应链', 'scm', 'supply chain', '공급망', 'sno', 'pg', '宝洁'],
+    summary: {
+      zh: '加入宝洁韩国供应链团队，负责需求预测、库存补货与新品上市物流协调，直接向 SNO 品类经理汇报。实习生将参与真实的电商大促备货项目，输出可量化的补货模型。',
+      ko: 'P&G 코리아 공급망 팀에서 수요 예측, 재고 보충, 신제품 출시 물류 조율을 담당합니다. SNO 카테고리 매니저에게 직접 보고하며, 이커머스 성수기 재고 프로젝트에 참여해 정량적 보충 모델을 도출합니다.',
+      en: 'Join P&G Korea supply network operations to own demand forecasting, replenishment and new-launch logistics, reporting to an SNO category manager. You will run a live e-commerce peak-stocking project and deliver a quantified replenishment model.'
+    },
+    alumni: {
+      foreign: 18,
+      lang: { zh: '英语 70% · 韩语 30%', ko: '영어 70% · 한국어 30%', en: 'English 70% · Korean 30%' },
+      culture: {
+        zh: '矩阵式全球化组织，会议以英文为主；鼓励主动提出数据驱动的方案，节奏快，需强时间管理。',
+        ko: '매트릭스형 글로벌 조직으로 회의는 주로 영어로 진행됩니다. 데이터 기반 제안을 적극 장려하며 업무 속도가 빠릅니다.',
+        en: 'A global matrix organization where meetings run in English. Data-driven proposals are encouraged; the pace is fast and time management matters.'
+      }
+    },
+    skills: {
+      zh: ['需求预测与补货建模（Excel / Power BI）', '供应链核心指标：OTIF、库存周转、缺货率', '跨部门英文沟通与项目推进'],
+      ko: ['수요 예측·재고 보충 모델링 (Excel / Power BI)', '공급망 핵심 지표: OTIF, 재고 회전율, 결품률', '부서 간 영어 커뮤니케이션과 프로젝트 추진'],
+      en: ['Demand forecasting & replenishment modeling (Excel / Power BI)', 'Core supply-chain KPIs: OTIF, inventory turns, out-of-stock rate', 'Cross-functional English communication and project drive']
+    },
+    pitch: {
+      zh: '用中国「双11」大促的备货节奏对比韩国市场，提出本地化补货建议；用一段课程或实习项目证明你能用数据说话，而不只是执行任务。',
+      ko: '중국 광군제(쌍11) 프로모션의 재고 운영 방식과 한국 시장을 비교해 현지화된 보충 제안을 하세요. 수업이나 인턴 프로젝트로 데이터 기반 사고를 증명하면 강점이 됩니다.',
+      en: 'Contrast China’s Singles’ Day stocking rhythm with Korea’s market and propose a localized replenishment idea. Back it with a course or internship project that shows you can reason with data, not just execute.'
+    },
+    checklist: {
+      zh: ['英文简历（1 页，量化项目成果）', '英文求职信：为何选择供应链', '成绩单（GPA 前 30% 加分）', '在学证明 + 签证页复印件', '供应链分析作品（可选，1 页 PDF）'],
+      ko: ['영문 이력서 (1페이지, 성과 수치화)', '영문 커버레터: 공급망 선택 이유', '성적증명서 (상위 30% 가점)', '재학증명서 + 비자 사본', '공급망 분석 포트폴리오 (선택, 1페이지)'],
+      en: ['One-page English CV with quantified results', 'English cover letter: why supply chain', 'Transcript (top 30% is a plus)', 'Enrollment certificate + visa copy', 'Supply-chain analysis sample (optional, 1 page)']
+    },
+    link: 'https://www.pgcareers.com/kr/en'
+  },
+  {
+    id: 'loreal-mkt',
+    logo: 'LR',
+    logoBg: '#111827',
+    badge: 'fortune',
+    company: { zh: '欧莱雅韩国', ko: '로레알 코리아', en: 'L’Oréal Korea' },
+    title: {
+      zh: '品牌营销暑期实习生',
+      ko: '브랜드 마케팅 서머 인턴',
+      en: 'Brand Marketing Summer Intern'
+    },
+    location: { zh: '首尔 · 汝矣岛', ko: '서울 · 여의도', en: 'Seoul · Yeouido' },
+    district: { zh: 'Three IFC', ko: 'Three IFC', en: 'Three IFC' },
+    markets: ['seoul'],
+    industry: 'fmcg',
+    function: 'marketing',
+    period: 'summer',
+    type: 'convert',
+    visa: 'L2',
+    language: 'ko3',
+    background: ['business', 'design'],
+    deadline: deadlineIn(6),
+    keywords: ['欧莱雅', '로레알', 'loreal', 'marketing', '마케팅', 'beauty', '뷰티', '化妆品'],
+    summary: {
+      zh: '负责韩国市场品牌 Campaign 的执行与复盘，参与新品上市的社媒内容策划、消费者洞察与竞品调研，与巴黎总部及亚太团队协同。',
+      ko: '한국 시장 브랜드 캠페인 실행과 리뷰를 담당하며, 신제품 출시 SNS 콘텐츠 기획, 소비자 인사이트, 경쟁사 리서치에 참여합니다. 파리 본사 및 아태 팀과 협업합니다.',
+      en: 'Own execution and review of Korea brand campaigns, contribute to social content for new launches, consumer insight and competitor research, working with Paris HQ and APAC teams.'
+    },
+    alumni: {
+      foreign: 22,
+      lang: { zh: '英语 60% · 韩语 40%', ko: '영어 60% · 한국어 40%', en: 'English 60% · Korean 40%' },
+      culture: {
+        zh: '法式外企文化，强调创意与审美；会议双语并行，鼓励实习生独立负责小项目。',
+        ko: '프랑스계 외국계 문화로 창의성과 심미성을 중시합니다. 회의는 이중 언어로 진행되며 인턴이 소규모 프로젝트를 독립적으로 맡습니다.',
+        en: 'French corporate culture that prizes creativity and aesthetics; bilingual meetings, and interns own small projects independently.'
+      }
+    },
+    skills: {
+      zh: ['品牌 Campaign 执行与预算跟踪', '小红书 / Instagram 内容策划与数据复盘', '消费者洞察与竞品调研'],
+      ko: ['브랜드 캠페인 실행 및 예산 트래킹', '샤오홍슈 / 인스타그램 콘텐츠 기획과 성과 분석', '소비자 인사이트 및 경쟁사 리서치'],
+      en: ['Brand campaign execution and budget tracking', 'Xiaohongshu / Instagram content planning and analytics', 'Consumer insight and competitor research']
+    },
+    pitch: {
+      zh: '用你的中韩双语内容能力切入：说明韩国美妆趋势如何在中国社媒二次传播，并给出一份可执行的一周内容日历。',
+      ko: '중한 이중언어 콘텐츠 역량을 전면에 내세우세요. 한국 뷰티 트렌드가 중국 SNS로 확산되는 과정을 설명하고, 실행 가능한 1주 콘텐츠 캘린더를 제안하세요.',
+      en: 'Lead with your bilingual content ability: explain how Korean beauty trends travel to Chinese social media, and bring a one-week content calendar you could actually run.'
+    },
+    checklist: {
+      zh: ['中英双语简历', '作品集（社媒内容 / 活动策划）', '求职信附一个品牌洞察', '在学证明'],
+      ko: ['중영문 이력서', '포트폴리오 (SNS 콘텐츠 / 캠페인 기획)', '커버레터에 브랜드 인사이트 1개 포함', '재학증명서'],
+      en: ['Bilingual CV (Chinese/English)', 'Portfolio (social content / campaign planning)', 'Cover letter with one brand insight', 'Enrollment certificate']
+    },
+    link: 'https://careers.loreal.com/'
+  },
+  {
+    id: 'lotte-global',
+    logo: 'L',
+    logoBg: '#E60013',
+    badge: 'chaebol',
+    company: { zh: '乐天集团', ko: '롯데그룹', en: 'Lotte Group' },
+    title: {
+      zh: '留学生夏季体验型实习（全球营销轮岗）',
+      ko: '외국인 유학생 여름 체험형 인턴 (글로벌 마케팅)',
+      en: 'International Student Summer Internship (Global Marketing Rotation)'
+    },
+    location: { zh: '首尔 · 蚕室', ko: '서울 · 잠실', en: 'Seoul · Jamsil' },
+    district: { zh: 'Lotte World Tower', ko: '롯데월드타워', en: 'Lotte World Tower' },
+    markets: ['seoul'],
+    industry: 'fmcg',
+    function: 'sales',
+    period: 'summer',
+    type: 'experience',
+    visa: 'L1',
+    language: 'ko3',
+    background: ['business'],
+    deadline: deadlineIn(21),
+    keywords: ['乐天', '롯데', 'lotte', '免税', '면세', 'duty free', '留学生', '유학생'],
+    summary: {
+      zh: '乐天集团面向在韩外国留学生的夏季体验型实习。轮岗免税店全球营销、海外客户运营与跨境零售企划，配备韩语导师与签证合规辅导，不绑定转正。',
+      ko: '롯데그룹이 재한 외국인 유학생을 대상으로 운영하는 여름 체험형 인턴십입니다. 면세점 글로벌 마케팅, 해외 고객 운영, 크로스보더 리테일 기획을 순환 근무하며 한국어 멘토와 비자 컴플라이언스 지원을 제공합니다. 정규직 전환과 연계되지 않습니다.',
+      en: 'Lotte Group’s summer exploratory internship for international students in Korea. Rotate through duty-free global marketing, overseas customer operations and cross-border retail planning, with a Korean mentor and visa-compliance support. Not tied to conversion.'
+    },
+    alumni: {
+      foreign: 65,
+      lang: { zh: '韩语 60% · 英语 40%', ko: '한국어 60% · 영어 40%', en: 'Korean 60% · English 40%' },
+      culture: {
+        zh: '大企业集团文化，层级清晰，重视礼仪与报告规范；留学生占比高，适应成本低。',
+        ko: '대기업 그룹 문화로 위계가 명확하고 예절과 보고 형식을 중시합니다. 유학생 비중이 높아 적응 부담이 낮습니다.',
+        en: 'A large group culture with clear hierarchy that values etiquette and reporting standards; a high share of international students keeps the adaptation curve low.'
+      }
+    },
+    skills: {
+      zh: ['韩语商务沟通（邮件 / 报告）', '零售运营数据整理（Excel）', '跨文化客户服务'],
+      ko: ['한국어 비즈니스 커뮤니케이션 (메일 / 보고서)', '리테일 운영 데이터 정리 (Excel)', '문화 간 고객 응대'],
+      en: ['Korean business communication (email / reports)', 'Retail operations data handling (Excel)', 'Cross-cultural customer service']
+    },
+    pitch: {
+      zh: '结合母语市场的消费洞察与韩国生活经验，证明你能直接服务中国游客与跨境客群；同时说明 D-2 假期全职许可已准备就绪。',
+      ko: '모국 시장 소비 인사이트와 한국 생활 경험을 결합해 중국 관광객과 크로스보더 고객을 직접 응대할 수 있음을 보여주세요. D-2 방학 중 시간제취업 허가 준비 완료도 함께 언급하세요.',
+      en: 'Combine consumer insight from your home market with your life in Korea to show you can serve Chinese tourists and cross-border customers directly. Mention that your D-2 vacation work permit is ready.'
+    },
+    checklist: {
+      zh: ['韩文或英文简历', 'TOPIK 成绩单', '韩文自我介绍书（1 页）', '在读证明 + 外国人登录证'],
+      ko: ['한국어 또는 영문 이력서', 'TOPIK 성적표', '한국어 자기소개서 (1페이지)', '재학증명서 + 외국인등록증'],
+      en: ['Korean or English CV', 'TOPIK score report', 'Korean self-introduction letter (1 page)', 'Enrollment certificate + ARC']
+    },
+    link: 'https://www.lotte.co.kr/'
+  },
+  {
+    id: 'dhl-logistics',
+    logo: 'DHL',
+    logoBg: '#FFCC00',
+    logoFg: '#D40511',
+    badge: 'fortune',
+    company: { zh: 'DHL 全球货运', ko: 'DHL 글로벌 포워딩', en: 'DHL Global Forwarding' },
+    title: {
+      zh: '合同物流与关务实习生',
+      ko: '계약물류·통관 인턴',
+      en: 'Contract Logistics & Customs Intern'
+    },
+    location: { zh: '首尔 · 麻谷', ko: '서울 · 마곡', en: 'Seoul · Magok' },
+    district: { zh: 'DHL Korea Hub', ko: 'DHL 코리아 허브', en: 'DHL Korea Hub' },
+    markets: ['seoul'],
+    industry: 'logistics',
+    function: 'supply',
+    period: 'anytime',
+    type: 'convert',
+    visa: 'L2',
+    language: 'en',
+    background: ['business', 'logistics'],
+    deadline: deadlineIn(34),
+    keywords: ['dhl', '物流', '물류', 'logistics', '인천', '海关', '관세', 'customs', 'freight', '货代'],
+    summary: {
+      zh: '支持合同物流项目日常运营：跟踪仓储与运输 KPI、制作客户月报、协助关务单证审核，参与中韩跨境链路优化项目。',
+      ko: '계약물류 프로젝트 운영을 지원합니다. 창고·운송 KPI 추적, 고객 월간 리포트 작성, 통관 서류 검토를 수행하며 한중 크로스보더 물류 최적화 프로젝트에 참여합니다.',
+      en: 'Support day-to-day contract logistics operations: track warehouse and transport KPIs, prepare client monthly reports, assist customs documentation review, and join a Korea-China lane optimization project.'
+    },
+    alumni: {
+      foreign: 15,
+      lang: { zh: '英语 80% · 韩语 20%', ko: '영어 80% · 한국어 20%', en: 'English 80% · Korean 20%' },
+      culture: {
+        zh: '德系外企，流程与合规意识强，汇报结构清晰；英文办公为主，适合希望进入全球物流体系的留学生。',
+        ko: '독일계 외국계 기업으로 프로세스와 컴플라이언스를 중시합니다. 보고 구조가 명확하고 영어 업무 비중이 높아 글로벌 물류 커리어에 적합합니다.',
+        en: 'German multinational with strong process and compliance discipline; structured reporting and English-first work make it a good entry into global logistics.'
+      }
+    },
+    skills: {
+      zh: ['货运单证与关务基础（B/L、HS Code）', 'SAP / WMS 系统操作', 'KPI 报表与客户沟通'],
+      ko: ['운송 서류 및 통관 기초 (B/L, HS Code)', 'SAP / WMS 시스템 운용', 'KPI 리포트와 고객 커뮤니케이션'],
+      en: ['Freight documentation and customs basics (B/L, HS Code)', 'SAP / WMS system operations', 'KPI reporting and client communication']
+    },
+    pitch: {
+      zh: '把中韩跨境物流链路讲清楚（青岛 / 威海—仁川海运 + 韩国国内配送），展示你对成本结构与时效的理解。',
+      ko: '한중 크로스보더 물류 경로(칭다오/웨이하이–인천 해운 + 국내 배송)를 설명하며 원가 구조와 리드타임에 대한 이해를 보여주세요.',
+      en: 'Walk through the Korea-China lane (Qingdao/Weihai–Incheon sea freight plus domestic distribution) and show you understand cost structure and lead time.'
+    },
+    checklist: {
+      zh: ['英文简历', '物流 / 贸易相关课程成绩', 'Excel 数据分析样例', '在学证明 + 签证复印件'],
+      ko: ['영문 이력서', '물류 / 무역 관련 과목 성적', 'Excel 데이터 분석 샘플', '재학증명서 + 비자 사본'],
+      en: ['English CV', 'Grades in logistics / trade courses', 'Excel analysis sample', 'Enrollment certificate + visa copy']
+    },
+    link: 'https://careers.dhl.com/'
+  },
+  {
+    id: 'coupang-tech',
+    logo: 'CP',
+    logoBg: '#1B64DA',
+    badge: 'leader',
+    company: { zh: 'Coupang', ko: '쿠팡', en: 'Coupang' },
+    title: {
+      zh: '电商技术与供应链实习生',
+      ko: '이커머스 테크·SCM 인턴',
+      en: 'E-commerce Tech & Supply Chain Intern'
+    },
+    location: { zh: '首尔 · 蚕室', ko: '서울 · 잠실', en: 'Seoul · Jamsil' },
+    district: { zh: 'Coupang HQ', ko: '쿠팡 본사', en: 'Coupang HQ' },
+    markets: ['seoul'],
+    industry: 'tech',
+    function: 'tech',
+    period: 'summer',
+    type: 'convert',
+    visa: 'L2',
+    language: 'en',
+    background: ['tech'],
+    deadline: deadlineIn(3),
+    keywords: ['coupang', '쿠팡', 'ecommerce', '电商', '이커머스', 'python', 'sql', 'scm', '火箭配送'],
+    summary: {
+      zh: '加入 Coupang 电商平台团队，参与履约网络优化、卖家工具或数据管道开发；实习生将独立负责一个可量化的业务指标改进项目。',
+      ko: '쿠팡 이커머스 플랫폼 팀에 합류해 풀필먼트 네트워크 최적화, 셀러 도구 또는 데이터 파이프라인 개발에 참여합니다. 인턴은 정량화 가능한 비즈니스 지표 개선 프로젝트를 독립적으로 담당합니다.',
+      en: 'Join Coupang’s e-commerce platform team across fulfillment network optimization, seller tools or data pipelines. Interns independently own one measurable business-metric improvement project.'
+    },
+    alumni: {
+      foreign: 12,
+      lang: { zh: '英语 85% · 韩语 15%', ko: '영어 85% · 한국어 15%', en: 'English 85% · Korean 15%' },
+      culture: {
+        zh: '极快节奏的技术驱动文化，OKR 透明；面试含在线编程测评，重视结果与数据。',
+        ko: '속도가 매우 빠른 기술 중심 문화로 OKR이 투명합니다. 코딩 테스트가 포함되며 결과와 데이터를 중시합니다.',
+        en: 'Very fast-paced, engineering-driven culture with transparent OKRs; the process includes an online coding test and values outcomes and data.'
+      }
+    },
+    skills: {
+      zh: ['Python / SQL 数据处理', '算法与数据结构（在线测评）', '电商履约指标：配送时效、履约成本'],
+      ko: ['Python / SQL 데이터 처리', '알고리즘·자료구조 (온라인 테스트)', '이커머스 풀필먼트 지표: 배송 리드타임, 이행 원가'],
+      en: ['Python / SQL data processing', 'Algorithms and data structures (online assessment)', 'E-commerce fulfillment metrics: delivery lead time, fulfillment cost']
+    },
+    pitch: {
+      zh: '用一个小型数据项目（例如爬取并分析韩国美妆价格带）证明你能把技术落到业务指标上；准备 coding test 的解题思路讲解。',
+      ko: '한국 뷰티 가격대를 수집·분석한 소규모 데이터 프로젝트처럼 기술을 비즈니스 지표로 연결한 사례를 준비하세요. 코딩 테스트 풀이 과정을 설명할 수 있어야 합니다.',
+      en: 'Bring a small data project — for example scraping and analyzing Korean beauty price bands — that shows you connect technology to business metrics. Be ready to explain your coding-test approach.'
+    },
+    checklist: {
+      zh: ['英文简历（附 GitHub）', 'coding test 准备记录', '项目作品说明（1 页）', '在学证明'],
+      ko: ['영문 이력서 (GitHub 링크)', '코딩 테스트 준비 기록', '프로젝트 설명서 (1페이지)', '재학증명서'],
+      en: ['English CV with GitHub link', 'Coding-test prep notes', 'One-page project write-up', 'Enrollment certificate']
+    },
+    link: 'https://www.coupang.jobs/'
+  },
+  {
+    id: 'nongshim-sourcing',
+    logo: 'NS',
+    logoBg: '#D71920',
+    badge: 'leader',
+    company: { zh: '农心', ko: '농심', en: 'Nongshim' },
+    title: {
+      zh: '全球采购 Sourcing 实习生',
+      ko: '글로벌 소싱 인턴',
+      en: 'Global Sourcing Intern'
+    },
+    location: { zh: '首尔 · 大方洞', ko: '서울 · 대방동', en: 'Seoul · Daebang-dong' },
+    district: { zh: '农心总部', ko: '농심 본사', en: 'Nongshim HQ' },
+    markets: ['seoul'],
+    industry: 'food',
+    function: 'supply',
+    period: 'winter',
+    type: 'convert',
+    visa: 'L3',
+    language: 'ko5',
+    background: ['business', 'logistics'],
+    deadline: deadlineIn(45),
+    keywords: ['농심', '农心', 'nongshim', 'sourcing', '采购', '구매', '食品', '라면', '辛拉面'],
+    summary: {
+      zh: '负责全球原料采购与供应商开发，进行比价与成本结构分析，阅读韩文合同并与韩国本地供应商谈判，支持新品原料寻源。',
+      ko: '글로벌 원자재 구매와 공급사 개발을 담당하며, 단가 비교와 원가 구조 분석, 한국어 계약서 검토, 국내 공급사 협상을 수행합니다. 신제품 원료 소싱을 지원합니다.',
+      en: 'Own global ingredient sourcing and supplier development: price benchmarking, cost-structure analysis, Korean contract review and negotiation with local suppliers, supporting new-product ingredient sourcing.'
+    },
+    alumni: {
+      foreign: 5,
+      lang: { zh: '韩语 80% · 英语 20%', ko: '한국어 80% · 영어 20%', en: 'Korean 80% · English 20%' },
+      culture: {
+        zh: '传统韩企制造文化，重视现场与长期关系；韩语能力是硬门槛，但采购岗对留学生开放度较高。',
+        ko: '전통적인 한국 제조 기업 문화로 현장과 장기 관계를 중시합니다. 한국어 능력이 사실상 필수지만 구매 직무는 유학생에게도 열려 있습니다.',
+        en: 'Traditional Korean manufacturing culture that values the shop floor and long-term relationships; Korean fluency is effectively required, but sourcing roles are relatively open to international students.'
+      }
+    },
+    skills: {
+      zh: ['供应商开发与比价', '成本结构分析', '韩文合同与食品法规阅读'],
+      ko: ['공급사 개발 및 단가 비교', '원가 구조 분석', '한국어 계약서 및 식품 관련 법규 독해'],
+      en: ['Supplier development and price benchmarking', 'Cost-structure analysis', 'Korean contracts and food regulations']
+    },
+    pitch: {
+      zh: '若韩语达到 TOPIK 5+，强调你能独立对接韩国供应商；同时用中国食品原料市场信息为团队提供增量价值。',
+      ko: 'TOPIK 5급 이상이라면 한국 공급사와 독립적으로 소통할 수 있음을 강조하세요. 중국 식품 원료 시장 정보로 팀에 추가 가치를 제공할 수 있다는 점도 어필하세요.',
+      en: 'If your TOPIK is 5 or above, emphasize that you can deal with Korean suppliers independently. Add value with insights into China’s food-ingredient market.'
+    },
+    checklist: {
+      zh: ['韩文简历', 'TOPIK 5 级以上成绩', '采购 / 贸易课程证明', '在学证明'],
+      ko: ['한국어 이력서', 'TOPIK 5급 이상 성적표', '구매 / 무역 관련 수강 증명', '재학증명서'],
+      en: ['Korean CV', 'TOPIK 5+ score report', 'Proof of sourcing / trade coursework', 'Enrollment certificate']
+    },
+    link: 'https://www.nongshim.com/'
+  },
+  {
+    id: 'shein-korea',
+    logo: 'SH',
+    logoBg: '#000000',
+    badge: 'unicorn',
+    company: { zh: 'SHEIN', ko: '쉬인', en: 'SHEIN' },
+    title: {
+      zh: '韩国市场拓展实习生（中国海归通道）',
+      ko: '한국 시장 확장 인턴 (중국 유학생 트랙)',
+      en: 'Korea Market Expansion Intern (China Returnee Track)'
+    },
+    location: { zh: '远程 · 首尔 / 上海', ko: '원격 · 서울 / 상하이', en: 'Remote · Seoul / Shanghai' },
+    district: { zh: '中国海归通道', ko: '중국 유학생 트랙', en: 'China Returnee Channel' },
+    markets: ['china', 'remote'],
+    industry: 'tech',
+    function: 'sales',
+    period: 'anytime',
+    type: 'convert',
+    visa: 'L2',
+    language: 'ko3',
+    background: ['business', 'design'],
+    deadline: deadlineIn(18),
+    keywords: ['shein', '쉬인', '希音', '跨境', 'cross-border', '海归', '选品', 'remote', '원격'],
+    summary: {
+      zh: '负责 SHEIN 韩国站选品、达人合作与本地化运营，可远程协作；你将直接参与中韩跨境供应链与内容投放的落地执行。',
+      ko: '쉬인 한국몰의 상품 선정, 인플루언서 협업, 현지화 운영을 담당하며 원격 협업이 가능합니다. 한중 크로스보더 공급망과 콘텐츠 집행을 직접 수행합니다.',
+      en: 'Own SHEIN Korea product selection, creator partnerships and localization operations, remote-friendly. You will directly execute Korea-China cross-border supply chain and content campaigns.'
+    },
+    alumni: {
+      foreign: 45,
+      lang: { zh: '中文 50% · 英语 30% · 韩语 20%', ko: '중국어 50% · 영어 30% · 한국어 20%', en: 'Chinese 50% · English 30% · Korean 20%' },
+      culture: {
+        zh: '互联网化、结果导向，沟通高效直接；中韩双语是核心优势，远程协作需要自驱力。',
+        ko: '인터넷 기업 문화로 결과 중심이며 소통이 빠르고 직설적입니다. 중한 이중언어가 핵심 강점이며 원격 협업에는 자기 주도성이 필요합니다.',
+        en: 'Internet-company culture: outcome-driven with fast, direct communication. Bilingual Chinese-Korean is the core advantage; remote work requires self-drive.'
+      }
+    },
+    skills: {
+      zh: ['韩国选品与价格带分析', '达人 / 社媒投放（Instagram、TikTok）', '跨境供应链与履约协同'],
+      ko: ['한국 상품 선정 및 가격대 분석', '인플루언서 / SNS 집행 (Instagram, TikTok)', '크로스보더 공급망 및 이행 협업'],
+      en: ['Korea product selection and price-band analysis', 'Creator / social campaigns (Instagram, TikTok)', 'Cross-border supply chain and fulfillment coordination']
+    },
+    pitch: {
+      zh: '你的中韩双语 + 韩国本地生活经验正是 SHEIN 韩国站最缺的桥接能力；准备一个韩国女装价格带机会点作为开场。',
+      ko: '중한 이중언어와 한국 현지 생활 경험이 쉬인 한국몰에 가장 필요한 연결 역량임을 강조하세요. 한국 여성복 가격대 기회 요인 하나를 준비해 오프닝으로 활용하세요.',
+      en: 'Your bilingual Chinese-Korean ability plus local Korean life experience is exactly the bridge SHEIN Korea needs. Open with one opportunity in Korean womenswear price bands.'
+    },
+    checklist: {
+      zh: ['中英双语简历', '选品或内容运营案例', '韩国市场洞察短文（300 字）', '可远程工作说明（如有）'],
+      ko: ['중영문 이력서', '상품 선정 또는 콘텐츠 운영 사례', '한국 시장 인사이트 에세이 (300자)', '원격 근무 가능 여부 설명 (해당 시)'],
+      en: ['Bilingual CV', 'Product-selection or content-ops case', 'Korea market insight essay (300 words)', 'Remote-work confirmation (if available)']
+    },
+    link: 'https://www.sheingroup.com/'
+  }
+];
+
+const JOB_DETAILS = {
+  'pg-sno': {
+    isDemo: true,
+    applyUrl: null,
+    careerHomeUrl: 'https://www.pgcareers.com/kr/en',
+    applicationPath: {
+      zh: ['打开 P&G 韩国招聘主页（pgcareers.com/kr/en）', '在搜索框输入 “Supply Network Operations Intern” 或 “SNO”', '将地点筛选为 Korea, Seoul，注册或登录候选人账号', '上传英文简历、成绩单与在学证明，完成在线测评', '在截止日前提交申请并保存确认邮件'],
+      ko: ['P&G 코리아 채용 홈페이지(pgcareers.com/kr/en) 접속', '검색창에 “Supply Network Operations Intern” 또는 “SNO” 입력', '근무지 필터를 Korea, Seoul로 설정 후 지원자 계정 로그인/가입', '영문 이력서, 성적증명서, 재학증명서 업로드 후 온라인 평가 응시', '마감일 전 지원 완료 및 확인 메일 보관'],
+      en: ['Open the P&G Korea careers site (pgcareers.com/kr/en)', 'Search for “Supply Network Operations Intern” or “SNO”', 'Filter location to Korea, Seoul and sign in or register', 'Upload your English CV, transcript and enrollment certificate, then take the online assessment', 'Submit before the deadline and keep the confirmation email']
+    },
+    jdSnapshot: {
+      zh: {
+        intro: '宝洁韩国供应链（SNO）团队负责从需求预测到产品交付的端到端链路。本实习面向 2027 年夏季，周期约 16 周。实习生将加入品类供应团队，参与真实电商大促的备货与库存优化项目，并在导师制下完成独立业务课题。',
+        responsibilities: ['按周维护需求预测与补货计划，跟踪 OTIF、库存周转与缺货率', '参与电商大促（如 6 月促销季）备货方案，输出情景模拟与建议', '与销售、财务、工厂计划团队协作，推动新品上市物流节点', '沉淀补货模型与分析模板，向品类经理做结项汇报'],
+        requirements: ['2027 年 3 月后仍在读的本科 / 硕士（商科、工科、供应链相关优先）', '熟练使用 Excel；会 Power BI / SQL 者加分', '英文可作为工作语言（面试含英文环节）', '持 D-2 或 D-10 签证，可完成 16 周全职实习'],
+        preferred: ['有快消或电商实习经历', '韩语 TOPIK 3 级以上', '学生社团或案例竞赛中的项目领导经验'],
+        notice: {
+          period: '2027-03-02 ~ 2027-06-19（16 周）',
+          hours: '周一至周五 09:00–18:00，全职 40 小时/周',
+          stipend: '月薪 250 万韩元起（税前，含餐补）',
+          visa: 'D-2 需办理「방학 중 시간제취업 허가」；D-10 可直接实习',
+          conversion: '表现优秀者可进入 2028 届校园招聘终面'
+        },
+        noticeNote: '以上为演示用示例条款，实际以宝洁韩国官方招聘公告为准。'
+      },
+      ko: {
+        intro: 'P&G 코리아 공급망(SNO) 팀은 수요 예측부터 제품 전달까지 엔드투엔드 프로세스를 담당합니다. 2027년 여름 약 16주 과정으로, 인턴은 카테고리 공급 팀에 합류해 실제 이커머스 프로모션의 재고·보충 최적화 프로젝트를 수행하고 멘토링 아래 독립 과제를 완수합니다.',
+        responsibilities: ['주간 수요 예측과 보충 계획을 유지하고 OTIF, 재고 회전율, 결품률을 추적', '6월 프로모션 등 이커머스 성수기 재고 계획에 참여해 시나리오 시뮬레이션과 제안 도출', '영업·재무·공장 계획 팀과 협업해 신제품 출시 물류 일정 관리', '보충 모델과 분석 템플릿을 정리해 카테고리 매니저에게 최종 보고'],
+        requirements: ['2027년 3월 이후 재학 중인 학부/석사 (경상·공대·공급망 전공 우대)', 'Excel 능숙, Power BI / SQL 가능자 우대', '영어로 업무 가능 (영어 인터뷰 포함)', 'D-2 또는 D-10 비자로 16주 전일제 인턴 가능'],
+        preferred: ['FMCG 또는 이커머스 인턴 경험', 'TOPIK 3급 이상', '동아리·공모전 프로젝트 리더 경험'],
+        notice: {
+          period: '2027-03-02 ~ 2027-06-19 (16주)',
+          hours: '월–금 09:00–18:00, 주 40시간 전일제',
+          stipend: '월 250만 원부터 (세전, 식대 포함)',
+          visa: 'D-2는 방학 중 시간제취업 허가 필요, D-10은 즉시 가능',
+          conversion: '우수 인턴은 2028 신입 공채 최종면접 기회'
+        },
+        noticeNote: '위 내용은 데모용 예시이며, 실제 조건은 P&G 코리아 공식 채용 공고를 따릅니다.'
+      },
+      en: {
+        intro: 'P&G Korea Supply Network Operations owns the end-to-end chain from demand forecasting to delivery. This roughly 16-week summer 2027 internship places you in a category supply team working on live e-commerce stocking and inventory optimization, with a mentor and an independent business project.',
+        responsibilities: ['Own weekly demand forecasts and replenishment plans; track OTIF, inventory turns and stock-out rate', 'Support peak-season (e.g. June promotion) stocking with scenario modeling and recommendations', 'Coordinate with sales, finance and plant planning on new-launch logistics milestones', 'Codify replenishment models and templates, then present results to the category manager'],
+        requirements: ['Enrolled bachelor’s/master’s student after March 2027 (business, engineering or supply chain preferred)', 'Strong Excel; Power BI / SQL is a plus', 'English as a working language (English interview round)', 'D-2 or D-10 visa enabling a 16-week full-time internship'],
+        preferred: ['Prior FMCG or e-commerce internship', 'TOPIK 3 or above in Korean', 'Project leadership in student clubs or case competitions'],
+        notice: {
+          period: 'Mar 2 – Jun 19, 2027 (16 weeks)',
+          hours: 'Mon–Fri 09:00–18:00, full-time 40 hrs/week',
+          stipend: 'From KRW 2.5M/month (gross, meal allowance included)',
+          visa: 'D-2 requires the vacation work permit; D-10 can start directly',
+          conversion: 'Top performers advance to the 2028 graduate hiring final round'
+        },
+        noticeNote: 'Illustrative demo terms only; actual conditions follow P&G Korea’s official posting.'
+      }
+    }
+  },
+  'loreal-mkt': {
+    isDemo: true,
+    applyUrl: null,
+    careerHomeUrl: 'https://careers.loreal.com/',
+    applicationPath: {
+      zh: ['打开欧莱雅全球招聘站 careers.loreal.com', '地点筛选 Korea，关键词搜索 “Marketing Intern”', '注册候选人账号并完善英文简历', '上传作品集（社媒内容 / 活动策划）与在学证明', '完成在线测评并在截止日前提交'],
+      ko: ['로레알 글로벌 채용 사이트(careers.loreal.com) 접속', '근무지 필터를 Korea로 설정하고 “Marketing Intern” 검색', '지원자 계정을 만들고 영문 이력서 작성', '포트폴리오(SNS 콘텐츠 / 캠페인 기획)와 재학증명서 업로드', '온라인 평가 완료 후 마감일 전 지원'],
+      en: ['Open the L’Oréal global careers site (careers.loreal.com)', 'Filter location to Korea and search “Marketing Intern”', 'Create a candidate account and complete your English CV', 'Upload your portfolio (social content / campaign planning) and enrollment certificate', 'Finish the online assessment and submit before the deadline']
+    },
+    jdSnapshot: {
+      zh: {
+        intro: '欧莱雅韩国品牌营销团队负责多品牌在韩国市场的 Campaign 与消费者沟通。本实习为期 12 周，你将跟随品牌经理参与新品上市项目，从洞察、内容到投放复盘完整走一遍流程。',
+        responsibilities: ['参与品牌月度 Campaign 的策划、执行与效果复盘', '为新品上市制作小红书 / Instagram 内容日历，并跟进达人合作', '收集消费者洞察与竞品动态，输出一页纸分析简报', '与媒介、电商及亚太团队协作，确保物料按时上线'],
+        requirements: ['2027 年 3 月后仍在读，专业不限（市场 / 传媒 / 设计优先）', '中韩双语或中英双语流利，能撰写社媒文案', '熟悉 Excel / PPT，能做基础数据复盘', '持 D-2 或 D-10 签证，可完成 12 周实习'],
+        preferred: ['有美妆或快消品牌实习经历', '运营过个人社媒账号（请附数据）', 'TOPIK 3 级以上'],
+        notice: {
+          period: '2027-03-02 ~ 2027-05-21（12 周）',
+          hours: '周一至周五 09:30–18:30，40 小时/周',
+          stipend: '月薪 230 万韩元（税前）+ 产品福利',
+          visa: 'D-2 需假期打工许可；D-10 可直接实习',
+          conversion: '优秀实习生进入管理培训生项目面试'
+        },
+        noticeNote: '以上为演示用示例条款，实际以欧莱雅韩国官方招聘公告为准。'
+      },
+      ko: {
+        intro: '로레알 코리아 브랜드 마케팅 팀은 한국 시장의 멀티 브랜드 캠페인과 소비자 커뮤니케이션을 담당합니다. 12주 인턴십 동안 브랜드 매니저와 함께 신제품 출시 프로젝트를 인사이트, 콘텐츠, 성과 리뷰까지 전 과정 경험합니다.',
+        responsibilities: ['브랜드 월간 캠페인 기획·실행·성과 리뷰 참여', '신제품 출시를 위한 샤오홍슈 / 인스타그램 콘텐츠 캘린더 제작 및 인플루언서 협업 관리', '소비자 인사이트와 경쟁사 동향을 수집해 1페이지 분석 브리프 작성', '미디어·이커머스·아태 팀과 협업해 소재 온에어 일정 관리'],
+        requirements: ['2027년 3월 이후 재학 중 (전공 무관, 마케팅·미디어·디자인 우대)', '중한 또는 중영 이중언어 유창, SNS 카피 작성 가능', 'Excel / PPT 활용 및 기초 데이터 리뷰 가능', 'D-2 또는 D-10 비자로 12주 인턴 가능'],
+        preferred: ['뷰티·FMCG 브랜드 인턴 경험', '개인 SNS 운영 경험 (성과 데이터 첨부)', 'TOPIK 3급 이상'],
+        notice: {
+          period: '2027-03-02 ~ 2027-05-21 (12주)',
+          hours: '월–금 09:30–18:30, 주 40시간',
+          stipend: '월 230만 원 (세전) + 제품 복지',
+          visa: 'D-2는 방학 중 취업 허가 필요, D-10은 즉시 가능',
+          conversion: '우수 인턴은 경영진 트랙(MT) 면접 기회'
+        },
+        noticeNote: '위 내용은 데모용 예시이며, 실제 조건은 로레알 코리아 공식 채용 공고를 따릅니다.'
+      },
+      en: {
+        intro: 'L’Oréal Korea brand marketing runs multi-brand campaigns and consumer communication for the Korean market. Over 12 weeks you will follow a brand manager through a new-launch project, from insight and content to performance review.',
+        responsibilities: ['Contribute to monthly brand campaign planning, execution and performance reviews', 'Build Xiaohongshu / Instagram content calendars for launches and coordinate creator partnerships', 'Gather consumer insight and competitor moves, then write a one-page analysis brief', 'Work with media, e-commerce and APAC teams to land assets on schedule'],
+        requirements: ['Enrolled after March 2027; any major (marketing, media or design preferred)', 'Fluent in Chinese-Korean or Chinese-English; able to write social copy', 'Comfortable with Excel / PowerPoint and basic performance analysis', 'D-2 or D-10 visa enabling a 12-week internship'],
+        preferred: ['Prior beauty or FMCG brand internship', 'Personal social account with measurable results', 'TOPIK 3 or above'],
+        notice: {
+          period: 'Mar 2 – May 21, 2027 (12 weeks)',
+          hours: 'Mon–Fri 09:30–18:30, 40 hrs/week',
+          stipend: 'KRW 2.3M/month (gross) plus product benefits',
+          visa: 'D-2 needs the vacation work permit; D-10 can start directly',
+          conversion: 'Top interns interview for the management trainee track'
+        },
+        noticeNote: 'Illustrative demo terms only; actual conditions follow L’Oréal Korea’s official posting.'
+      }
+    }
+  },
+  'lotte-global': {
+    isDemo: true,
+    applyUrl: null,
+    careerHomeUrl: 'https://www.lotte.co.kr/',
+    applicationPath: {
+      zh: ['打开乐天招聘门户 recruit.lotte.co.kr 并注册会员', '在 채용공고 中搜索 “외국인 유학생” 或 “글로벌 마케팅”', '填写韩文或英文履历书与自我介绍书', '上传 TOPIK 成绩单、外国人登录证与在学证明', '提交后留意邮件 / 短信面试通知'],
+      ko: ['롯데 채용 포털(recruit.lotte.co.kr) 접속 후 회원가입', '채용공고에서 “외국인 유학생” 또는 “글로벌 마케팅” 검색', '한국어 또는 영문 이력서와 자기소개서 작성', 'TOPIK 성적표, 외국인등록증, 재학증명서 업로드', '제출 후 메일/문자 면접 안내 확인'],
+      en: ['Open the Lotte recruitment portal (recruit.lotte.co.kr) and register', 'Search the job board for “외국인 유학생” or “글로벌 마케팅”', 'Complete the Korean or English application form and self-introduction', 'Upload your TOPIK score, ARC and enrollment certificate', 'Submit and watch for the interview notice by email or SMS']
+    },
+    jdSnapshot: {
+      zh: {
+        intro: '乐天集团面向在韩外国留学生的夏季体验型实习，地点在蚕室乐天世界塔。8 周内轮岗免税店全球营销、海外客户运营与跨境零售企划，配备韩语导师与签证合规辅导，不绑定转正。',
+        responsibilities: ['参与免税店面向中国及东南亚游客的营销活动执行', '协助海外客户运营：咨询应答、会员权益与售后跟进', '整理跨境零售企划资料，制作韩中双语提案', '完成轮岗周报并在结项会上汇报观察与建议'],
+        requirements: ['在韩外国留学生（本科 / 硕士在读），专业不限', 'TOPIK 3 级以上，中文母语或流利', '熟练使用 Excel / PPT', '持 D-2 签证并已办理假期打工许可'],
+        preferred: ['零售、免税或客户服务兼职经历', '运营社媒或做过校园活动策划', '英语可作为补充工作语言'],
+        notice: {
+          period: '2027-06-22 ~ 2027-08-14（8 周）',
+          hours: '周一至周五 10:00–17:00（含 1 小时午休，35 小时/周）',
+          stipend: '月薪 180 万韩元（税前）+ 餐补',
+          visa: 'D-2 假期全职需「방학 중 시간제취업 허가」；不提供 E-7 担保',
+          conversion: '体验型实习，不绑定转正'
+        },
+        noticeNote: '以上为演示用示例条款，实际以乐天集团官方招聘公告为准。'
+      },
+      ko: {
+        intro: '롯데그룹이 재한 외국인 유학생을 대상으로 잠실 롯데월드타워에서 운영하는 여름 체험형 인턴십입니다. 8주 동안 면세점 글로벌 마케팅, 해외 고객 운영, 크로스보더 리테일 기획을 순환 근무하며 한국어 멘토와 비자 컴플라이언스 지원을 제공합니다. 정규직 전환과 연계되지 않습니다.',
+        responsibilities: ['중국·동남아 관광객 대상 면세점 마케팅 캠페인 실행 지원', '해외 고객 운영 지원: 문의 응대, 멤버십 혜택, 사후관리', '크로스보더 리테일 기획 자료 정리 및 한중 이중언어 제안서 작성', '순환 근무 주간 보고서 작성 및 결과 발표회에서 인사이트 공유'],
+        requirements: ['재한 외국인 유학생 (학부/석사 재학), 전공 무관', 'TOPIK 3급 이상, 중국어 모국어 또는 유창', 'Excel / PPT 능숙', 'D-2 비자 보유 및 방학 중 시간제취업 허가 완료'],
+        preferred: ['리테일·면세·고객서비스 아르바이트 경험', 'SNS 운영 또는 교내 행사 기획 경험', '영어 커뮤니케이션 가능'],
+        notice: {
+          period: '2027-06-22 ~ 2027-08-14 (8주)',
+          hours: '월–금 10:00–17:00 (점심 1시간 포함, 주 35시간)',
+          stipend: '월 180만 원 (세전) + 식대',
+          visa: 'D-2 방학 전일제는 방학 중 시간제취업 허가 필요, E-7 스폰서 없음',
+          conversion: '체험형 인턴으로 정규직 전환과 연계되지 않음'
+        },
+        noticeNote: '위 내용은 데모용 예시이며, 실제 조건은 롯데그룹 공식 채용 공고를 따릅니다.'
+      },
+      en: {
+        intro: 'Lotte Group’s summer exploratory internship for international students at Lotte World Tower in Jamsil. Over eight weeks you rotate through duty-free global marketing, overseas customer operations and cross-border retail planning, with a Korean mentor and visa-compliance support. Not linked to conversion.',
+        responsibilities: ['Support duty-free marketing campaigns aimed at Chinese and Southeast Asian visitors', 'Assist overseas customer operations: inquiries, membership benefits and after-sales follow-up', 'Prepare cross-border retail planning materials and bilingual Korean-Chinese proposals', 'Submit weekly rotation reports and present observations at the closing session'],
+        requirements: ['International student in Korea (bachelor’s/master’s), any major', 'TOPIK 3 or above; native or fluent Chinese', 'Proficient in Excel / PowerPoint', 'D-2 visa with the vacation work permit already processed'],
+        preferred: ['Retail, duty-free or customer-service part-time experience', 'Social media management or campus event planning', 'English as a supplementary working language'],
+        notice: {
+          period: 'Jun 22 – Aug 14, 2027 (8 weeks)',
+          hours: 'Mon–Fri 10:00–17:00 (incl. 1-hour lunch, 35 hrs/week)',
+          stipend: 'KRW 1.8M/month (gross) plus meal allowance',
+          visa: 'D-2 full-time during vacation requires the vacation work permit; no E-7 sponsorship',
+          conversion: 'Exploratory internship, not linked to conversion'
+        },
+        noticeNote: 'Illustrative demo terms only; actual conditions follow Lotte Group’s official posting.'
+      }
+    }
+  },
+'dhl-logistics': {
+    isDemo: true,
+    applyUrl: null,
+    careerHomeUrl: 'https://careers.dhl.com/',
+    applicationPath: {
+      zh: ['打开 DHL 全球招聘站 careers.dhl.com', '搜索 “Contract Logistics Intern”，地点选择 Korea', '创建候选人档案并上传英文简历', '完成在线测评与视频面试', '收到 offer 后办理实习签证 / 打工许可'],
+      ko: ['DHL 글로벌 채용 사이트(careers.dhl.com) 접속', '“Contract Logistics Intern” 검색 후 근무지 Korea 선택', '지원자 프로필 생성 및 영문 이력서 업로드', '온라인 평가와 화상 면접 진행', '오퍼 수령 후 인턴 비자/취업 허가 준비'],
+      en: ['Open the DHL global careers site (careers.dhl.com)', 'Search “Contract Logistics Intern” and select Korea', 'Create a candidate profile and upload your English CV', 'Complete the online assessment and video interview', 'After the offer, arrange the internship visa or work permit']
+    },
+    jdSnapshot: {
+      zh: {
+        intro: 'DHL 全球货运韩国团队负责合同物流与跨境货运运营。本实习为滚动招聘、约 6 个月，工作地点在首尔麻谷物流枢纽。你将支持仓储与运输 KPI 管理、客户月度报告与中韩链路优化项目，并参与真实关务单证审核。',
+        responsibilities: ['跟踪仓储与运输 KPI，维护周报 / 月报数据看板', '协助制作客户月度运营报告并参与例会', '审核 B/L、发票、装箱单等关务单证的一致性', '参与中韩跨境链路时效与成本优化分析'],
+        requirements: ['物流、贸易、工商管理等相关专业在读', '熟练使用 Excel（数据透视表、VLOOKUP）', '英文可作为工作语言（书面 + 会议）', '持 D-2 或 D-10 签证，可实习 6 个月'],
+        preferred: ['有货代 / 关务 / 仓储实习或兼职经历', '会使用 SAP 或 WMS', '中文母语，便于中韩链路沟通'],
+        notice: {
+          period: '2026-12-15 ~ 2027-06-14（6 个月，可延长）',
+          hours: '周一至周五 09:00–18:00，40 小时/周',
+          stipend: '月薪 220 万韩元（税前）',
+          visa: 'D-2 假期全职需许可；D-10 可直接实习',
+          conversion: '6 个月后评估转正（需 E-7 资质审核）'
+        },
+        noticeNote: '以上为演示用示例条款，实际以 DHL 韩国官方招聘公告为准。'
+      },
+      ko: {
+        intro: 'DHL 글로벌 포워딩 코리아 팀은 계약물류와 크로스보더 화물 운영을 담당합니다. 상시 채용으로 약 6개월간 서울 마곡 허브에서 근무하며, 창고·운송 KPI 관리, 고객 월간 리포트, 한중 노선 최적화 프로젝트와 실제 통관 서류 검토를 지원합니다.',
+        responsibilities: ['창고·운송 KPI를 추적하고 주간/월간 대시보드 유지', '고객 월간 운영 리포트 작성과 정기 미팅 참여 지원', 'B/L, 인보이스, 패킹리스트 등 통관 서류 일관성 검토', '한중 크로스보더 노선의 리드타임·원가 최적화 분석 참여'],
+        requirements: ['물류·무역·경영 관련 전공 재학생', 'Excel 능숙 (피벗테이블, VLOOKUP)', '영어 업무 가능 (문서 + 회의)', 'D-2 또는 D-10 비자로 6개월 인턴 가능'],
+        preferred: ['포워딩·통관·창고 인턴 또는 아르바이트 경험', 'SAP 또는 WMS 사용 가능', '중국어 모국어로 한중 노선 소통 가능'],
+        notice: {
+          period: '2026-12-15 ~ 2027-06-14 (6개월, 연장 가능)',
+          hours: '월–금 09:00–18:00, 주 40시간',
+          stipend: '월 220만 원 (세전)',
+          visa: 'D-2 방학 전일제는 허가 필요, D-10은 즉시 가능',
+          conversion: '6개월 후 정규직 전환 평가 (E-7 자격 심사 필요)'
+        },
+        noticeNote: '위 내용은 데모용 예시이며, 실제 조건은 DHL 코리아 공식 채용 공고를 따릅니다.'
+      },
+      en: {
+        intro: 'DHL Global Forwarding Korea runs contract logistics and cross-border freight operations. This rolling roughly six-month internship at the Magok hub supports warehouse and transport KPI management, client monthly reporting, the Korea-China lane optimization project and real customs documentation review.',
+        responsibilities: ['Track warehouse and transport KPIs and maintain weekly/monthly dashboards', 'Help prepare client monthly operations reports and join review meetings', 'Check consistency of B/L, invoices and packing lists for customs', 'Analyze lead time and cost optimization on Korea-China lanes'],
+        requirements: ['Studying logistics, trade, business or a related field', 'Strong Excel (pivot tables, VLOOKUP)', 'English as a working language (written and meetings)', 'D-2 or D-10 visa enabling a 6-month internship'],
+        preferred: ['Prior forwarding, customs or warehouse experience', 'SAP or WMS familiarity', 'Native Chinese for Korea-China lane communication'],
+        notice: {
+          period: 'Dec 15, 2026 – Jun 14, 2027 (6 months, extensible)',
+          hours: 'Mon–Fri 09:00–18:00, 40 hrs/week',
+          stipend: 'KRW 2.2M/month (gross)',
+          visa: 'D-2 full-time during vacation needs the permit; D-10 can start directly',
+          conversion: 'Conversion reviewed after 6 months (E-7 eligibility check)'
+        },
+        noticeNote: 'Illustrative demo terms only; actual conditions follow DHL Korea’s official posting.'
+      }
+    }
+  },
+  'coupang-tech': {
+    isDemo: true,
+    applyUrl: null,
+    careerHomeUrl: 'https://www.coupang.jobs/',
+    applicationPath: {
+      zh: ['打开 coupang.jobs，搜索 “Intern” 并选择 Korea', '提交英文简历与 GitHub / 项目链接', '完成在线编程测评（约 90 分钟）', '参加 2 轮技术 / 业务面试', '通过后确认实习起止时间与签证安排'],
+      ko: ['coupang.jobs 접속 후 “Intern” 검색 및 Korea 선택', '영문 이력서와 GitHub/프로젝트 링크 제출', '온라인 코딩 테스트 완료 (약 90분)', '기술·비즈니스 면접 2회 진행', '합격 후 인턴 기간과 비자 일정 확정'],
+      en: ['Open coupang.jobs, search “Intern” and select Korea', 'Submit your English CV and GitHub or project links', 'Complete the online coding assessment (~90 minutes)', 'Attend two technical / business interviews', 'Once accepted, confirm internship dates and visa arrangements']
+    },
+    jdSnapshot: {
+      zh: {
+        intro: 'Coupang 是韩国最大的电商平台之一，履约网络与数据系统是其核心竞争力。本实习为期 12 周，你将加入平台或供应链技术团队，独立负责一个可量化指标改进项目，并参与每周业务复盘。',
+        responsibilities: ['参与履约网络或卖家工具的数据管道开发', '用 Python / SQL 分析配送时效、履约成本等指标', '制作可视化看板并跟踪实验效果', '在结项会上汇报项目结果与后续建议'],
+        requirements: ['计算机、数据科学、工业工程等相关专业在读', '熟练 Python 与 SQL，理解基础算法与数据结构', '英文可作为工作语言', '持 D-2 或 D-10 签证，可完成 12 周实习'],
+        preferred: ['有电商 / 物流数据分析项目经验', '熟悉 AWS 或大数据工具（Spark / Airflow）', 'TOPIK 3 级以上'],
+        notice: {
+          period: '2027-06-28 ~ 2027-09-18（12 周）',
+          hours: '弹性 40 小时/周，核心时间 10:00–16:00',
+          stipend: '月薪 300 万韩元（税前）',
+          visa: 'D-2 假期许可或 D-10',
+          conversion: '表现优秀者可转正为初级工程师'
+        },
+        noticeNote: '以上为演示用示例条款，实际以 Coupang 官方招聘公告为准。'
+      },
+      ko: {
+        intro: '쿠팡은 한국 최대 이커머스 플랫폼 중 하나로, 풀필먼트 네트워크와 데이터 시스템이 핵심 경쟁력입니다. 12주 인턴십 동안 플랫폼 또는 공급망 기술 팀에 합류해 정량화 가능한 지표 개선 프로젝트를 독립적으로 수행하고 주간 비즈니스 리뷰에 참여합니다.',
+        responsibilities: ['풀필먼트 네트워크 또는 셀러 도구의 데이터 파이프라인 개발 참여', 'Python / SQL로 배송 리드타임, 이행 원가 등 지표 분석', '대시보드를 만들고 실험 성과 추적', '결과 발표회에서 프로젝트 성과와 후속 제안 공유'],
+        requirements: ['컴퓨터공학·데이터사이언스·산업공학 등 관련 전공 재학', 'Python / SQL 능숙, 기초 알고리즘·자료구조 이해', '영어 업무 가능', 'D-2 또는 D-10 비자로 12주 인턴 가능'],
+        preferred: ['이커머스·물류 데이터 분석 프로젝트 경험', 'AWS 또는 빅데이터 도구(Spark / Airflow) 경험', 'TOPIK 3급 이상'],
+        notice: {
+          period: '2027-06-28 ~ 2027-09-18 (12주)',
+          hours: '주 40시간 탄력 근무, 코어타임 10:00–16:00',
+          stipend: '월 300만 원 (세전)',
+          visa: 'D-2 방학 중 취업 허가 또는 D-10',
+          conversion: '우수 인턴은 주니어 엔지니어 정규직 전환 가능'
+        },
+        noticeNote: '위 내용은 데모용 예시이며, 실제 조건은 쿠팡 공식 채용 공고를 따릅니다.'
+      },
+      en: {
+        intro: 'Coupang is one of Korea’s largest e-commerce platforms, with fulfillment networks and data systems at its core. Over 12 weeks you join a platform or supply-chain tech team, independently own a measurable metric-improvement project and join weekly business reviews.',
+        responsibilities: ['Contribute to data pipelines for fulfillment networks or seller tools', 'Analyze delivery lead time and fulfillment cost with Python / SQL', 'Build dashboards and track experiment results', 'Present outcomes and follow-up recommendations at the closing review'],
+        requirements: ['Studying computer science, data science, industrial engineering or similar', 'Strong Python and SQL; solid algorithms and data structures', 'English as a working language', 'D-2 or D-10 visa enabling a 12-week internship'],
+        preferred: ['E-commerce or logistics data project experience', 'AWS or big-data tooling (Spark / Airflow)', 'TOPIK 3 or above'],
+        notice: {
+          period: 'Jun 28 – Sep 18, 2027 (12 weeks)',
+          hours: 'Flexible 40 hrs/week with 10:00–16:00 core hours',
+          stipend: 'KRW 3.0M/month (gross)',
+          visa: 'D-2 vacation permit or D-10',
+          conversion: 'Top interns can convert to junior engineer roles'
+        },
+        noticeNote: 'Illustrative demo terms only; actual conditions follow Coupang’s official posting.'
+      }
+    }
+  },
+'nongshim-sourcing': {
+    isDemo: true,
+    applyUrl: null,
+    careerHomeUrl: 'https://www.nongshim.com/',
+    applicationPath: {
+      zh: ['打开农心招聘页面（nongshim.com → 채용）', '注册会员并搜索 “글로벌 소싱” 或 “구매”', '填写韩文履历书与自我介绍书', '上传 TOPIK 5 级以上成绩、在学证明与签证复印件', '提交后等待笔试 / 面试通知'],
+      ko: ['농심 채용 페이지(nongshim.com → 채용) 접속', '회원가입 후 “글로벌 소싱” 또는 “구매” 검색', '한국어 이력서와 자기소개서 작성', 'TOPIK 5급 이상 성적, 재학증명서, 비자 사본 업로드', '제출 후 필기·면접 안내 대기'],
+      en: ['Open Nongshim careers (nongshim.com → 채용)', 'Register and search “글로벌 소싱” or “구매”', 'Complete the Korean CV and self-introduction', 'Upload TOPIK 5+ score, enrollment certificate and visa copy', 'Submit and await the written test / interview notice']
+    },
+    jdSnapshot: {
+      zh: {
+        intro: '农心全球采购团队负责原材料寻源、供应商开发与成本管理。本实习为冬季滚动招聘、约 6 个月，工作地点在首尔大方洞总部。你将参与比价、成本结构分析与韩文合同审阅，并与韩国本地供应商直接沟通。',
+        responsibilities: ['收集并比较全球原料报价，维护比价表', '分析成本结构并提出降本建议', '审阅韩文合同条款，整理风险点清单', '协助供应商开发与新原料寻源项目'],
+        requirements: ['采购、贸易、食品科学等相关专业在读', 'TOPIK 5 级以上，能阅读韩文合同', '熟练使用 Excel，具备基础财务 / 成本概念', '持 D-2 或 D-10 签证，可实习 6 个月'],
+        preferred: ['有采购或食品行业实习经历', '了解中国食品原料市场', '会使用 SAP'],
+        notice: {
+          period: '2026-12-07 ~ 2027-06-06（6 个月）',
+          hours: '周一至周五 08:30–17:30，40 小时/周',
+          stipend: '月薪 240 万韩元（税前）',
+          visa: 'D-2 假期许可或 D-10；需 TOPIK 5 级以上',
+          conversion: '6 个月后评估转正'
+        },
+        noticeNote: '以上为演示用示例条款，实际以农心官方招聘公告为准。'
+      },
+      ko: {
+        intro: '농심 글로벌 소싱 팀은 원자재 소싱, 공급사 개발, 원가 관리를 담당합니다. 겨울 상시 채용으로 약 6개월간 서울 대방동 본사에서 근무하며, 단가 비교, 원가 구조 분석, 한국어 계약서 검토와 국내 공급사 커뮤니케이션을 수행합니다.',
+        responsibilities: ['글로벌 원자재 견적을 수집·비교하고 단가 비교표 유지', '원가 구조를 분석해 절감 제안 도출', '한국어 계약서 조항을 검토하고 리스크 목록 정리', '공급사 개발과 신규 원료 소싱 프로젝트 지원'],
+        requirements: ['구매·무역·식품과학 관련 전공 재학', 'TOPIK 5급 이상, 한국어 계약서 독해 가능', 'Excel 능숙, 기초 재무·원가 개념 이해', 'D-2 또는 D-10 비자로 6개월 인턴 가능'],
+        preferred: ['구매 또는 식품 업계 인턴 경험', '중국 식품 원료 시장 이해', 'SAP 사용 가능'],
+        notice: {
+          period: '2026-12-07 ~ 2027-06-06 (6개월)',
+          hours: '월–금 08:30–17:30, 주 40시간',
+          stipend: '월 240만 원 (세전)',
+          visa: 'D-2 방학 중 취업 허가 또는 D-10, TOPIK 5급 이상 필요',
+          conversion: '6개월 후 정규직 전환 평가'
+        },
+        noticeNote: '위 내용은 데모용 예시이며, 실제 조건은 농심 공식 채용 공고를 따릅니다.'
+      },
+      en: {
+        intro: 'Nongshim’s global sourcing team owns ingredient sourcing, supplier development and cost management. This rolling winter roughly six-month internship at the Daebang-dong HQ covers price benchmarking, cost-structure analysis and Korean contract review, with direct contact with local suppliers.',
+        responsibilities: ['Collect and compare global ingredient quotes; maintain benchmarking sheets', 'Analyze cost structures and propose savings ideas', 'Review Korean contract clauses and compile risk lists', 'Support supplier development and new-ingredient sourcing projects'],
+        requirements: ['Studying sourcing, trade, food science or related', 'TOPIK 5 or above; able to read Korean contracts', 'Strong Excel and basic finance / costing concepts', 'D-2 or D-10 visa enabling a 6-month internship'],
+        preferred: ['Prior sourcing or food-industry internship', 'Knowledge of China’s food-ingredient market', 'SAP familiarity'],
+        notice: {
+          period: 'Dec 7, 2026 – Jun 6, 2027 (6 months)',
+          hours: 'Mon–Fri 08:30–17:30, 40 hrs/week',
+          stipend: 'KRW 2.4M/month (gross)',
+          visa: 'D-2 vacation permit or D-10; TOPIK 5+ required',
+          conversion: 'Permanent conversion reviewed after 6 months'
+        },
+        noticeNote: 'Illustrative demo terms only; actual conditions follow Nongshim’s official posting.'
+      }
+    }
+  },
+  'shein-korea': {
+    isDemo: true,
+    applyUrl: null,
+    careerHomeUrl: 'https://www.sheingroup.com/',
+    applicationPath: {
+      zh: ['打开 SHEIN 招聘主页（sheingroup.com → Careers）', '搜索 “Korea” 或 “Market Expansion”', '提交中英双语简历与作品集', '完成 1 轮业务面试与 1 个试做任务', '通过后确认远程协作方式与周期'],
+      ko: ['SHEIN 채용 페이지(sheingroup.com → Careers) 접속', '“Korea” 또는 “Market Expansion” 검색', '중영문 이력서와 포트폴리오 제출', '비즈니스 면접 1회와 과제 테스트 1개 진행', '합격 후 원격 협업 방식과 기간 확정'],
+      en: ['Open SHEIN careers (sheingroup.com → Careers)', 'Search “Korea” or “Market Expansion”', 'Submit a bilingual CV and portfolio', 'Complete one business interview and one trial task', 'Confirm the remote setup and duration after acceptance']
+    },
+    jdSnapshot: {
+      zh: {
+        intro: 'SHEIN 韩国站团队负责本地选品、达人合作与内容运营，支持中韩跨境供应链。本实习为滚动招聘、3–6 个月、可远程，面向中文流利的中国海归与在韩留学生。你将直接参与韩国市场选品与投放执行。',
+        responsibilities: ['分析韩国女装 / 配饰价格带，输出选品清单', '通过 Instagram、TikTok 联系韩国达人并跟进合作', '协助本地化内容与促销活动执行', '每周输出选品与投放数据复盘'],
+        requirements: ['中文母语或流利，韩语 TOPIK 3 级以上', '对电商、社媒内容有强烈兴趣', '能远程协作、每周投入 20 小时以上', '持 D-2 / D-10 签证或符合远程实习条件（需确认校方规定）'],
+        preferred: ['有选品、达人营销或内容运营经验', '熟悉 SHEIN / TikTok 生态', '会基础数据分析（Excel / Looker Studio）'],
+        notice: {
+          period: '滚动招聘，实习期 3–6 个月',
+          hours: '远程，每周 20 小时以上，时间灵活',
+          stipend: '月补贴 4,000–6,000 元人民币（或按项目结算）',
+          visa: '远程实习；在韩线下活动需符合 D-2 规定',
+          conversion: '表现优秀者可转正为韩国站运营岗'
+        },
+        noticeNote: '以上为演示用示例条款，实际以 SHEIN 官方招聘公告为准。'
+      },
+      ko: {
+        intro: '쉬인 한국몰 팀은 현지 상품 선정, 인플루언서 협업, 콘텐츠 운영을 담당하며 한중 크로스보더 공급망을 지원합니다. 상시 채용으로 3–6개월, 원격 근무 가능하며 중국어가 유창한 중국 유학생·귀국 인재를 대상으로 합니다. 한국 시장 선정과 집행을 직접 수행합니다.',
+        responsibilities: ['한국 여성복·액세서리 가격대를 분석해 상품 선정 리스트 작성', 'Instagram, TikTok으로 한국 인플루언서와 협업 진행', '현지화 콘텐츠와 프로모션 집행 지원', '주간 상품 선정·집행 데이터 리뷰 작성'],
+        requirements: ['중국어 모국어 또는 유창, TOPIK 3급 이상', '이커머스·SNS 콘텐츠에 대한 높은 관심', '원격 협업 가능, 주 20시간 이상 투입', 'D-2 / D-10 비자 또는 원격 인턴 가능 (학교 규정 확인 필요)'],
+        preferred: ['상품 선정·인플루언서 마케팅·콘텐츠 운영 경험', 'SHEIN / TikTok 생태계 이해', '기초 데이터 분석 가능 (Excel / Looker Studio)'],
+        notice: {
+          period: '상시 채용, 인턴 기간 3–6개월',
+          hours: '원격, 주 20시간 이상, 시간 유연',
+          stipend: '월 4,000–6,000 위안 (또는 프로젝트 정산)',
+          visa: '원격 인턴, 국내 오프라인 활동 시 D-2 규정 준수 필요',
+          conversion: '우수 인턴은 한국몰 운영 정규직 전환 가능'
+        },
+        noticeNote: '위 내용은 데모용 예시이며, 실제 조건은 SHEIN 공식 채용 공고를 따릅니다.'
+      },
+      en: {
+        intro: 'SHEIN Korea owns local product selection, creator partnerships and content operations, backed by the Korea-China supply chain. This rolling 3–6 month remote-friendly internship targets fluent-Chinese returnees and students in Korea. You will directly run Korea market selection and campaigns.',
+        responsibilities: ['Analyze Korean womenswear / accessory price bands and produce selection lists', 'Reach out to Korean creators on Instagram and TikTok and manage partnerships', 'Support localized content and campaign execution', 'Deliver weekly selection and campaign performance reviews'],
+        requirements: ['Native or fluent Chinese; TOPIK 3 or above in Korean', 'Strong interest in e-commerce and social content', 'Able to work remotely 20+ hours per week', 'D-2 / D-10 visa or remote eligibility (check school rules)'],
+        preferred: ['Selection, creator marketing or content-ops experience', 'Familiarity with SHEIN / TikTok ecosystems', 'Basic data analysis (Excel / Looker Studio)'],
+        notice: {
+          period: 'Rolling; 3–6 month internship',
+          hours: 'Remote, 20+ hrs/week with flexible schedule',
+          stipend: 'CNY 4,000–6,000/month (or per-project fee)',
+          visa: 'Remote internship; offline activities in Korea must follow D-2 rules',
+          conversion: 'Top interns can convert to Korea operations roles'
+        },
+        noticeNote: 'Illustrative demo terms only; actual conditions follow SHEIN’s official posting.'
+      }
+    }
+  }
+};
+
+JOBS.forEach(job => {
+  Object.assign(job, JOB_DETAILS[job.id] || {});
+  delete job.link;
+  if (!job.jobType) job.jobType = 'intern';
+});
+
+const STORAGE_KEY = 'cbc_state_v1';
+const DEFAULT_FILTERS = () => ({ market: 'all', industry: 'all', func: 'all', period: 'all', type: 'all', visa: 'all', language: 'all', jobType: 'all', q: '' });
+const DEFAULT_PREFS = () => ({ visa: 'D-2', topik: '4', functions: ['supply', 'marketing'], background: ['business'] });
+
+const { createApp } = Vue;
+
+createApp({
+  data() {
+    return {
+      lang: 'zh',
+      langs: [
+        { code: 'zh', short: '中', label: '简体中文' },
+        { code: 'ko', short: '한', label: '한국어' },
+        { code: 'en', short: 'EN', label: 'English' }
+      ],
+      jobs: JOBS,
+      dataMode: 'demo',
+      dataLoading: true,
+      fallbackUsed: false,
+      liveSources: [],
+      monitor: { lastScan: null, nextScan: null, newCount: 0, updatedDeadlineCount: 0, totalJobs: 0 },
+      prefs: DEFAULT_PREFS(),
+      filters: DEFAULT_FILTERS(),
+      activeScenario: null,
+      profileOpen: true,
+      mobileFiltersOpen: false,
+      activeJob: null,
+      bookmarks: [],
+      applied: [],
+      checks: {},
+      toast: { show: false, msg: '' },
+      toastTimer: null,
+      scenarioList: [
+        { key: 'summer27', label: 'sc.summer27' },
+        { key: 'seoulOffice', label: 'sc.seoulOffice' },
+        { key: 'globalTrack', label: 'sc.globalTrack' },
+        { key: 'chinaReturnee', label: 'sc.chinaReturnee' },
+        { key: 'remote', label: 'sc.remote' },
+        { key: 'noKorean', label: 'sc.noKorean' }
+      ],
+      marketOptions: ['all', 'seoul', 'china', 'remote'],
+      functionOptions: ['marketing', 'supply', 'sales', 'tech', 'pm', 'finance', 'design', 'hr', 'other'],
+      bgOptions: ['business', 'tech', 'logistics', 'design'],
+      filterGroups: [
+        { key: 'industry', title: 'industryTitle', prefix: 'industry.', options: ['all', 'fmcg', 'logistics', 'tech', 'auto', 'semi', 'pharma', 'finance', 'food', 'consulting', 'other'] },
+        { key: 'func', title: 'functionTitle', prefix: 'function.', options: ['all', 'marketing', 'supply', 'sales', 'tech', 'pm', 'finance', 'design', 'hr', 'other'] },
+        { key: 'period', title: 'periodTitle', prefix: 'period.', options: ['all', 'winter', 'summer', 'anytime'] },
+        { key: 'jobType', title: 'jobTypeTitle', prefix: 'jobtype.', options: ['all', 'intern', 'contract', 'full-time'] },
+        { key: 'type', title: 'typeTitle', prefix: 'type.', options: ['all', 'experience', 'convert'] },
+        { key: 'visa', title: 'visaTitle', prefix: 'visa.', options: ['all', 'L1', 'L2', 'L3', 'L4'] },
+        { key: 'language', title: 'langTitle', prefix: 'lang.', options: ['all', 'en', 'ko3', 'ko5'] }
+      ]
+    };
+  },
+
+  computed: {
+    liveCount() {
+      return this.jobs.filter(j => this.isLive(j) && j.visa !== 'L4').length;
+    },
+    monitorStatusText() {
+      if (!this.monitor.lastScan) return this.t('radarText');
+      return this.t('monitorStatus')
+        .replace('{last}', this.formatDateTime(this.monitor.lastScan))
+        .replace('{n}', this.monitor.newCount);
+    },
+    filteredJobs() {
+      const terms = (this.filters.q || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
+      return this.jobs
+        .filter(j => this.isLive(j) && j.visa !== 'L4')
+        .filter(j => this.filters.market === 'all' || j.markets.includes(this.filters.market))
+        .filter(j => this.filters.industry === 'all' || j.industry === this.filters.industry)
+        .filter(j => this.filters.func === 'all' || j.function === this.filters.func)
+        .filter(j => this.filters.period === 'all' || j.period === this.filters.period)
+        .filter(j => this.filters.jobType === 'all' || j.jobType === this.filters.jobType)
+        .filter(j => this.filters.type === 'all' || j.type === this.filters.type)
+        .filter(j => this.filters.visa === 'all' || j.visa === this.filters.visa)
+        .filter(j => this.filters.language === 'all' || j.language === this.filters.language)
+        .filter(j => !terms.length || terms.every(term => this.haystack(j).includes(term)))
+        .map(j => ({ job: j, score: this.scoreOf(j).total }))
+        .sort((a, b) => {
+          const internRank = (item) => (item.job.jobType === 'intern' ? 0 : 1);
+          return internRank(a) - internRank(b) || b.score - a.score || this.daysLeft(a.job) - this.daysLeft(b.job);
+        })
+        .map(x => x.job);
+    }
+  },
+
+  watch: {
+    lang() { this.save(); },
+    prefs: { handler() { this.save(); }, deep: true },
+    bookmarks: { handler() { this.save(); }, deep: true },
+    applied: { handler() { this.save(); }, deep: true }
+  },
+
+  created() {
+    this.load();
+    this.restoreJobFromHash();
+    this.hydrateLiveJobs();
+    this.hydrateMonitorStatus();
+    document.documentElement.lang = this.lang === 'zh' ? 'zh-CN' : this.lang;
+  },
+
+  mounted() {
+    this.onKey = (e) => { if (e.key === 'Escape') this.closeJob(); };
+    this.onHash = () => this.restoreJobFromHash(true);
+    window.addEventListener('keydown', this.onKey);
+    window.addEventListener('hashchange', this.onHash);
+  },
+
+  beforeUnmount() {
+    window.removeEventListener('keydown', this.onKey);
+    window.removeEventListener('hashchange', this.onHash);
+  },
+
+  methods: {
+    t(key) {
+      const dict = I18N[this.lang] || I18N.zh;
+      return dict[key] !== undefined ? dict[key] : key;
+    },
+    L(obj) {
+      if (obj === null || obj === undefined) return '';
+      if (typeof obj === 'string') return obj;
+      if (Array.isArray(obj)) return obj;
+      return obj[this.lang] || obj.zh || '';
+    },
+    tmpl(key, n) {
+      return this.t(key).replace('{n}', n);
+    },
+    setLang(code) {
+      if (!I18N[code]) return;
+      this.lang = code;
+      document.documentElement.lang = code === 'zh' ? 'zh-CN' : code;
+      this.save();
+    },
+    setPref(key, value) {
+      this.prefs[key] = value;
+    },
+    togglePrefFn(f) {
+      const i = this.prefs.functions.indexOf(f);
+      if (i > -1) this.prefs.functions.splice(i, 1);
+      else this.prefs.functions.push(f);
+    },
+    togglePrefBg(b) {
+      const i = this.prefs.background.indexOf(b);
+      if (i > -1) this.prefs.background.splice(i, 1);
+      else this.prefs.background.push(b);
+    },
+    setFilter(key, value) {
+      this.filters[key] = value;
+      this.activeScenario = null;
+    },
+    resetAll() {
+      this.filters = DEFAULT_FILTERS();
+      this.activeScenario = null;
+    },
+    resetFilters() {
+      this.resetAll();
+      this.showToast(this.t('toastReset'));
+    },
+    toggleScenario(key) {
+      if (this.activeScenario === key) {
+        this.resetAll();
+        return;
+      }
+      this.resetAll();
+      this.activeScenario = key;
+      const map = {
+        summer27: { period: 'summer' },
+        seoulOffice: { market: 'seoul', language: 'en' },
+        globalTrack: { visa: 'L1' },
+        chinaReturnee: { market: 'china' },
+        remote: { market: 'remote' },
+        noKorean: { language: 'en' }
+      };
+      Object.assign(this.filters, map[key] || {});
+    },
+    daysLeft(job) {
+      if (!job.deadline) return 9999;
+      const time = job.deadline instanceof Date ? job.deadline.getTime() : new Date(job.deadline).getTime();
+      if (!Number.isFinite(time)) return 9999;
+      return Math.ceil((time - Date.now()) / DAY);
+    },
+    isLive(job) {
+      return this.daysLeft(job) >= 0;
+    },
+    deadlineText(job) {
+      if (!job.deadline) return this.t('rollingDeadline');
+      const d = this.daysLeft(job);
+      if (d < 0) return this.t('expired');
+      if (d === 0) return this.t('todayDeadline');
+      return `${d}${this.t('daysUnit')}`;
+    },
+    deadlineClass(job) {
+      if (!job.deadline) return 'text-slate-600 bg-slate-50 border-slate-200';
+      return this.daysLeft(job) <= 10
+        ? 'text-red-600 bg-red-50 border-red-200'
+        : 'text-slate-600 bg-slate-50 border-slate-200';
+    },
+    visaPoints(job) {
+      const table = this.prefs.visa === 'D-2'
+        ? { L1: 30, L2: 26, L3: 18, L4: 0 }
+        : { L1: 27, L2: 30, L3: 24, L4: 0 };
+      return table[job.visa] || 0;
+    },
+    langPoints(job) {
+      const topik = parseInt(this.prefs.topik, 10) || 0;
+      if (job.language === 'en') return 30;
+      if (job.language === 'ko3') return topik >= 4 ? 30 : topik === 3 ? 26 : 16;
+      if (job.language === 'ko5') return topik >= 5 ? 30 : topik === 4 ? 21 : topik === 3 ? 12 : 6;
+      return 0;
+    },
+    funcPoints(job) {
+      if (this.prefs.functions.includes(job.function)) return 25;
+      const related = RELATED[job.function] || [];
+      return related.some(f => this.prefs.functions.includes(f)) ? 16 : 8;
+    },
+    bgPoints(job) {
+      const background = job.background || [];
+      const overlap = background.filter(b => this.prefs.background.includes(b)).length;
+      return overlap >= 2 ? 15 : overlap === 1 ? 12 : 4;
+    },
+    scoreOf(job) {
+      const visa = this.visaPoints(job);
+      const lang = this.langPoints(job);
+      const func = this.funcPoints(job);
+      const bg = this.bgPoints(job);
+      return { visa, lang, func, bg, total: Math.min(100, visa + lang + func + bg) };
+    },
+    scoreColor(job) {
+      const s = this.scoreOf(job).total;
+      if (s >= 85) return '#16A34A';
+      if (s >= 70) return '#0A66C2';
+      if (s >= 55) return '#D97706';
+      return '#64748B';
+    },
+    ringDash(job) {
+      return `${(this.scoreOf(job).total * 0.9739).toFixed(1)} 100`;
+    },
+    breakdown(job) {
+      const s = this.scoreOf(job);
+      return [
+        { key: 'visa', label: 'visaTitle', value: s.visa, max: 30 },
+        { key: 'lang', label: 'langTitle', value: s.lang, max: 30 },
+        { key: 'func', label: 'functionTitle', value: s.func, max: 25 },
+        { key: 'bg', label: 'bgTitle', value: s.bg, max: 15 }
+      ];
+    },
+    facts(job) {
+      const rows = [
+        { label: this.t('drawerLocation'), value: [this.L(job.location), this.L(job.district)].filter(Boolean).join(' · ') },
+        { label: this.t('drawerPeriod'), value: this.t('dtag.' + job.period) },
+        { label: this.t('drawerType'), value: this.t('dtag.' + job.type) },
+        { label: this.t('drawerVisa'), value: this.t('visa.' + job.visa) },
+        { label: this.t('drawerLanguage'), value: this.t('dtag.' + job.language) }
+      ];
+      if (job.postedAt) {
+        rows.push({ label: this.t('drawerPosted'), value: this.formatLooseDate(job.postedAt) });
+      }
+      rows.push({
+        label: this.t('drawerDeadline'),
+        value: job.deadline ? `${this.formatDate(job.deadline)} · ${this.deadlineText(job)}` : this.t('rollingDeadline')
+      });
+      return rows;
+    },
+    marketCount(m) {
+      const base = this.jobs.filter(j => this.isLive(j) && j.visa !== 'L4');
+      if (m === 'all') return base.length;
+      return base.filter(j => j.markets.includes(m)).length;
+    },
+    badgeClass(b) {
+      const map = {
+        fortune: 'bg-amber-50 text-amber-700 border-amber-200',
+        chaebol: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+        unicorn: 'bg-violet-50 text-violet-700 border-violet-200',
+        leader: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        live: 'bg-emerald-50 text-emerald-700 border-emerald-200'
+      };
+      return map[b] || 'bg-slate-50 text-slate-600 border-slate-200';
+    },
+    visaChipClass(level) {
+      const map = {
+        L1: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        L2: 'bg-blue-50 text-blue-700 border-blue-200',
+        L3: 'bg-amber-50 text-amber-700 border-amber-200',
+        L4: 'bg-red-50 text-red-700 border-red-200'
+      };
+      return map[level] || 'bg-slate-50 text-slate-600 border-slate-200';
+    },
+    typeChipClass(type) {
+      return type === 'experience'
+        ? 'bg-teal-50 text-teal-700 border-teal-200'
+        : 'bg-violet-50 text-violet-700 border-violet-200';
+    },
+    jobTypeChipClass(type) {
+      return {
+        intern: 'bg-teal-50 text-teal-700 border-teal-200',
+        contract: 'bg-amber-50 text-amber-700 border-amber-200',
+        'full-time': 'bg-blue-50 text-blue-700 border-blue-200',
+        unknown: 'bg-slate-50 text-slate-600 border-slate-200'
+      }[type] || 'bg-slate-50 text-slate-600 border-slate-200';
+    },
+    haystack(job) {
+      if (!job._hay) {
+        const parts = ['title', 'company', 'location', 'district', 'summary'].map(k => [job[k].zh, job[k].ko, job[k].en].join(' '));
+        parts.push(job.industry, job.function, job.period, job.type, job.jobType, job.visa, job.language, ...(job.keywords || []));
+        job._hay = parts.join(' ').toLowerCase();
+      }
+      return job._hay;
+    },
+    formatDate(date) {
+      const value = date instanceof Date ? date : new Date(date);
+      if (Number.isNaN(value.getTime())) return '';
+      const locale = { zh: 'zh-CN', ko: 'ko-KR', en: 'en-US' }[this.lang] || 'en-US';
+      return new Intl.DateTimeFormat(locale, { year: 'numeric', month: 'short', day: 'numeric' }).format(value);
+    },
+    formatLooseDate(value) {
+      const date = new Date(value);
+      return Number.isNaN(date.getTime()) ? String(value || '') : this.formatDate(date);
+    },
+    formatDateTime(value) {
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return String(value || '');
+      const locale = { zh: 'zh-CN', ko: 'ko-KR', en: 'en-US' }[this.lang] || 'en-US';
+      return new Intl.DateTimeFormat(locale, {
+        month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
+      }).format(date);
+    },
+    tri(value) {
+      const text = value === null || value === undefined ? '' : value;
+      return { zh: text, ko: text, en: text };
+    },
+    initials(name) {
+      const cleaned = String(name || '')
+        .replace(/^\(주\)\s*/g, '')
+        .replace(/^㈜\s*/g, '')
+        .replace(/^\[[^\]]+\]\s*/g, '')
+        .trim();
+      const parts = cleaned.split(/\s+/).filter(Boolean);
+      if (!parts.length) return 'CB';
+      if (parts.length > 1) return (parts[0][0] + parts[1][0]).toUpperCase();
+      return parts[0].slice(0, 2).toUpperCase();
+    },
+    logoColor(name) {
+      const palette = ['#0A66C2', '#7C3AED', '#DB2777', '#059669', '#D97706', '#DC2626', '#0891B2', '#4F46E5'];
+      let hash = 0;
+      for (const ch of String(name || '')) hash = (hash * 31 + ch.charCodeAt(0)) % 9973;
+      return palette[hash % palette.length];
+    },
+    mapLiveJob(raw, index) {
+      if (!raw || !raw.title || !raw.company) return null;
+      const visaRaw = String(raw.visaCategory || raw.visaCatgory || '').toLowerCase();
+      if (visaRaw === 'blocked') return null;
+      const source = raw.source || 'harvest';
+      const title = String(raw.title);
+      const company = String(raw.company);
+      const location = String(raw.location || 'Korea');
+      const market = String(raw.market || 'KR').toUpperCase();
+      const markets = [market === 'CN' ? 'china' : 'seoul'];
+      if (/remote|원격|远程/i.test(`${location} ${title}`)) markets.push('remote');
+
+      const industry = ['fmcg', 'logistics', 'tech', 'auto', 'semi', 'pharma', 'finance', 'food', 'consulting', 'other'].includes(raw.industry) ? raw.industry : 'other';
+      const functionRole = ['marketing', 'supply', 'sales', 'tech', 'pm', 'finance', 'design', 'hr', 'other'].includes(raw.functionRole) ? raw.functionRole : 'other';
+      const periodMap = { summer: 'summer', winter: 'winter', 'in-semester': 'anytime', 'six-month': 'anytime', 'full-time': 'anytime', anytime: 'anytime' };
+      const period = periodMap[String(raw.periodCategory || '').toLowerCase()] || 'anytime';
+      const typeRaw = String(raw.internTypeCategory || '').toLowerCase();
+      const type = (typeRaw === 'conversation-track' || typeRaw === 'convert') ? 'convert' : 'experience';
+      const jobTypeRaw = String(raw.jobType || '').toLowerCase();
+      const jobType = ['intern', 'contract', 'full-time'].includes(jobTypeRaw) ? jobTypeRaw : 'unknown';
+      const visaMap = { d2_full: 'L1', d2_intl: 'L1', likely_d2: 'L1', d10_e7: 'L2', china_free: 'L2', unknown: 'L3', blocked: 'L4', l1: 'L1', l2: 'L2', l3: 'L3', l4: 'L4' };
+      const visa = visaMap[visaRaw] || 'L3';
+      const langMap = { english: 'en', topik4: 'ko3', topik56: 'ko5', zh_native: 'en', unknown: 'ko3', en: 'en', ko3: 'ko3', ko5: 'ko5' };
+      const language = langMap[String(raw.langCategory || '').toLowerCase()] || 'ko3';
+      const deadline = raw.deadline ? new Date(raw.deadline) : null;
+      const jd = raw.jdSnapshot || {};
+      const notice = {};
+      Object.entries(jd.hiringNotice || {}).forEach(([key, value]) => {
+        if (value !== null && value !== undefined && String(value).trim()) notice[key] = String(value);
+      });
+      const snapshot = {
+        intro: jd.intro || `${company} · ${title}`,
+        responsibilities: Array.isArray(jd.responsibilities) ? jd.responsibilities : [],
+        requirements: Array.isArray(jd.requirments) ? jd.requirments : (Array.isArray(jd.requirements) ? jd.requirements : []),
+        preferred: Array.isArray(jd.preferred) ? jd.preferred : [],
+        notice,
+        noticeNote: ''
+      };
+      const backgrounds = {
+        marketing: ['business', 'design'],
+        supply: ['business', 'logistics'],
+        sales: ['business'],
+        tech: ['tech'],
+        pm: ['business'],
+        finance: ['business'],
+        design: ['design'],
+        hr: ['business'],
+        other: ['business']
+      };
+
+      return {
+        id: `live-${source}-${index}`,
+        logo: this.initials(company),
+        logoBg: this.logoColor(company),
+        badge: 'live',
+        sourceName: raw.sourceName || source,
+        company: this.tri(company),
+        title: this.tri(title),
+        location: this.tri(location),
+        district: this.tri(''),
+        markets,
+        industry,
+        function: functionRole,
+        period,
+        type,
+        jobType,
+        visa,
+        language,
+        visaConfidence: raw.visaConfidence || null,
+        visaTier: raw.visaTier || null,
+        visaMatchedKeyword: raw.visaMatchedKeyword || '',
+        background: backgrounds[functionRole] || ['business'],
+        deadline,
+        postedAt: raw.postedAt || null,
+        summary: this.tri(snapshot.intro),
+        alumni: { foreign: null, lang: this.tri('—'), culture: this.tri('') },
+        skills: this.tri([]),
+        pitch: this.tri(''),
+        checklist: this.tri([]),
+        applicationPath: null,
+        jdSnapshot: { zh: snapshot, ko: snapshot, en: snapshot },
+        applyUrl: raw.applyUrl || raw.careerHomeUrl || '',
+        careerHomeUrl: raw.careerHomeUrl || raw.applyUrl || '',
+        isDemo: false,
+        isHarvested: true,
+        keywords: [raw.sourceName || '', company, title, location, industry, functionRole]
+      };
+    },
+    async hydrateMonitorStatus() {
+      try {
+        const response = await fetch(`./harvester/monitor_status.json?ts=${Date.now()}`, { cache: 'no-store' });
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        const status = await response.json();
+        this.monitor = { ...this.monitor, ...status };
+      } catch (error) {
+        // The static radar copy remains if monitoring has never run.
+      }
+    },
+    async hydrateLiveJobs() {
+      try {
+        const response = await fetch(`./jobs_data.json?ts=${Date.now()}`, { cache: 'no-store' });
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        const payload = await response.json();
+        const rows = Array.isArray(payload) ? payload : (Array.isArray(payload.jobs) ? payload.jobs : []);
+        const mapped = rows.map((row, index) => this.mapLiveJob(row, index)).filter(Boolean);
+        if (!mapped.length) throw new Error('empty dataset');
+        this.jobs = mapped;
+        this.dataMode = 'live';
+        this.liveSources = [...new Set(mapped.map(job => job.sourceName).filter(Boolean))];
+        this.activeJob = null;
+        this.restoreJobFromHash();
+      } catch (error) {
+        this.dataMode = 'demo';
+        this.jobs = JOBS;
+        this.fallbackUsed = true;
+      } finally {
+        this.dataLoading = false;
+      }
+    },
+    openJob(job) {
+      this.activeJob = job;
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      try { history.replaceState(null, '', '#job/' + job.id); } catch (e) {}
+    },
+    closeJob() {
+      this.activeJob = null;
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    },
+    restoreJobFromHash(closeIfMissing) {
+      const match = /^#job\/(.+)$/.exec(location.hash);
+      if (!match) {
+        if (closeIfMissing) this.activeJob = null;
+        return;
+      }
+      const job = this.jobs.find(j => j.id === match[1]);
+      if (job) {
+        this.activeJob = job;
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      }
+    },
+    jdOf(job) {
+      return (job.jdSnapshot && (job.jdSnapshot[this.lang] || job.jdSnapshot.zh)) || { responsibilities: [], requirements: [], preferred: [], notice: {}, noticeNote: '', intro: '' };
+    },
+    noticeRows(job) {
+      const jd = this.jdOf(job);
+      const order = ['period', 'hours', 'stipend', 'visa', 'conversion', 'location'];
+      const notice = jd.notice || {};
+      return order
+        .filter(key => notice[key] !== null && notice[key] !== undefined && String(notice[key]).trim())
+        .map(key => ({ key, value: notice[key] }));
+    },
+    isChecked(id, i) {
+      return !!(this.checks[id] && this.checks[id][i]);
+    },
+    toggleCheck(id, i) {
+      const next = this.checks[id] ? [...this.checks[id]] : [];
+      next[i] = !next[i];
+      this.checks[id] = next;
+    },
+    toggleBookmark(id) {
+      const i = this.bookmarks.indexOf(id);
+      if (i > -1) {
+        this.bookmarks.splice(i, 1);
+        this.showToast(this.t('toastUnsaved'));
+      } else {
+        this.bookmarks.push(id);
+        this.showToast(this.t('toastSaved'));
+      }
+    },
+    toggleApplied(id) {
+      const i = this.applied.indexOf(id);
+      if (i > -1) {
+        this.applied.splice(i, 1);
+        this.showToast(this.t('toastUnapplied'));
+      } else {
+        this.applied.push(id);
+        this.showToast(this.t('toastApplied'));
+      }
+    },
+    showToast(msg) {
+      this.toast = { show: true, msg };
+      clearTimeout(this.toastTimer);
+      this.toastTimer = setTimeout(() => { this.toast.show = false; }, 2200);
+    },
+    scrollTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    save() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          lang: this.lang,
+          bookmarks: this.bookmarks,
+          applied: this.applied,
+          prefs: this.prefs
+        }));
+      } catch (e) {}
+    },
+    load() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const s = JSON.parse(raw);
+        if (s.lang && I18N[s.lang]) this.lang = s.lang;
+        if (Array.isArray(s.bookmarks)) this.bookmarks = s.bookmarks.filter(id => typeof id === 'string');
+        if (Array.isArray(s.applied)) this.applied = s.applied.filter(id => typeof id === 'string');
+        if (s.prefs && typeof s.prefs === 'object') {
+          const merged = { ...DEFAULT_PREFS(), ...s.prefs };
+          if (!Array.isArray(merged.functions)) merged.functions = DEFAULT_PREFS().functions;
+          if (!Array.isArray(merged.background)) merged.background = DEFAULT_PREFS().background;
+          this.prefs = merged;
+        }
+      } catch (e) {}
+    }
+  }
+}).mount('#app');
+</script>
+</body>
+</html>

@@ -1,0 +1,1331 @@
+{
+  "version": 1,
+  "lastScan": "2026-11-27T12:17:37Z",
+  "nextScan": "2026-11-30T12:17:37Z",
+  "intervalHours": 72,
+  "jobs": {
+    "dd239a437beaaa2586cf48f26b13341eda1f860e": {
+      "company": "네이버제트",
+      "title": "[NAVER Z] STYLZ 일본 콘텐츠 마케팅 체험형 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0574b9393fbdce5f5e24521364769aaffee14595": {
+      "company": "더파운더즈",
+      "title": "전략 RA (Research Assistant) 단기 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "b018f2ab3889e5b988569c91f6d01dd4837cac4c": {
+      "company": "앱솔브랩",
+      "title": "글로벌 리테일 마케팅 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "90d0dd474f5aed995afeb8ad8cbf6e356b72567c": {
+      "company": "바인드",
+      "title": "Marketer",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "fc993459c47d447c8e1ab94847757fc50339df9f": {
+      "company": "한국계량측정협회",
+      "title": "2026 미래내일 일경험 사업 인턴형 참여청년 모집",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "5260af20de1fa24ebb771ddc417fd3cdd2f5fd62": {
+      "company": "트립닷컴",
+      "title": "SEO Intern - Korea",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0bd5a90e1e0a69117fb34b6b71d01a7677e5580f": {
+      "company": "트립닷컴",
+      "title": "Site Operation Intern-KR",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "88e097052dcfc676fe265652394b5a73d3a8eac7": {
+      "company": "와디즈",
+      "title": "운영 인턴",
+      "location": "경기",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "2ff41faee2a1200f22c808327e72a679b0a63669": {
+      "company": "앱솔브랩",
+      "title": "동남아 인플루언서 마케팅 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "d1ff4ab0da99f6c0822ca1063f30a1d311ae2500": {
+      "company": "스노우(SNOW)",
+      "title": "[SNOW] 1월 전분야 체험형 인턴",
+      "location": "경기",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "53b10f474f12dbde4be79d47720abaed98660ebc": {
+      "company": "앱솔브랩",
+      "title": "중동 인플루언서 마케팅 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "bf80ddc7c7ff35ced193f6657b61b43b4a7ac203": {
+      "company": "앱솔브랩",
+      "title": "글로벌 영업 지원 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "01c8d7c0f8c063d5a16b90fc2987ec27a54d957a": {
+      "company": "이터널그룹",
+      "title": "콘텐츠 PD 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "154ef3a76cfcb25257ca37edb74df69c7de1127a": {
+      "company": "올리브인터내셔널",
+      "title": "인재풀 지원하기 (인턴)",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "412e23f27dd82cf0c769432931244e4950cd4899": {
+      "company": "텔루스 인터내셔널 에이아이 코리아",
+      "title": "Media Search Analyst - Korean (KR) 재택 파트타임 (직장병행)",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "314bc75bed79691b2fabf68909ec783a39297222": {
+      "company": "딜로이트 안진회계법인",
+      "title": "세무자문부문 Global Employer Services 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "9186c813fc543a76819bf6076ed373a568a75e86": {
+      "company": "(주)노타",
+      "title": "Admin Assistant (전환형)",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "45b3d9c1e7907cf1195a90d9fa6b481c4ac5930e": {
+      "company": "에이비티아시아",
+      "title": "[파파레서피/잉가] 미주 퍼포먼스 마케터",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-01-27",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "422d6063e69258c824a48cee0ee1b2a8f90f7d60": {
+      "company": "(주)크리오",
+      "title": "[크리오/대일화학공업] 2026년 하반기 공채 정규직 채용",
+      "location": "서울 종로구",
+      "source": "jasoseol",
+      "deadline": "2026-12-26",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "2835f5be7fc80af458c878e51c5ab2bee2d4b004": {
+      "company": "한국수자원공사",
+      "title": "2026년 하반기 AI 체험형 인턴 채용(건축)",
+      "location": "대전 대덕구",
+      "source": "saramin",
+      "deadline": "2026-12-04",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "8f905fd85671ce8e02fc71d03933525f77e4aba5": {
+      "company": "코오롱인더스트리(주)",
+      "title": "[코오롱인더스트리 울산1공장] 생산팀 기능직 채용연계형 인턴",
+      "location": "울산전체",
+      "source": "saramin",
+      "deadline": "2026-12-01",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "2291ad49177208add3a4c940fe8cedec3125a8c0": {
+      "company": "레브잇(올웨이즈)",
+      "title": "오퍼레이션 인턴(1개월, 단기계약직)",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "db8c3cea08eb2514c34831af748013205930cbe1": {
+      "company": "모두닥",
+      "title": "비즈니스 실전 체험 인턴 (세일즈·마케팅)",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a3eca3dcf04f6a61f509db626d73e928b60aaddf": {
+      "company": "모두닥",
+      "title": "직군별 인턴 채용",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "de1ae84157b86b94fc9b5a5c6b832f19ab354b07": {
+      "company": "팀스파르타",
+      "title": "콘텐츠 마케터 채용연계형 인턴 (Content Marketer)",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "4b67740ccb5059c4eff6a23f61865c51a310626b": {
+      "company": "올리브인터내셔널",
+      "title": "[북미/유럽본부] 북미 브랜드 SNS 마케팅 인턴 (채용연계형)",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "9df82b0c3d8cfbbd2723961f7318f5bc55dffb74": {
+      "company": "삼일회계법인",
+      "title": "의료헬스케어 분야 RA 인턴 채용",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "1aaa8c854ec3e186d40e0e5c66935b5e87da3128": {
+      "company": "NC문화재단",
+      "title": "프로젝토리",
+      "location": "서울",
+      "source": "superookie",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "b38aef1700b951415264b057fa29e4f8e1d88798": {
+      "company": "오버맵스",
+      "title": "Product Engineer (FE/BE)",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-02-25",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "03edbf864c8f014e9e110d0f86d8d3944ec31fbd": {
+      "company": "주식회사 아이엠펫",
+      "title": "마케터 (그로스·콘텐츠)",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-02-24",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0bb1a0a4c20527e278a01065db9ca8e856645aac": {
+      "company": "주식회사 아이엠펫",
+      "title": "[퍼피테이블] 디자인 MD",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-02-24",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "20773022bf2ba56e9ef73908466b514498078499": {
+      "company": "주식회사 아이엠펫",
+      "title": "[퍼피테이블] PB브랜드 사업총괄",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-02-24",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "9c76f5e57d8029c172795aa7c1bd017911f8aea0": {
+      "company": "펫웰비",
+      "title": "AI 엔지니어 (컴퓨터비전·개체식별)",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-02-24",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "fa8095267384e7879bcf16ed1974fdf0ec5a2193": {
+      "company": "(주)소소로컬",
+      "title": "인바운드 여행 운영 매니저(여행 큐레이터) 채용",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-01-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0c19b8256309fe0b3065b284f01466cc583a8018": {
+      "company": "에코라이프밸런스",
+      "title": "CS 상담 매니저",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-01-25",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "85c7d1256193a30c14c87ce1ac078a86b08fab3e": {
+      "company": "아산나눔재단",
+      "title": "[아산나눔재단] 기업가정신팀 신규직원(경력) 채용 (~",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-01-03",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "94b61b7b0a5ec22e02454890b314aff6a1e72feb": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "창립55주년 특별 공채 ㅣ연봉4800 정착지원금60 보너스30ㅣ기숙사",
+      "location": "경기 안산시 단원구",
+      "source": "jasoseol",
+      "deadline": "2026-12-26",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "def7c0ee432a97e6fd7de64915475e224180adda": {
+      "company": "아이씨뱅큐(주)",
+      "title": "[아이씨뱅큐 공채 ] B2B 영업 신입 대규모 채용 초봉 3,600",
+      "location": "서울 금천구",
+      "source": "jasoseol",
+      "deadline": "2026-12-26",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "99f6e86d8185efd64c0d0248e5005c616989a47b": {
+      "company": "무인양품(주)",
+      "title": "[MUJI] 무인양품 EC팀 온라인MD 채용연계형 인턴 채용 (신입)",
+      "location": "서울 중구",
+      "source": "saramin",
+      "deadline": "2026-12-10",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "fb47e10c8e0b3b899cf7700fc2c8ecf938bf4be4": {
+      "company": "한솔제지(주)",
+      "title": "한솔제지(주) 2027년 상반기 생산기술직 인턴 모집 (대전/신탄진)",
+      "location": "대전 대덕구",
+      "source": "saramin",
+      "deadline": "2026-12-06",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "6a5fc028ef0049c4e15f183aa01c0415a8049629": {
+      "company": "한솔제지(주)",
+      "title": "[한솔제지] 2027년 상반기 생산기술직 인턴 모집 (장항)",
+      "location": "충남 서천군",
+      "source": "saramin",
+      "deadline": "2026-12-06",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "4565103df4da6719ea5f1d0399ecb0c1cce42c1f": {
+      "company": "한국수자원공사",
+      "title": "2026년 하반기 AI 체험형 인턴 채용(전자통신)",
+      "location": "전국",
+      "source": "saramin",
+      "deadline": "2026-12-04",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "20b04010979227207ddfe2823c942510d0cfb65c": {
+      "company": "한국수자원공사",
+      "title": "2026년 하반기 AI 체험형 인턴 채용(지질)",
+      "location": "대전 대덕구",
+      "source": "saramin",
+      "deadline": "2026-12-04",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "d36c608c2734993ebaeec944b39d31c53a8468af": {
+      "company": "한국수자원공사",
+      "title": "2026년 하반기 AI 체험형 인턴 채용(환경)",
+      "location": "전국",
+      "source": "saramin",
+      "deadline": "2026-12-04",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "84d8a95958d5e24f528c19b740bacf2a82dcbac5": {
+      "company": "한국수자원공사",
+      "title": "2026년 하반기 AI 체험형 인턴 채용(AI)",
+      "location": "전국",
+      "source": "saramin",
+      "deadline": "2026-12-04",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "c00e16288ea9fa69e3a40e2f0a6bd5b13bc5616a": {
+      "company": "한국수자원공사",
+      "title": "2026년 하반기 AI 체험형 인턴 채용(행정)",
+      "location": "전국",
+      "source": "saramin",
+      "deadline": "2026-12-04",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "c2e2c911575a9274bd2e0414f3a341cca21b8906": {
+      "company": "주식회사 엠케이하이드",
+      "title": "정규직 이커머스 CS 고객응대/상품검수 신입/경력채용",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-02-25",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "e59dbe4d17c83cd4209a26d7939f8e5994d3c330": {
+      "company": "세무법인프라이어",
+      "title": "[세무법인 프라이어] 세무기장본부 하반기 공채",
+      "location": "서울 강남구",
+      "source": "jasoseol",
+      "deadline": "2027-01-24",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "ee23c98ba047cc70ae038f2810aafb2825d3384b": {
+      "company": "피피에이치알",
+      "title": "2026 공채 인천공항 수당포함 초봉4,500 정규직 램프지상조업부[수신호,토인카 운전]",
+      "location": "인천 영종구",
+      "source": "jasoseol",
+      "deadline": "2026-12-31",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "93cbf1f3a1af81db837dd9ab8527d40714621931": {
+      "company": "엠에프씨(주)",
+      "title": "[엠에프씨] 2027상반기 신입/경력 공채",
+      "location": "경기 과천시",
+      "source": "jasoseol",
+      "deadline": "2026-12-23",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "93c8a50f65516b31885b5fc677ea808851dde047": {
+      "company": "앰코테크놀로지코리아㈜",
+      "title": "2027년 상반기 대졸 (신입/경력) 공채 (인천광역시/전남광주통합특별시)",
+      "location": "인천 연수구",
+      "source": "jasoseol",
+      "deadline": "2026-12-06",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "91d888d6a0cb0a0028efbb6fcc4bbe3da4198ccb": {
+      "company": "코오롱인더스트리(주) FnC부문",
+      "title": "코오롱인더스트리(주) FnC부문 브랜드 시리즈 마케팅 인턴 채용",
+      "location": "서울 강남구",
+      "source": "saramin",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "ec9df1659ab65bbb3d91db12b4705686dbb056fa": {
+      "company": "코오롱인더스트리(주) FnC부문",
+      "title": "코오롱인더스트리(주) FnC 24/7series 콘텐츠 마케터 인턴 모집",
+      "location": "서울 강남구",
+      "source": "saramin",
+      "deadline": "2027-01-23",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "3ce0b49a36d50111989e8f788f4d9e7d55452ae8": {
+      "company": "아이언렌트카",
+      "title": "월렌트 운영 담당자",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-01-01",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a57bd62145083f04deac185740099675b66e9eee": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "세일전자 2026 정규직 공채 ㅣ중견기업 H-PCB MLB 제조 생산직",
+      "location": "인천 남동구",
+      "source": "jasoseol",
+      "deadline": "2026-12-24",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "89fdea19695d4090effc2fe18f9ed4b775e56caf": {
+      "company": "주식회사 하이슨",
+      "title": "WebSquare5 또는 BXM 경험 개발자",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2026-12-24",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "aa993ebf529d71b6f1301327f79c9aa900588724": {
+      "company": "(주)바이온텍",
+      "title": "바이온텍 경영지원(렌탈관리)-경력/신입/ 인턴",
+      "location": "경기 군포시",
+      "source": "saramin",
+      "deadline": "2026-12-13",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "6fee8fff940e634d42d68002ffe6c0b7eb91bbf9": {
+      "company": "(주)메디바이스",
+      "title": "[물류관리] (주)메디바이스 무역 및 물류 공채",
+      "location": "대구 수성구",
+      "source": "jasoseol",
+      "deadline": "2026-12-04",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "c209c6b7ebb2cf9fde9e4a5d90b91d7404304fd4": {
+      "company": "(재)우체국물류지원단",
+      "title": "2027년 1분기 정기채용 공고[채용형 청년 인턴 (행정)]",
+      "location": "서울 광진구",
+      "source": "saramin",
+      "deadline": "2026-12-01",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "d8cf053b4868f3072b00789cb3686ed183011731": {
+      "company": "(주)안랩",
+      "title": "[안랩] 체험형 인턴 모집",
+      "location": "경기 성남시 분당구",
+      "source": "saramin",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a7a0a1d013823d3da56e08082a4255b4b29ce624": {
+      "company": "(주)원일티엔아이",
+      "title": "2026년 각 부문 신입/경력 공채",
+      "location": "경기 김포시",
+      "source": "jasoseol",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "c623110ef6dfae7e845534355341e86d15805433": {
+      "company": "디렉팅코",
+      "title": "[디렉팅코] 영상 기획 마케터",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "deadline": "2027-02-21",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "6d7928154e72a324788ac8404d009712fdc70ba9": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "매출1조계열사 2026 공채 ㅣ워라밸有 상여금有 통근有",
+      "location": "충남 아산시",
+      "source": "jasoseol",
+      "deadline": "2026-12-23",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "2fa6258df8c523cc126a9389c6d2a56a5232cc97": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "퍼펙트커리어 2026 잡매니저 공채 ㅣ기숙사有ㅣ성과보상ㅣ",
+      "location": "경기 안산시 단원구",
+      "source": "jasoseol",
+      "deadline": "2026-12-23",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "201610507b61cc1bccec6e4dd614ce3621c56c05": {
+      "company": "오케이금융그룹",
+      "title": "OK금융그룹 채용형 인턴 공개모집",
+      "location": "서울 중구",
+      "source": "saramin",
+      "deadline": "2026-12-06",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "3dff2bca0c2a44c087688fe1fa910fdef69eabc7": {
+      "company": "(주)대한콘설탄트",
+      "title": "2027년도 신입사원 공채 모집",
+      "location": "서울 종로구",
+      "source": "jasoseol",
+      "deadline": "2026-12-06",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "3af3928de2c3a45732008602c50fdc29a58cb8a1": {
+      "company": "(재)우체국물류지원단",
+      "title": "2027년 1분기 정기채용 공고[체험형 청년 인턴 (행정)]",
+      "location": "서울 광진구",
+      "source": "saramin",
+      "deadline": "2026-12-01",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "284c104e3b5213813529d1e200009750cd0eec81": {
+      "company": "주식회사에스원텍",
+      "title": "범천그룹계열사 정규직 공채 ㅣ연봉4000 상여금200 시급10,500",
+      "location": "경기 안산시 단원구",
+      "source": "jasoseol",
+      "deadline": "2026-12-21",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a07442c7412ad0ee85cc7c54af7d55391eac3914": {
+      "company": "주식회사에스원텍",
+      "title": "삼성전기1차 협력사 정규직 공채 ㅣ상여금1년12회지급 PCB 제",
+      "location": "세종특별자치시",
+      "source": "jasoseol",
+      "deadline": "2026-12-21",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "958285e8a7b7832757efad1972bad4734d72f4ae": {
+      "company": "(주)삐아",
+      "title": "[삐아] K-뷰티 트렌드세터 모집(온라인채널·상품개발· 인턴 )",
+      "location": "인천 연수구",
+      "source": "saramin",
+      "deadline": "2027-01-19",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "9111f80186d2611db6bc8ebef9444b344eae5623": {
+      "company": "(주)빙그레",
+      "title": "빙그레 광주공장(경기) 기술 인턴 모집 - 공무(냉동,보일러)",
+      "location": "경기 광주시",
+      "source": "saramin",
+      "deadline": "2026-12-06",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0e148a3bfdf547e601171ed3a9a368df1bbe1eb2": {
+      "company": "한국아즈빌(주)",
+      "title": "한국아즈빌(주) 각 사업부 채용형 인턴 및 경력직 채용",
+      "location": "서울 영등포구",
+      "source": "saramin",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "b886f5bc35fdef2a33a1d65f93f97f26955dafed": {
+      "company": "차이나유니콤오퍼레이션스코리아(주)",
+      "title": "[차이나유니콤코리아] 26년 하반기 대졸 공채 채용공고",
+      "location": "서울 종로구",
+      "source": "jasoseol",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "8150afd2eb0cbf9f859271a1f86c974918e30099": {
+      "company": "(주)뷔컴퍼니",
+      "title": "[콰티] 국내 립베이스 1등 브랜드의 BM 및 MD 공채 채용",
+      "location": "서울 서초구",
+      "source": "jasoseol",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "1efa1a06584e6042ec2acf7f02c78ac82b97db0f": {
+      "company": "(주)모아저축은행",
+      "title": "2027년 상반기 모아저축은행 채용연계형 인턴 및 경력직 모집",
+      "location": "인천 미추홀구",
+      "source": "saramin",
+      "deadline": "2026-11-29",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "53f25d4ad63f7008a5c8c248b0f60c8d76ff8d21": {
+      "company": "(주)케이에프씨코리아",
+      "title": "[KFC] 체험형 인턴 채용(마케팅본부_마케팅전략팀)",
+      "location": "서울 송파구",
+      "source": "saramin",
+      "deadline": "2026-12-21",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "b9adc96016dfa3cc2c23a03ada394ade3d074bcc": {
+      "company": "(주)인텔리안테크놀로지스",
+      "title": "인텔리안테크놀로지스 생산직 신입 공채",
+      "location": "경기 평택시",
+      "source": "jasoseol",
+      "deadline": "2026-12-03",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "884073aee247302784844b7e80a14ec23cef4896": {
+      "company": "(주)서원유통",
+      "title": "㈜서원유통 탑마트 채용연계형 인턴 사원 모집",
+      "location": "부산전체",
+      "source": "saramin",
+      "deadline": "2026-12-13",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "83f218ac2cb07484dcafc2ea69afaa6fac0eb93f": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "육가공 제조 팀 공채 ㅣ주간고정ㅣ업무수당ㅣ오늘면접 내일출근",
+      "location": "강원 홍천군",
+      "source": "jasoseol",
+      "deadline": "2026-12-17",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "aff191fa266e468890a7dfec1e7022295a6f1229": {
+      "company": "(주)서울에프엔비",
+      "title": "서울F&B 생산직(전처리/설비 오퍼) 대졸 공채 생 모집(주야2교대)",
+      "location": "강원 횡성군",
+      "source": "jasoseol",
+      "deadline": "2026-12-16",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "bcfa06073a83d24443dde545926fe82ff39d7071": {
+      "company": "한화모멘텀(주)",
+      "title": "2026년 하반기 채용전제형 신입사원( 인턴 ) 채용 (해외영업)",
+      "location": "경기 성남시 분당구",
+      "source": "saramin",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "8ebf460b5b01660bcb6b57d5979b00fd3567a0cd": {
+      "company": "한화모멘텀(주)",
+      "title": "2026년 하반기 채용전제형 신입사원( 인턴 ) 채용 (HR(인력운영))",
+      "location": "경남 창원시",
+      "source": "saramin",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "76044689a4e2859ac3e414089560fe78202abf7c": {
+      "company": "한화모멘텀(주)",
+      "title": "2026년 하반기 채용전제형 신입사원( 인턴 ) 채용 (제어설계)",
+      "location": "경남 창원시",
+      "source": "saramin",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "6e9a553fb9e89e9e55239ed91a49739362463b20": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "2026 공채 속보ㅣ매출1조달성 상여300 정착금지원ㅣ기숙사有",
+      "location": "경기 안산시 단원구",
+      "source": "jasoseol",
+      "deadline": "2026-12-13",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "06781fd6ec1f183759b6e44d2e3311cb3ca7b4d4": {
+      "company": "(주)오파스넷",
+      "title": "[신입] 2027년 오파스넷 공채 6기 인턴쉽 모집",
+      "location": "서울 강남구",
+      "source": "jasoseol",
+      "deadline": "2026-12-04",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "445f48b1a1cda7867ddb2ccd73cab4a08274c021": {
+      "company": "(주)사람인",
+      "title": "[사람인] 공채 대행 사업 회계 담당자(경력무관)",
+      "location": "서울 강서구",
+      "source": "jasoseol",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "10964e9599f789572280b4f4972b2496e1d3c51b": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "삼성전기1차 협력사 공채 ㅣ성과급 매달지급 명절보너스有",
+      "location": "세종특별자치시",
+      "source": "jasoseol",
+      "deadline": "2026-12-12",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "3a41ac3f6c96972f9cc972b3eb33c1d13c356f68": {
+      "company": "(주)클리오",
+      "title": "2026년도 하반기 신입( 인턴 ) 및 경력사원 채용",
+      "location": "서울 성동구",
+      "source": "saramin",
+      "deadline": "2026-12-11",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "4b3affc820c8c8f61bbf96ca01aec2370a81d062": {
+      "company": "(주)에스티인터내셔널코퍼레이션",
+      "title": "[ST인터내셔널] 2027년 상반기 채용연계형 인턴 채용",
+      "location": "서울 강남구",
+      "source": "saramin",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "4a56ac1d81a5dfc1ce69d4ebad1a922c907afce4": {
+      "company": "㈜선일다이파스",
+      "title": "㈜선일다이파스 2027년 정기 공채 사원 모집",
+      "location": "충북 진천군",
+      "source": "jasoseol",
+      "deadline": "2026-11-29",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "3fccb8264366ad81e2dcd0631b8c9e8845643aae": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "ㅣ상여300 정착지원금60 기숙사지원ㅣ26년 하반기 제조 공채",
+      "location": "경기 안산시 단원구",
+      "source": "jasoseol",
+      "deadline": "2026-12-10",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "888ddbe4f82871c999994fbf6bccc071df8d610b": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "삼성전기1차 협력사 공채 ㅣ명절보너스有 성과금有",
+      "location": "세종특별자치시",
+      "source": "jasoseol",
+      "deadline": "2026-12-07",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "3b822c10eb2af38196fbce2d8fbdaa8e0efe62d2": {
+      "company": "(주)케이피텍",
+      "title": "[생산직 공채 채용] 정규직 생산설비 오퍼레이터 (신입/경력)",
+      "location": "경기 용인시 처인구",
+      "source": "jasoseol",
+      "deadline": "2026-12-04",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "771c64c649cf6c94b7d94ea46e6e1bb6611fc223": {
+      "company": "동진상선(주)",
+      "title": "동진상선㈜ 채용연계형 인턴 모집",
+      "location": "서울 중구",
+      "source": "saramin",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a9a791b9eec8658a6845d2632a973556d45dcbae": {
+      "company": "(주)엘티엔터테인먼트",
+      "title": "제주 드림타워 복합리조트 [카지노&호텔] 대규모 신입 공채",
+      "location": "제주 제주시",
+      "source": "jasoseol",
+      "deadline": "2026-11-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "6371053d12b75beaf41a6e864518d5c44f1ff483": {
+      "company": "(주)티젠소프트",
+      "title": "[2026년 개발팀 공채 ] JAVA, JSP 개발자 신입,경력 모집",
+      "location": "서울 금천구",
+      "source": "jasoseol",
+      "deadline": "2026-12-15",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "f858fe5e9e9bb5baeecea303523739245c3c9472": {
+      "company": "(주)에이피알",
+      "title": "[ 인턴 /경력] 에이피알(메디큐브/에이프릴스킨 등) 부문별 모집",
+      "location": "서울 송파구",
+      "source": "saramin",
+      "deadline": "2026-12-12",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "494935de7a49539991dca124fc7beb6421f6cc93": {
+      "company": "앱솔브랩(셀리맥스)",
+      "title": "[인턴] 글로벌 영업 지원",
+      "location": "강남구 삼성로85길 26, V&S빌딩",
+      "source": "wanted",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a6802c8333b8768917284f049800d8830c12ec84": {
+      "company": "비나우",
+      "title": "[계약직] B2B해외영업팀 디자이너(1년)",
+      "location": "서울 서초구 서초대로 411, 4층, 7층, 14층",
+      "source": "wanted",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "74c35795943eb49d3efccc9c4ee3b090cffd7d25": {
+      "company": "블리츠다이나믹스",
+      "title": "비즈니스 애널리스트 Business Analyst (매출·고객 데이터 분석)",
+      "location": "서울 관악구 인헌길 14, 2층",
+      "source": "wanted",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "26ec22594a420a263f6cf4e5a26a2cceaace6c88": {
+      "company": "헤루",
+      "title": "유튜브 콘텐츠 PD",
+      "location": "서울 동대문구 청계천로 471, 18층",
+      "source": "wanted",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "ca250c357a976ff8dd661fb617c8102cfa88e187": {
+      "company": "드림에이지",
+      "title": "[A스튜디오] 게임 기획 (시나리오/콘텐츠 기획)",
+      "location": "서울특별시 강남구 테헤란로108길 42",
+      "source": "wanted",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "c41d17b43e953e8701e1f722a465ba25c73b310b": {
+      "company": "피에프씨테크놀로지스",
+      "title": "Security Operation Engineer(보안 운영 엔지니어)",
+      "location": "서울 서초구 서초대로50길 35, 3~7층 (서초동, 근정빌딩)",
+      "source": "wanted",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a4a7ca312e4ff1432e2df3b2206598ac7209dae8": {
+      "company": "바이닥터",
+      "title": "[약국] 드럭스토어 브랜드 마케터",
+      "location": "서울 강남구 도산대로 145, 패스트파이브 4층",
+      "source": "wanted",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0531d151ad3c7475fd42626aad0d2501ba574e48": {
+      "company": "구글(Google)",
+      "title": "Measurement Specialist, Large Customer Sales",
+      "location": "서울특별시 강남구 테헤란로 152 (역삼동, 강남파이낸스센터 22층)",
+      "source": "wanted",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "aa93dd5fe5d48e9c22df1eac44989c23ad3f84f0": {
+      "company": "몽클레르코리아",
+      "title": "General Affairs, Procurement & Legal Support Intern",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "1e82d2aa9c29eb5b766c624899f08ee72c6bba9b": {
+      "company": "헌터파트너스",
+      "title": "A&R Specialist 채용 - 글로벌 엔터 플랫폼기업",
+      "location": "서울",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "41a31a1242b930432d83ffaa2244f9cbc76d4f93": {
+      "company": "한국서치",
+      "title": "[유망 건기식 브랜드사] 영상 콘텐츠 마케터",
+      "location": "서울",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "96e16cabb3ae73d54ea02c64c071967f2def8a8d": {
+      "company": "피플워크(주)",
+      "title": "커리어 컨설턴트(헤드헌터) 영입",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "2ffb4542ea231b512e4cb2cbb630e620497f7377": {
+      "company": "마카롱팩토리",
+      "title": "[마카롱팩토리] 백엔드 엔지니어 - 서비스 개발 (2년 이상)",
+      "location": "경기 판교",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "ec5c2a0789296d3d7a067104200bd4abe5daadf8": {
+      "company": "더파운더즈",
+      "title": "[ANUA] 전략 RA (Research Assistant) 단기 인턴",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0bf60d7ecc9bfcec98f9b1dded13bbc0ff1e0b62": {
+      "company": "퍼솔코리아",
+      "title": "[글로벌 톱티어 럭셔리 모빌리티] 간접재 구매 Indirect Purchasing Buyer (marketing/media sourcing)",
+      "location": "서울 / 경기 / 인천",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "e942423f83af1477874816c0660acf7e78b1de45": {
+      "company": "Lear Korea Ltd.",
+      "title": "인사운영(HR Operations) 담당자 채용 (1년 계약직 / 경주)",
+      "location": "경북 경주",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0988bd798e7b600156bf93ee0b4f66c1c45dbbb1": {
+      "company": "퍼솔코리아",
+      "title": "[화성/수원/동탄] 미국계 연구소 Site admin 채용",
+      "location": "동탄 / 경기도 화성시 동탄 / 수원 동탄",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "4b0b7333ff9abc9f520cfa1f20fc00459b8a2b2a": {
+      "company": "베스트네트워크(주)",
+      "title": "HR컨설턴트 / 헤드헌터 정규직 신입/경력 채용 [베스트네트워크(주)]",
+      "location": "서울 / 서울 강남",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a07f1805add2294438fd6b152f5390e56e2580b1": {
+      "company": "Novotech Korea",
+      "title": "[Novotech] Inhouse CRA-1년 계약직",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0ce020703b479e9af5737778e3bc874f2737914a": {
+      "company": "퍼솔코리아",
+      "title": "U [ISR] 외국계 IT 기업 (Inside sales)",
+      "location": "서울 / 서울 강남",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "6bbaa4690f292d4f4c0d5a6516b4f10eff6ec519": {
+      "company": "Trip.com",
+      "title": "[Trip.com] SEO Intern - Korea",
+      "location": "서울",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "c5831ce8f87f450cb927e1b7061032de5b30f1d0": {
+      "company": "(주)맨파워그룹코리아",
+      "title": "[역삼] 월트디즈니컴퍼니코리아 마케터 (OTT/콘텐츠/광고/홍보)",
+      "location": "서울 / 서울 강남 / 역삼",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a6dd442eab6464db7c8472f808d9711e04252333": {
+      "company": "(주)핀커스코리아",
+      "title": "[패션브랜드 스타트업] AMD 채용",
+      "location": "서울 종로구",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "5b5d19fcb8d4f986021b47f86b75a54cc373cee0": {
+      "company": "(주)피플케어코리아",
+      "title": "AI / Analytics Expert",
+      "location": "Seoul, Korea",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "2a1637fd85315cc06f3c1db05d40dfa806603327": {
+      "company": "커리어앤유",
+      "title": "경영진 수행비서 / 중견그룹",
+      "location": "서울 서초구",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "b419e03d940e642df26a8aa6d620f3a255404f1a": {
+      "company": "베스트네트워크(주)",
+      "title": "39. Executive Assistant to President [글로벌 럭셔리 그룹] (경력 4년 이하)",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "51cc4289159e462a73aad1f95575c1720762eb2b": {
+      "company": "애트머스필트레이션코리아",
+      "title": "포장(Packing) 담당자",
+      "location": "경기 화성 / 마도면",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "00f8199f5e704eb84daa1f2c4801be31f499cd8e": {
+      "company": "크레돈컨설팅",
+      "title": "제약 품질,물류 QA Assistant _ 외국계 제약사 (안성 근무)",
+      "location": "서울 / 안성시 / 원곡면",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "26abd0310794eadd9e67e9a5485c6276ab9f4d9f": {
+      "company": "크레돈컨설팅",
+      "title": "Transportation & Logistics Specialist - 공급망물류통관운송 (글로벌 음료기업)",
+      "location": "경기도 / 의왕시",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "011613f7e0e7e0c7f9686c510b8a0fde5fe1872a": {
+      "company": "크레돈컨설팅",
+      "title": "SCM부서 Assistant ㅡ 외국계_강남구",
+      "location": "서울 / 강남구",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "9fdad290601914c03b867caea5f51359ee46411b": {
+      "company": "크레돈컨설팅",
+      "title": "Medical Information Associate ㅡ 외국계제약사_강남구",
+      "location": "서울 / 강남구",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "d2aac194b440f11b99cbe6d450d9f669cffc6632": {
+      "company": "크레돈컨설팅",
+      "title": "RA Admin (외국계 제약회사-강남구)",
+      "location": "서울 / 강남구 / 삼성역",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "dfacce29ea91174dbcc1821a6e2a10940c822dd2": {
+      "company": "크레돈컨설팅",
+      "title": "Communication Assistant - 외국계 화장품 회사",
+      "location": "서울 / 강남구",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "d2e7f3f8d87a3925c76ae604c336a2bddb90f492": {
+      "company": "크레돈컨설팅",
+      "title": "Affiliate Planning Assistant - 외국계화장품회사",
+      "location": "서울 / 강남구 / 강남역",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "5a89d46f2b5a7adf5b062e9a2586b8d8fac18c45": {
+      "company": "크레돈컨설팅",
+      "title": "Commercial Excellence Specialist ㅡ 외국계제약사_송파구",
+      "location": "서울 / 잠실역 / 송파구",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "a6a464e9e87b66f32fb997ecf92c39120da8a81a": {
+      "company": "크레돈컨설팅",
+      "title": "PACS ASSISTANT-홍보 (글로벌유명음료회사)",
+      "location": "서울시 종로구",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "2ce9881a34b88de30c0c135e377a712029ba9238": {
+      "company": "로레알코리아",
+      "title": "[L'Oréal Korea] Sr. RA&Claim Specialist - SRC - CORP",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "67b24e70b9304adea1cbc56f757db83b50c32104": {
+      "company": "(주)키스템프그룹",
+      "title": "[광화문역] 사단법인 협회 사무지원 채용",
+      "location": "서울 / 경기 / 인천",
+      "source": "peoplenjob",
+      "deadline": null,
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "93bb127ec289907e95dfa8a08ba78eb0411f80cc": {
+      "company": "더그로스",
+      "title": "[인턴] 글로우엠 인플루언서 마케터",
+      "location": "서울 송파구 잠실동 199",
+      "source": "wanted",
+      "deadline": "2027-01-31",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "0c4c81eac834779a5c02f29d76c2d84c835dc31e": {
+      "company": "주식회사 언라이벌",
+      "title": "Hiring Content Marketer in Thailand (Shopping Platform)",
+      "location": "Korea",
+      "source": "kowork",
+      "deadline": "2027-01-16",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "f4233093b304ca6bce33cc8fc57cda3f9897ae06": {
+      "company": "다산씨엔텍",
+      "title": "Experienced in Overseas Sales / Cosmetics & Medical Aesthetics (Native-level English, 3+ years)",
+      "location": "Korea",
+      "source": "kowork",
+      "deadline": "2026-12-30",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "89f16d1a606d3e0ed39f1251aa4432e573815da2": {
+      "company": "(주)코테온",
+      "title": "Coteon Cosmetics Manufacturing Co., Ltd. - Manufacturing Staff Recruitment Notice",
+      "location": "Korea",
+      "source": "kowork",
+      "deadline": "2026-12-25",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "834af7134d4eb7c08bd32579850db586569b2fb8": {
+      "company": "(주)코테온",
+      "title": "Coteon Co., Ltd. Cosmetics Manufacturing - Production/Production Management Job Opening",
+      "location": "Korea",
+      "source": "kowork",
+      "deadline": "2026-12-25",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "f769ea785cb5706547404dc4ab44a3d9fbce478c": {
+      "company": "동훈아이텍",
+      "title": "네트워크 보안 엔지니어 (신입)",
+      "location": "서울 강남구 역삼로 225, 동훈빌딩 5층,6층",
+      "source": "wanted",
+      "deadline": "2026-12-23",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "9155a9478967440268a8ae8a08eeca8762b13cc4": {
+      "company": "동훈아이텍",
+      "title": "보안 솔루션 엔지니어",
+      "location": "서울 강남구 역삼로 225, 동훈빌딩 5층,6층",
+      "source": "wanted",
+      "deadline": "2026-12-16",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "863160725e0a01d6390af9dd4576c0cc95833c55": {
+      "company": "넥스트그라운드",
+      "title": "[인턴] 그로스 마케터",
+      "location": "서울 강남구 테헤란로7길 22, 스파크플러스",
+      "source": "wanted",
+      "deadline": "2026-12-11",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "cd7fd4b43a6b76528b45770389034290861f33ac": {
+      "company": "넥스트그라운드",
+      "title": "[인턴] 백엔드 개발자",
+      "location": "서울 강남구 테헤란로7길 22, 스파크플러스",
+      "source": "wanted",
+      "deadline": "2026-12-11",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "55c42e69d5da5416757eb6f5b2455bffe25ffa46": {
+      "company": "넥스트그라운드",
+      "title": "[인턴] 퍼포먼스 마케터",
+      "location": "서울 강남구 테헤란로7길 22, 스파크플러스",
+      "source": "wanted",
+      "deadline": "2026-12-11",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "e2bee0c3c26412bc7d40d4b68b7cb5ccfaea7733": {
+      "company": "넥스트그라운드",
+      "title": "[인턴] 광고 영상 제작 콘텐츠 마케터",
+      "location": "서울 강남구 테헤란로7길 22, 스파크플러스",
+      "source": "wanted",
+      "deadline": "2026-12-11",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    },
+    "4c9fb56af51509c57170361cde0f8bcb50ede150": {
+      "company": "넥스트그라운드",
+      "title": "[인턴] 프론트엔드 개발자",
+      "location": "서울 강남구 테헤란로7길 22, 스파크플러스",
+      "source": "wanted",
+      "deadline": "2026-12-11",
+      "firstSeen": "2026-11-27T12:17:37Z",
+      "lastSeen": "2026-11-27T12:17:37Z"
+    }
+  }
+}

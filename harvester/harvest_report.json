@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-11-27T11:08:09+00:00",
+  "totalJobs": 147,
+  "duplicatesRemoved": 0,
+  "sources": [
+    {
+      "source": "wanted",
+      "sourceName": "Wanted Korea",
+      "status": "OK",
+      "raw": 16,
+      "kept": 16,
+      "seconds": 40.8,
+      "note": ""
+    },
+    {
+      "source": "peoplenjob",
+      "sourceName": "PeoplenJob",
+      "status": "OK",
+      "raw": 30,
+      "kept": 30,
+      "seconds": 1.4,
+      "note": ""
+    },
+    {
+      "source": "jobkorea",
+      "sourceName": "JobKorea",
+      "status": "BLOCKED",
+      "raw": 0,
+      "kept": 0,
+      "seconds": 184.1,
+      "note": "https://www.jobkorea.co.kr/Search/?stext=%EC%9D%B8%ED%84%B4: network error for www.jobkorea.co.kr: Failed to perform, curl: (28) Failed to connect to www.jobkor"
+    },
+    {
+      "source": "saramin",
+      "sourceName": "Saramin",
+      "status": "OK",
+      "raw": 30,
+      "kept": 30,
+      "seconds": 7.4,
+      "note": ""
+    },
+    {
+      "source": "superookie",
+      "sourceName": "Superookie",
+      "status": "OK",
+      "raw": 24,
+      "kept": 24,
+      "seconds": 23.2,
+      "note": ""
+    },
+    {
+      "source": "jasoseol",
+      "sourceName": "Jasoseol",
+      "status": "OK",
+      "raw": 30,
+      "kept": 30,
+      "seconds": 6.1,
+      "note": ""
+    },
+    {
+      "source": "rocketpunch",
+      "sourceName": "RocketPunch",
+      "status": "OK",
+      "raw": 13,
+      "kept": 13,
+      "seconds": 25.6,
+      "note": ""
+    },
+    {
+      "source": "kowork",
+      "sourceName": "KOWORK",
+      "status": "OK",
+      "raw": 4,
+      "kept": 4,
+      "seconds": 8.8,
+      "note": ""
+    },
+    {
+      "source": "serp_dork",
+      "sourceName": "SERP Dork",
+      "status": "EMPTY",
+      "raw": 0,
+      "kept": 0,
+      "seconds": 6.2,
+      "note": "no listings returned"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "lastScan": "2026-11-27T12:17:37Z",
+  "nextScan": "2026-11-30T12:17:37Z",
+  "intervalHours": 72,
+  "newCount": 147,
+  "updatedDeadlineCount": 0,
+  "totalJobs": 147,
+  "seenJobs": 147,
+  "latestNewJobs": "harvester/latest_new_jobs.json",
+  "latestDeadlineUpdates": "harvester/latest_deadline_updates.json"
+}
