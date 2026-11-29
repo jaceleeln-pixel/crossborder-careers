@@ -4,6 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#0A66C2" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A66C2'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='12' font-weight='700' fill='white' text-anchor='middle'%3ECB%3C/text%3E%3C/svg%3E" />
 <title>CrossBorder Careers · 中韩跨境求职雷达</title>
 <meta name="description" content="面向在韩外国留学生的中韩求职与实习监控门户：D-2/D-10 签证合规、AI 匹配度排序、三语检索。" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -58,6 +59,9 @@
     line-height: 1.4; white-space: nowrap;
   }
   .tag-neutral { background: #F8FAFC; border-color: #E2E8F0; color: #475569; }
+  .tag-cn { background: #FEF2F2; border-color: #FECACA; color: #B91C1C; }
+  .tag-remote { background: #EFF6FF; border-color: #BFDBFE; color: #1D4ED8; }
+  .tag-grad { background: #FFFBEB; border-color: #FDE68A; color: #B45309; }
   .source-chip {
     display: inline-flex; align-items: center;
     padding: 1px 6px; border-radius: 5px;
@@ -324,6 +328,11 @@
                   <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3.6 9h16.8M3.6 15h16.8M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z" /></svg>
                   {{ t('dtag.' + job.language) }}
                 </span>
+                <template v-if="job.markets.includes('china')">
+                  <span class="tag tag-cn">{{ t('chinaDirect') }}</span>
+                  <span v-if="job.markets.includes('remote')" class="tag tag-remote">{{ t('remoteSeoul') }}</span>
+                  <span v-if="job.gradWindow" class="tag tag-grad">{{ t('gradWindowLabel') }} · {{ job.gradWindow }}</span>
+                </template>
               </div>
 
               <div class="mt-3.5 flex items-center justify-between gap-3 flex-wrap">
@@ -408,6 +417,11 @@
               <span v-if="activeJob.jobType === 'intern'" :class="typeChipClass(activeJob.type)" class="tag">{{ t('dtag.' + activeJob.type) }}</span>
               <span v-else :class="jobTypeChipClass(activeJob.jobType)" class="tag">{{ t('jobtype.' + activeJob.jobType) }}</span>
               <span class="tag tag-neutral">{{ t('dtag.' + activeJob.language) }}</span>
+              <template v-if="activeJob.markets.includes('china')">
+                <span class="tag tag-cn">{{ t('chinaDirect') }}</span>
+                <span v-if="activeJob.markets.includes('remote')" class="tag tag-remote">{{ t('remoteSeoul') }}</span>
+                <span v-if="activeJob.gradWindow" class="tag tag-grad">{{ t('gradWindowLabel') }} · {{ activeJob.gradWindow }}</span>
+              </template>
             </div>
             <div class="mt-4 flex flex-wrap items-center gap-2">
               <span :class="deadlineClass(activeJob)" class="inline-flex items-center gap-1.5 text-[11.5px] font-medium px-2 py-1 rounded-lg border">
@@ -711,6 +725,7 @@ const I18N = {
     langTitle: '语言门槛',
     'lang.all': '全部',
     'lang.en': '英语办公',
+    'lang.zh': '中文办公',
     'lang.ko3': 'TOPIK 3+',
     'lang.ko5': 'TOPIK 5+',
     profileTitle: '我的档案',
@@ -750,6 +765,9 @@ const I18N = {
     'badge.leader': '🏭 行业龙头',
     'vtag.L1': 'L1 留学生专属',
     'vtag.L2': 'L2 结构性友好',
+    chinaDirect: '🇨🇳 国内免签直接投',
+    remoteSeoul: '💻 支持首尔远程实习',
+    gradWindowLabel: '🎓 海外应届生认定标准',
     'vtag.L3': 'L3 需高阶韩语',
     'vtag.L4': 'L4 硬性排斥',
     'dtag.experience': '体验型',
@@ -758,6 +776,7 @@ const I18N = {
     'dtag.summer': '2027 暑期',
     'dtag.anytime': '全年滚动',
     'dtag.en': '英语办公',
+    'dtag.zh': '中文办公',
     'dtag.ko3': 'TOPIK 3+',
     'dtag.ko5': 'TOPIK 5+',
     drawerOverview: '岗位概览',
@@ -805,11 +824,20 @@ const I18N = {
     'notice.period': '招募期限',
     'notice.hours': '工作形态',
     'notice.stipend': '实习津贴',
+    'notice.salary': '薪资范围',
+    'notice.duration': '实习周期',
+    'notice.daysPerWeek': '每周天数',
+    'notice.degree': '学历要求',
+    'notice.education': '学历要求',
+    'notice.experience': '经验要求',
+    'notice.gradWindow': '应届认定',
+    'notice.remote': '远程支持',
     'notice.visa': '签证要求',
     'notice.conversion': '转正条件',
     applicationPathTitle: '申请流程',
     detailFooterNote: '本页面为演示内容，JD 与雇佣公告文本仅供展示，最终以企业官方发布为准。',
     'badge.live': '🌐 实时抓取',
+    'badge.curated': '🏛 官方通道',
     liveDataNotice: '已载入 {n} 条实时岗位',
     demoFallbackNotice: '实时数据暂不可用，正在展示演示岗位',
     liveInsightNote: '该岗位来自公开渠道实时抓取，暂无往年录用画像与 AI 自荐策略；JD 与雇佣公告以原文为准。',
@@ -885,6 +913,7 @@ const I18N = {
     langTitle: '언어 요건',
     'lang.all': '전체',
     'lang.en': '영어 업무',
+    'lang.zh': '중국어 업무',
     'lang.ko3': 'TOPIK 3+',
     'lang.ko5': 'TOPIK 5+',
     profileTitle: '내 프로필',
@@ -924,6 +953,9 @@ const I18N = {
     'badge.leader': '🏭 업계 리더',
     'vtag.L1': 'L1 유학생 전용',
     'vtag.L2': 'L2 구조적 우호',
+    chinaDirect: '🇨🇳 중국 현지 바로 지원',
+    remoteSeoul: '💻 서울 원격 인턴 가능',
+    gradWindowLabel: '🎓 해외 졸업생 인정 기준',
     'vtag.L3': 'L3 고급 한국어',
     'vtag.L4': 'L4 지원 불가',
     'dtag.experience': '체험형',
@@ -932,6 +964,7 @@ const I18N = {
     'dtag.summer': '2027 여름',
     'dtag.anytime': '상시',
     'dtag.en': '영어 업무',
+    'dtag.zh': '중국어 업무',
     'dtag.ko3': 'TOPIK 3+',
     'dtag.ko5': 'TOPIK 5+',
     drawerOverview: '공고 개요',
@@ -979,11 +1012,20 @@ const I18N = {
     'notice.period': '모집 기간',
     'notice.hours': '근무 형태',
     'notice.stipend': '인턴 수당',
+    'notice.salary': '급여 범위',
+    'notice.duration': '인턴 기간',
+    'notice.daysPerWeek': '주당 일수',
+    'notice.degree': '학력 요건',
+    'notice.education': '학력 요건',
+    'notice.experience': '경력 요건',
+    'notice.gradWindow': '졸업 인정',
+    'notice.remote': '원격 근무',
     'notice.visa': '비자 요건',
     'notice.conversion': '전환 조건',
     applicationPathTitle: '지원 절차',
     detailFooterNote: '이 페이지는 데모 콘텐츠입니다. JD와 채용 공고 텍스트는 예시이며, 최종 기준은 기업 공식 공고입니다.',
     'badge.live': '🌐 실시간 수집',
+    'badge.curated': '🏛 공식 채널',
     liveDataNotice: '실시간 공고 {n}건을 불러왔습니다',
     demoFallbackNotice: '실시간 데이터를 불러오지 못해 데모 공고를 표시합니다',
     liveInsightNote: '공개 채널에서 실시간 수집한 공고로, 합격자 프로필과 AI 자기소개 전략은 제공되지 않습니다. JD와 채용 공고는 원문 기준입니다.',
@@ -1059,6 +1101,7 @@ const I18N = {
     langTitle: 'Language requirement',
     'lang.all': 'All',
     'lang.en': 'English office',
+    'lang.zh': 'Chinese office',
     'lang.ko3': 'TOPIK 3+',
     'lang.ko5': 'TOPIK 5+',
     profileTitle: 'My profile',
@@ -1098,6 +1141,9 @@ const I18N = {
     'badge.leader': '🏭 Industry leader',
     'vtag.L1': 'L1 Student-only',
     'vtag.L2': 'L2 Structurally friendly',
+    chinaDirect: '🇨🇳 China — apply directly',
+    remoteSeoul: '💻 Remote from Seoul',
+    gradWindowLabel: '🎓 Overseas-grad eligibility',
     'vtag.L3': 'L3 Advanced Korean',
     'vtag.L4': 'L4 Excluded',
     'dtag.experience': 'Exploratory',
@@ -1106,6 +1152,7 @@ const I18N = {
     'dtag.summer': 'Summer 2027',
     'dtag.anytime': 'Rolling',
     'dtag.en': 'English office',
+    'dtag.zh': 'Chinese office',
     'dtag.ko3': 'TOPIK 3+',
     'dtag.ko5': 'TOPIK 5+',
     drawerOverview: 'Role overview',
@@ -1153,11 +1200,20 @@ const I18N = {
     'notice.period': 'Application window',
     'notice.hours': 'Working pattern',
     'notice.stipend': 'Internship allowance',
+    'notice.salary': 'Salary range',
+    'notice.duration': 'Duration',
+    'notice.daysPerWeek': 'Days per week',
+    'notice.degree': 'Education',
+    'notice.education': 'Education',
+    'notice.experience': 'Experience',
+    'notice.gradWindow': 'Grad eligibility',
+    'notice.remote': 'Remote support',
     'notice.visa': 'Visa requirement',
     'notice.conversion': 'Conversion',
     applicationPathTitle: 'How to apply',
     detailFooterNote: 'Demo content. The JD and hiring notice text are illustrative; the company’s official posting prevails.',
     'badge.live': '🌐 Live listing',
+    'badge.curated': '🏛 Official channel',
     liveDataNotice: '{n} live roles loaded',
     demoFallbackNotice: 'Live data unavailable — showing demo roles',
     liveInsightNote: 'This role was harvested from a public source. Alumni profiles and AI pitch guidance are not available; the original posting prevails.',
@@ -1993,7 +2049,7 @@ createApp({
         { key: 'jobType', title: 'jobTypeTitle', prefix: 'jobtype.', options: ['all', 'intern', 'contract', 'full-time'] },
         { key: 'type', title: 'typeTitle', prefix: 'type.', options: ['all', 'experience', 'convert'] },
         { key: 'visa', title: 'visaTitle', prefix: 'visa.', options: ['all', 'L1', 'L2', 'L3', 'L4'] },
-        { key: 'language', title: 'langTitle', prefix: 'lang.', options: ['all', 'en', 'ko3', 'ko5'] }
+        { key: 'language', title: 'langTitle', prefix: 'lang.', options: ['all', 'zh', 'en', 'ko3', 'ko5'] }
       ]
     };
   },
@@ -2150,6 +2206,7 @@ createApp({
     langPoints(job) {
       const topik = parseInt(this.prefs.topik, 10) || 0;
       if (job.language === 'en') return 30;
+      if (job.language === 'zh') return 30;
       if (job.language === 'ko3') return topik >= 4 ? 30 : topik === 3 ? 26 : 16;
       if (job.language === 'ko5') return topik >= 5 ? 30 : topik === 4 ? 21 : topik === 3 ? 12 : 6;
       return 0;
@@ -2218,7 +2275,8 @@ createApp({
         chaebol: 'bg-indigo-50 text-indigo-700 border-indigo-200',
         unicorn: 'bg-violet-50 text-violet-700 border-violet-200',
         leader: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-        live: 'bg-emerald-50 text-emerald-700 border-emerald-200'
+        live: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        curated: 'bg-sky-50 text-sky-700 border-sky-200'
       };
       return map[b] || 'bg-slate-50 text-slate-600 border-slate-200';
     },
@@ -2300,8 +2358,10 @@ createApp({
       const company = String(raw.company);
       const location = String(raw.location || 'Korea');
       const market = String(raw.market || 'KR').toUpperCase();
-      const markets = [market === 'CN' ? 'china' : 'seoul'];
-      if (/remote|원격|远程/i.test(`${location} ${title}`)) markets.push('remote');
+      const isChina = market === 'CN' || market === 'CHINA';
+      const remoteFriendly = Boolean(raw.remoteFriendly) || /remote|원격|远程|居家/i.test(`${location} ${title}`);
+      const markets = [isChina ? 'china' : 'seoul'];
+      if (remoteFriendly) markets.push('remote');
 
       const industry = ['fmcg', 'logistics', 'tech', 'auto', 'semi', 'pharma', 'finance', 'food', 'consulting', 'other'].includes(raw.industry) ? raw.industry : 'other';
       const functionRole = ['marketing', 'supply', 'sales', 'tech', 'pm', 'finance', 'design', 'hr', 'other'].includes(raw.functionRole) ? raw.functionRole : 'other';
@@ -2313,7 +2373,7 @@ createApp({
       const jobType = ['intern', 'contract', 'full-time'].includes(jobTypeRaw) ? jobTypeRaw : 'unknown';
       const visaMap = { d2_full: 'L1', d2_intl: 'L1', likely_d2: 'L1', d10_e7: 'L2', china_free: 'L2', unknown: 'L3', blocked: 'L4', l1: 'L1', l2: 'L2', l3: 'L3', l4: 'L4' };
       const visa = visaMap[visaRaw] || 'L3';
-      const langMap = { english: 'en', topik4: 'ko3', topik56: 'ko5', zh_native: 'en', unknown: 'ko3', en: 'en', ko3: 'ko3', ko5: 'ko5' };
+      const langMap = { english: 'en', topik4: 'ko3', topik56: 'ko5', zh_native: 'zh', korean_fluent: 'ko5', unknown: 'ko3', en: 'en', zh: 'zh', ko3: 'ko3', ko5: 'ko5' };
       const language = langMap[String(raw.langCategory || '').toLowerCase()] || 'ko3';
       const deadline = raw.deadline ? new Date(raw.deadline) : null;
       const jd = raw.jdSnapshot || {};
@@ -2345,13 +2405,17 @@ createApp({
         id: `live-${source}-${index}`,
         logo: this.initials(company),
         logoBg: this.logoColor(company),
-        badge: 'live',
+        badge: raw.isCurated ? 'curated' : 'live',
         sourceName: raw.sourceName || source,
         company: this.tri(company),
         title: this.tri(title),
         location: this.tri(location),
         district: this.tri(''),
         markets,
+        isChina,
+        remoteFriendly,
+        gradWindow: raw.gradWindow || null,
+        overseasGrad: Boolean(raw.overseasGrad),
         industry,
         function: functionRole,
         period,
@@ -2437,7 +2501,7 @@ createApp({
     },
     noticeRows(job) {
       const jd = this.jdOf(job);
-      const order = ['period', 'hours', 'stipend', 'visa', 'conversion', 'location'];
+      const order = ['period', 'hours', 'stipend', 'salary', 'duration', 'daysPerWeek', 'degree', 'education', 'experience', 'gradWindow', 'remote', 'visa', 'conversion', 'location'];
       const notice = jd.notice || {};
       return order
         .filter(key => notice[key] !== null && notice[key] !== undefined && String(notice[key]).trim())

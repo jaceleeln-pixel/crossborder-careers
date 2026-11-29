@@ -30,6 +30,11 @@ def now_iso():
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 
+def market_of(job):
+    market = str(job.get("market") or "").strip().upper()
+    return "CN" if market in {"CN", "CHINA"} else "KR"
+
+
 def job_key(job):
     raw = "|".join(
         [
@@ -89,6 +94,7 @@ def main():
                 "title": job.get("title"),
                 "location": job.get("location"),
                 "source": job.get("source"),
+                "market": market_of(job),
                 "deadline": deadline,
                 "firstSeen": scan_time,
                 "lastSeen": scan_time,
@@ -107,6 +113,7 @@ def main():
                 "title": job.get("title"),
                 "location": job.get("location"),
                 "source": job.get("source"),
+                "market": market_of(job),
                 "deadline": deadline,
                 "lastSeen": scan_time,
             }
@@ -123,11 +130,20 @@ def main():
         }
     )
 
+    new_by_market = {"KR": 0, "CN": 0}
+    current_by_market = {"KR": 0, "CN": 0}
+    for job in new_jobs:
+        new_by_market[market_of(job)] += 1
+    for job in jobs:
+        current_by_market[market_of(job)] += 1
+
     status = {
         "lastScan": scan_time,
         "nextScan": next_scan,
         "intervalHours": INTERVAL_HOURS,
         "newCount": len(new_jobs),
+        "newByMarket": new_by_market,
+        "currentByMarket": current_by_market,
         "updatedDeadlineCount": len(deadline_updates),
         "totalJobs": len(jobs),
         "seenJobs": len(previous),
@@ -137,8 +153,10 @@ def main():
 
     mode = "DRY RUN" if args.dry_run else "WRITE"
     print(
-        f"[diff_tracker] {mode}: {len(new_jobs)} new, "
-        f"{len(deadline_updates)} deadline updates, {len(jobs)} current jobs, "
+        f"[diff_tracker] {mode}: {len(new_jobs)} new "
+        f"(KR {new_by_market['KR']} / CN {new_by_market['CN']}), "
+        f"{len(deadline_updates)} deadline updates, {len(jobs)} current jobs "
+        f"(KR {current_by_market['KR']} / CN {current_by_market['CN']}), "
         f"{len(previous)} seen total"
     )
 

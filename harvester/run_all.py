@@ -18,13 +18,16 @@ sys.path.insert(0, str(HERE))
 
 from adapters import (  # noqa: E402
     base,
+    china_crossborder,
     jasoseol,
     jobkorea,
     kowork,
+    liepin_overseas,
     peoplenjob,
     rocketpunch,
     saramin,
     serp_dork,
+    shixiseng,
     superookie,
     wanted,
 )
@@ -40,6 +43,9 @@ REGISTRY = [
     ("rocketpunch", "RocketPunch", rocketpunch),
     ("kowork", "KOWORK", kowork),
     ("serp_dork", "SERP Dork", serp_dork),
+    ("shixiseng", "实习僧", shixiseng),
+    ("liepin_overseas", "猎聘·海归专区", liepin_overseas),
+    ("china_crossborder", "跨境名企直通", china_crossborder),
 ]
 
 REQUIRED_KEYS = {
@@ -103,6 +109,10 @@ def status_label(status):
 
 
 def main():
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError):
+        pass
     started = time.time()
     report = []
     all_jobs = []

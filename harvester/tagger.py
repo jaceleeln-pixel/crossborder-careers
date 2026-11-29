@@ -6,11 +6,13 @@ defined here so the rules are self-contained and reviewable.
 
 Categories produced:
   visaCategory / visaCatgory: d2_full | d2_intl | d10_e7 | china_free | blocked
-  langCategory: english | topik4 | topik56 | zh_native | unknown
+  langCategory: english | topik4 | topik56 | zh_native | korean_fluent | unknown
   periodCategory: summer | winter | in-semester | six-month | full-time
   internTypeCategory: experiential | conversation-track
   functionRole: marketing | supply | sales | tech | pm | finance | design | hr | other
   matchScore: 0-100 (visa 30 + language 30 + function 25 + background 15)
+  remoteFriendly: bool (远程 / 居家 / Remote / 원격 / 재택)
+  gradWindow: e.g. "2026–2028届" inferred from graduation-year copy
 """
 from __future__ import annotations
 
@@ -156,6 +158,36 @@ LANG_CHINESE = [
     "chinese native", "native mandarin", "mandarin speaking", "chinese fluency",
     "china market", "chinese language", "中文母语", "中文流利", "中文优先",
     "中文市场", "普通话", "华人", "hsk",
+]
+LANG_KOREAN_FLUENT = [
+    "韩语", "韩国语", "朝鲜语", "韩语流利", "韩语熟练", "韩语母语",
+    "母语韩语", "韩语优先", "韩语可作为工作语言", "中韩双语", "韩中双语",
+    "korean fluent", "fluent korean", "korean native", "korean bilingual",
+    "bilingual korean", "한국어 능통", "한국어 우수", "중한 이중언어",
+]
+REMOTE_SIGNAL = [
+    "远程", "远程办公", "远程实习", "居家办公", "线上实习", "可远程",
+    "支持远程", "远程协作", "remote", "work from home", "wfh",
+    "원격", "재택", "원격 근무",
+]
+KOREA_STUDY_SIGNAL = [
+    "在韩", "韩国留学", "韩国留学生", "韩国在读", "在韩中国留学生",
+    "韩国高校", "韩国大学", "韩国生活", "韩国经历", "韩国交换",
+    "한국 유학", "재한", "유학생", "한국 체류", "d-2", "d-10",
+    "study in korea", "studying in korea", "korea-based",
+]
+CROSSBORDER_SIGNAL = [
+    "跨境", "出海", "海外市场", "全球化", "国际业务", "海外业务",
+    "中韩", "韩中", "跨文化", "本地化", "全球运营",
+    "cross-border", "cross border", "global expansion", "global operations",
+    "overseas market", "international business", "localization",
+]
+GRAD_YEAR = re.compile(r"20(2[4-9]|3[0-5])\s*届")
+GRAD_YEAR_SHORT = re.compile(r"(?<![0-9])(2[4-9]|3[0-5])\s*届")
+GRAD_RANGE = re.compile(r"20(2[4-9]|3[0-5])\s*[-–—~至]\s*20(2[4-9]|3[0-5])")
+OVERSEAS_GRAD_SIGNAL = [
+    "海外应届", "海外留学生", "海外院校", "留学生", "海归", "归国",
+    "海外毕业生", "overseas graduate", "returnee", "international student",
 ]
 
 # ---------------------------------------------------------------------------
@@ -316,6 +348,11 @@ def infer_job_type(text, title):
     return "unknown"
 
 
+def _is_china_market(job):
+    market = (job.get("market") or "").strip().upper()
+    return market in {"CN", "CHINA"}
+
+
 def infer_visa(text, job, job_type, period):
     market = (job.get("market") or "").upper()
     source = (job.get("source") or "").lower()
@@ -327,6 +364,16 @@ def infer_visa(text, job, job_type, period):
             "visaTier": "blocked",
             "visaConfidence": "high",
             "visaMatchedKeyword": red,
+        }
+
+    # China-track postings need no Korean work visa, so they outrank any
+    # incidental D-2/E-7 wording in the JD.
+    if _is_china_market(job):
+        return {
+            "visaCategory": "china_free",
+            "visaTier": "explicit",
+            "visaConfidence": "high",
+            "visaMatchedKeyword": "market=CN (no Korean work visa)",
         }
 
     d2 = _first_match(text, VISA_D2)
@@ -423,6 +470,10 @@ def infer_visa(text, job, job_type, period):
 def infer_lang(text, job):
     market = (job.get("market") or "").upper()
     source = (job.get("source") or "").lower()
+    if _is_china_market(job):
+        if _has(text, LANG_KOREAN_FLUENT):
+            return "korean_fluent"
+        return "zh_native"
     if _has(text, LANG_TOPIK56):
         return "topik56"
     if _has(text, LANG_TOPIK4):
@@ -478,12 +529,34 @@ def infer_intern_type(text, job_type):
     return "conversation-track"
 
 
-def score_job(job, visa, lang):
+def infer_remote(text, job):
+    return bool(job.get("remoteFriendly")) or _has(text, REMOTE_SIGNAL)
+
+
+def infer_grad_window(text, job):
+    existing = job.get("gradWindow")
+    years = set()
+    match = GRAD_RANGE.search(text)
+    if match:
+        years = {2000 + int(match.group(1)), 2000 + int(match.group(2))}
+    else:
+        years = {2000 + int(item.group(1)) for item in GRAD_YEAR.finditer(text)}
+        years |= {2000 + int(item.group(1)) for item in GRAD_YEAR_SHORT.finditer(text)}
+    if not years:
+        return existing or None
+    first, last = min(years), max(years)
+    return f"{first}–{last}届" if first != last else f"{first}届"
+
+
+def score_job(job, text, visa, lang):
     visa_points = {
         "d2_full": 30, "d2_intl": 28, "likely_d2": 24, "d10_e7": 27,
-        "china_free": 26, "unknown": 8, "blocked": 0,
+        "china_free": 30, "unknown": 8, "blocked": 0,
     }[visa]
-    lang_points = {"topik56": 30, "english": 28, "zh_native": 27, "topik4": 24, "unknown": 15}[lang]
+    lang_points = {
+        "topik56": 30, "korean_fluent": 30, "english": 28, "zh_native": 27,
+        "topik4": 24, "unknown": 15,
+    }[lang]
     function_points = 25 if job.get("functionRole") != "other" else 8
     snapshot = job.get("jdSnapshot") or {}
     depth = (
@@ -491,7 +564,19 @@ def score_job(job, visa, lang):
         + len(snapshot.get("requirments") or [])
         + len(snapshot.get("preferred") or [])
     )
-    if depth >= 8:
+
+    if _is_china_market(job):
+        # China track scores Korean-study + cross-border fit on top of JD depth.
+        depth_points = 9 if depth >= 8 else 7 if depth >= 4 else 5 if depth >= 1 else 3
+        fit_points = 0
+        if job.get("remoteFriendly"):
+            fit_points += 2
+        if job.get("gradWindow"):
+            fit_points += 1
+        if _has(text, KOREA_STUDY_SIGNAL) or _has(text, CROSSBORDER_SIGNAL):
+            fit_points += 3
+        background_points = min(15, depth_points + fit_points)
+    elif depth >= 8:
         background_points = 15
     elif depth >= 4:
         background_points = 12
@@ -524,8 +609,14 @@ def enrich_job(job):
     lang = infer_lang(text, job)
     function = infer_function(text, title)
     intern_type = infer_intern_type(text, job_type)
+    remote_friendly = infer_remote(text, job)
+    grad_window = infer_grad_window(text, job)
+    overseas_grad = bool(job.get("overseasGrad")) or _has(text, OVERSEAS_GRAD_SIGNAL)
 
     job["jobType"] = job_type
+    job["remoteFriendly"] = remote_friendly
+    job["gradWindow"] = grad_window
+    job["overseasGrad"] = overseas_grad
     job["visaCategory"] = visa
     job["visaCatgory"] = visa  # legacy spelling requested by the spec
     job["visaTier"] = visa_info["visaTier"]
@@ -536,7 +627,7 @@ def enrich_job(job):
     job["functionRole"] = function
     job["periodCategory"] = period
     job["internTypeCategory"] = intern_type
-    job.update(score_job(job, visa, lang))
+    job.update(score_job(job, text, visa, lang))
     return job
 
 
@@ -556,8 +647,17 @@ def print_breakdown(jobs):
     for key in visa_order:
         print(f"  {key:<14}{visa.get(key, 0):>5}")
     print("langCategory")
-    for key in ["english", "topik4", "topik56", "zh_native", "unknown"]:
+    for key in ["english", "topik4", "topik56", "zh_native", "korean_fluent", "unknown"]:
         print(f"  {key:<14}{lang.get(key, 0):>5}")
+
+    market = Counter("CN" if _is_china_market(job) else "KR" for job in jobs)
+    remote = sum(1 for job in jobs if job.get("remoteFriendly"))
+    grad = sum(1 for job in jobs if job.get("gradWindow"))
+    print("market")
+    print(f"  {'KR':<14}{market.get('KR', 0):>5}")
+    print(f"  {'CN':<14}{market.get('CN', 0):>5}")
+    print(f"  {'remote':<14}{remote:>5}")
+    print(f"  {'gradWindow':<14}{grad:>5}")
 
     print("\nVISA SAMPLES (up to 5 per category)")
     for key in visa_order:
@@ -576,6 +676,10 @@ def print_breakdown(jobs):
 
 
 def main():
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError):
+        pass
     if not JOBS_PATH.exists():
         print(f"jobs_data.json not found at {JOBS_PATH}", file=sys.stderr)
         return 1

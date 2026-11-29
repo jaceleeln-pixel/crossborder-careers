@@ -1,11 +1,19 @@
 {
-  "lastScan": "2026-11-27T12:17:37Z",
-  "nextScan": "2026-11-30T12:17:37Z",
+  "lastScan": "2026-11-29T09:24:57Z",
+  "nextScan": "2026-12-02T09:24:57Z",
   "intervalHours": 72,
-  "newCount": 147,
+  "newCount": 0,
+  "newByMarket": {
+    "KR": 0,
+    "CN": 0
+  },
+  "currentByMarket": {
+    "KR": 142,
+    "CN": 36
+  },
   "updatedDeadlineCount": 0,
-  "totalJobs": 147,
-  "seenJobs": 147,
+  "totalJobs": 178,
+  "seenJobs": 233,
   "latestNewJobs": "harvester/latest_new_jobs.json",
   "latestDeadlineUpdates": "harvester/latest_deadline_updates.json"
 }

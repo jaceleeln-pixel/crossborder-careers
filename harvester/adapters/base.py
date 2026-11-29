@@ -295,13 +295,7 @@ class PoliteClient:
         delay = max(0.0, last + self.min_interval - time.time())
         time.sleep(delay + random.uniform(0, self.jitter))
 
-    def get(self, url, headers=None, referer=None, timeout=None):
-        host = urlparse(url).netloc
-        self._wait(host)
-        extra = dict(headers or {})
-        if referer:
-            extra.setdefault("Referer", referer)
-        request = Request(url, headers=self._headers(extra))
+    def _read(self, request, host, timeout):
         attempts = 0
         while True:
             try:
@@ -313,10 +307,7 @@ class PoliteClient:
                     elif encoding == "deflate":
                         raw = zlib.decompress(raw)
                     charset = response.headers.get_content_charset() or "utf-8"
-                    try:
-                        return raw.decode(charset, errors="replace")
-                    except LookupError:
-                        return raw.decode("utf-8", errors="replace")
+                    return raw, charset
             except HTTPError as exc:
                 if exc.code in (401, 403, 429, 503):
                     raise BlockedError(f"HTTP {exc.code} from {host}") from exc
@@ -334,6 +325,61 @@ class PoliteClient:
             finally:
                 with self._lock:
                     self._last[host] = time.time()
+
+    @staticmethod
+    def _decode(raw, charset):
+        try:
+            return raw.decode(charset, errors="replace")
+        except LookupError:
+            return raw.decode("utf-8", errors="replace")
+
+    def _request_headers(self, headers, referer):
+        extra = dict(headers or {})
+        if referer:
+            extra.setdefault("Referer", referer)
+        return self._headers(extra)
+
+    def get(self, url, headers=None, referer=None, timeout=None):
+        host = urlparse(url).netloc
+        self._wait(host)
+        request = Request(url, headers=self._request_headers(headers, referer))
+        raw, charset = self._read(request, host, timeout)
+        return self._decode(raw, charset)
+
+    def get_bytes(self, url, headers=None, referer=None, timeout=None):
+        host = urlparse(url).netloc
+        self._wait(host)
+        request = Request(url, headers=self._request_headers(headers, referer))
+        raw, _ = self._read(request, host, timeout)
+        return raw
+
+    def post_json(self, url, payload, headers=None, referer=None, timeout=None):
+        host = urlparse(url).netloc
+        self._wait(host)
+        extra = {
+            "Content-Type": "application/json;charset=UTF-8",
+            "Accept": "application/json, text/plain, */*",
+        }
+        extra.update(headers or {})
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        request = Request(
+            url,
+            data=body,
+            headers=self._request_headers(extra, referer),
+            method="POST",
+        )
+        raw, charset = self._read(request, host, timeout)
+        text = self._decode(raw, charset)
+        try:
+            return json.loads(text)
+        except json.JSONDecodeError as exc:
+            raise SourceError(f"invalid JSON from {host}") from exc
+
+    def cookie(self, name):
+        for cookie in self._jar:
+            if cookie.name == name:
+                return cookie.value
+        return ""
 
     def get_json(self, url, headers=None, referer=None):
         text = self.get(url, headers=headers, referer=referer)
@@ -408,18 +454,59 @@ class BrowserSession:
         delay = max(0.0, last + self.min_interval - time.time())
         time.sleep(delay + random.uniform(0, 0.4))
 
-    def get(self, url, headers=None, retries=2, backoff=(2, 5), referer=None):
-        host = urlparse(url).netloc
+    def _browser_headers(self, headers=None, referer=None):
         merged = dict(BROWSER_HEADERS)
-        merged["Accept-Language"] = (
-            "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7"
-            if self.locale.startswith("ko")
-            else "en-US,en;q=0.9"
-        )
+        if self.locale.startswith("ko"):
+            merged["Accept-Language"] = "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7"
+        elif self.locale.startswith("zh"):
+            merged["Accept-Language"] = "zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7"
+        else:
+            merged["Accept-Language"] = "en-US,en;q=0.9"
         if referer:
             merged["Referer"] = referer
         if headers:
             merged.update(headers)
+        return merged
+
+    def cookie(self, name):
+        try:
+            return self.session.cookies.get(name) or ""
+        except Exception:
+            return ""
+
+    def get_bytes(self, url, headers=None, referer=None, retries=1):
+        host = urlparse(url).netloc
+        merged = self._browser_headers(headers, referer)
+        last_error = None
+        for attempt in range(retries + 1):
+            self._wait(host)
+            with self._lock:
+                self._last[host] = time.time()
+            try:
+                response = self.session.get(
+                    url,
+                    headers=merged,
+                    timeout=self.timeout,
+                    allow_redirects=True,
+                )
+            except Exception as exc:
+                last_error = exc
+            else:
+                if response.status_code in (403, 429, 503):
+                    last_error = BlockedError(f"HTTP {response.status_code} from {host}")
+                elif response.status_code >= 400:
+                    raise SourceError(f"HTTP {response.status_code} from {host}")
+                else:
+                    return response.content
+            if attempt < retries:
+                time.sleep(2)
+        if isinstance(last_error, BlockedError):
+            raise last_error
+        raise SourceError(f"network error for {host}: {last_error}")
+
+    def get(self, url, headers=None, retries=2, backoff=(2, 5), referer=None):
+        host = urlparse(url).netloc
+        merged = self._browser_headers(headers, referer)
 
         last_error = None
         for attempt in range(retries + 1):
@@ -448,6 +535,42 @@ class BrowserSession:
             with self._lock:
                 self._last[host] = time.time()
 
+        if isinstance(last_error, BlockedError):
+            raise last_error
+        raise SourceError(f"network error for {host}: {last_error}")
+
+    def post_json(self, url, payload, headers=None, referer=None, retries=1, backoff=(2, 4)):
+        host = urlparse(url).netloc
+        merged = self._browser_headers(headers, referer)
+        merged.setdefault("Content-Type", "application/json;charset=UTF-8")
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        last_error = None
+        for attempt in range(retries + 1):
+            self._wait(host)
+            with self._lock:
+                self._last[host] = time.time()
+            try:
+                response = self.session.post(
+                    url,
+                    data=body,
+                    headers=merged,
+                    timeout=self.timeout,
+                    allow_redirects=True,
+                )
+            except Exception as exc:
+                last_error = exc
+            else:
+                if response.status_code in (403, 429, 503):
+                    last_error = BlockedError(f"HTTP {response.status_code} from {host}")
+                elif response.status_code >= 400:
+                    raise SourceError(f"HTTP {response.status_code} from {host}")
+                else:
+                    try:
+                        return response.json()
+                    except Exception as exc:
+                        raise SourceError(f"invalid JSON from {host}") from exc
+            if attempt < retries:
+                time.sleep(backoff[min(attempt, len(backoff) - 1)])
         if isinstance(last_error, BlockedError):
             raise last_error
         raise SourceError(f"network error for {host}: {last_error}")

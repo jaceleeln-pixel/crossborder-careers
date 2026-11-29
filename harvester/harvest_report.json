@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-27T11:08:09+00:00",
-  "totalJobs": 147,
-  "duplicatesRemoved": 0,
+  "generatedAt": "2026-11-29T09:24:56+00:00",
+  "totalJobs": 178,
+  "duplicatesRemoved": 5,
   "sources": [
     {
       "source": "wanted",
@@ -9,7 +9,7 @@
       "status": "OK",
       "raw": 16,
       "kept": 16,
-      "seconds": 40.8,
+      "seconds": 168.3,
       "note": ""
     },
     {
@@ -17,7 +17,7 @@
       "sourceName": "PeoplenJob",
       "status": "OK",
       "raw": 30,
-      "kept": 30,
+      "kept": 25,
       "seconds": 1.4,
       "note": ""
     },
@@ -27,7 +27,7 @@
       "status": "BLOCKED",
       "raw": 0,
       "kept": 0,
-      "seconds": 184.1,
+      "seconds": 183.9,
       "note": "https://www.jobkorea.co.kr/Search/?stext=%EC%9D%B8%ED%84%B4: network error for www.jobkorea.co.kr: Failed to perform, curl: (28) Failed to connect to www.jobkor"
     },
     {
@@ -36,7 +36,7 @@
       "status": "OK",
       "raw": 30,
       "kept": 30,
-      "seconds": 7.4,
+      "seconds": 3.8,
       "note": ""
     },
     {
@@ -45,25 +45,25 @@
       "status": "OK",
       "raw": 24,
       "kept": 24,
-      "seconds": 23.2,
+      "seconds": 22.9,
       "note": ""
     },
     {
       "source": "jasoseol",
       "sourceName": "Jasoseol",
       "status": "OK",
-      "raw": 30,
-      "kept": 30,
-      "seconds": 6.1,
+      "raw": 29,
+      "kept": 29,
+      "seconds": 8.7,
       "note": ""
     },
     {
       "source": "rocketpunch",
       "sourceName": "RocketPunch",
       "status": "OK",
-      "raw": 13,
-      "kept": 13,
-      "seconds": 25.6,
+      "raw": 14,
+      "kept": 14,
+      "seconds": 26.3,
       "note": ""
     },
     {
@@ -72,7 +72,7 @@
       "status": "OK",
       "raw": 4,
       "kept": 4,
-      "seconds": 8.8,
+      "seconds": 6.7,
       "note": ""
     },
     {
@@ -81,8 +81,35 @@
       "status": "EMPTY",
       "raw": 0,
       "kept": 0,
-      "seconds": 6.2,
+      "seconds": 6.4,
       "note": "no listings returned"
+    },
+    {
+      "source": "shixiseng",
+      "sourceName": "实习僧",
+      "status": "OK",
+      "raw": 18,
+      "kept": 18,
+      "seconds": 31.8,
+      "note": ""
+    },
+    {
+      "source": "liepin_overseas",
+      "sourceName": "猎聘·海归专区",
+      "status": "OK",
+      "raw": 11,
+      "kept": 11,
+      "seconds": 23.2,
+      "note": ""
+    },
+    {
+      "source": "china_crossborder",
+      "sourceName": "跨境名企直通",
+      "status": "OK",
+      "raw": 7,
+      "kept": 7,
+      "seconds": 0.0,
+      "note": ""
     }
   ]
 }
