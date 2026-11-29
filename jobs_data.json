@@ -822,7 +822,10 @@
       "language": 28,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "superookie",
@@ -865,7 +868,10 @@
       "language": 24,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "superookie",
@@ -1678,7 +1684,7 @@
     "postedAt": "2026-11-27",
     "deadline": "2026-12-27",
     "isDemo": false,
-    "jobType": "unknown",
+    "jobType": "contract",
     "remoteFriendly": false,
     "gradWindow": null,
     "overseasGrad": false,
@@ -1687,12 +1693,12 @@
     "visaConfidence": "low",
     "confidence": "low",
     "visaMatchedKeyword": "",
-    "matchScore": 76,
+    "matchScore": 61,
     "matchBreakdown": {
       "visa": 8,
-      "language": 28,
+      "language": 24,
       "function": 25,
-      "background": 15
+      "background": 4
     }
   },
   {
@@ -2931,7 +2937,7 @@
     "industry": "tech",
     "functionRole": "tech",
     "periodCategory": "full-time",
-    "internTypeCategory": "not_applicable",
+    "internTypeCategory": "experiential",
     "visaCategory": "china_free",
     "langCategory": "zh_native",
     "applyUrl": "https://www.rocketpunch.com/jobs/159708",
@@ -2955,7 +2961,7 @@
     "postedAt": "2026-11-25",
     "deadline": "2027-02-27",
     "isDemo": false,
-    "jobType": "full-time",
+    "jobType": "intern",
     "remoteFriendly": false,
     "gradWindow": null,
     "overseasGrad": false,
@@ -2964,11 +2970,11 @@
     "visaConfidence": "medium",
     "confidence": "medium",
     "visaMatchedKeyword": "중국어",
-    "matchScore": 73,
+    "matchScore": 90,
     "matchBreakdown": {
       "visa": 30,
       "language": 27,
-      "function": 8,
+      "function": 25,
       "background": 8
     }
   },
@@ -6262,21 +6268,21 @@
     "postedAt": null,
     "deadline": null,
     "isDemo": false,
-    "jobType": "intern",
+    "jobType": "unknown",
     "remoteFriendly": false,
     "gradWindow": null,
     "overseasGrad": false,
-    "visaCatgory": "likely_d2",
-    "visaTier": "inferred",
-    "visaConfidence": "medium",
-    "confidence": "medium",
-    "visaMatchedKeyword": "internship + vacation/part-time + foreign/cross-border",
-    "matchScore": 94,
+    "visaCatgory": "unknown",
+    "visaTier": "none",
+    "visaConfidence": "low",
+    "confidence": "low",
+    "visaMatchedKeyword": "",
+    "matchScore": 65,
     "matchBreakdown": {
       "visa": 8,
       "language": 28,
       "function": 25,
-      "background": 15
+      "background": 4
     }
   },
   {
@@ -6320,7 +6326,10 @@
       "language": 28,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "peoplenjob",
@@ -6363,7 +6372,10 @@
       "language": 28,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "peoplenjob",
@@ -6406,7 +6418,10 @@
       "language": 28,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "peoplenjob",
@@ -6449,7 +6464,10 @@
       "language": 28,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "peoplenjob",
@@ -6492,7 +6510,10 @@
       "language": 28,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "peoplenjob",
@@ -6523,7 +6544,7 @@
     "postedAt": null,
     "deadline": null,
     "isDemo": false,
-    "jobType": "contract",
+    "jobType": "full-time",
     "remoteFriendly": false,
     "gradWindow": "2027–2028届",
     "overseasGrad": false,
@@ -6532,12 +6553,12 @@
     "visaConfidence": "low",
     "confidence": "low",
     "visaMatchedKeyword": "",
-    "matchScore": 76,
+    "matchScore": 65,
     "matchBreakdown": {
       "visa": 8,
       "language": 28,
       "function": 25,
-      "background": 15
+      "background": 4
     }
   },
   {
@@ -6666,11 +6687,11 @@
     "location": "서울특별시 강남구 테헤란로108길 42",
     "market": "KR",
     "industry": "tech",
-    "functionRole": "tech",
+    "functionRole": "marketing",
     "periodCategory": "full-time",
     "internTypeCategory": "not_applicable",
     "visaCategory": "unknown",
-    "langCategory": "english",
+    "langCategory": "topik4",
     "applyUrl": "https://www.peoplenjob.com/jobs/6327054?career_level=1",
     "careerHomeUrl": "https://www.peoplenjob.com/jobs?company=medtronic",
     "jdSnapshot": {
@@ -6687,8 +6708,8 @@
     "postedAt": null,
     "deadline": null,
     "isDemo": false,
-    "jobType": "unknown",
-    "remoteFriendly": false,
+    "jobType": "contract",
+    "remoteFriendly": true,
     "gradWindow": null,
     "overseasGrad": false,
     "visaCatgory": "unknown",
@@ -6696,12 +6717,12 @@
     "visaConfidence": "low",
     "confidence": "low",
     "visaMatchedKeyword": "",
-    "matchScore": 76,
+    "matchScore": 61,
     "matchBreakdown": {
-      "visa": 24,
-      "language": 28,
+      "visa": 8,
+      "language": 24,
       "function": 25,
-      "background": 15
+      "background": 4
     }
   },
   {
@@ -6789,7 +6810,7 @@
     "periodCategory": "full-time",
     "internTypeCategory": "not_applicable",
     "visaCategory": "unknown",
-    "langCategory": "english",
+    "langCategory": "topik4",
     "applyUrl": "https://www.peoplenjob.com/jobs/6327053?career_level=1",
     "careerHomeUrl": "https://www.peoplenjob.com/jobs?company=medtronic",
     "jdSnapshot": {
@@ -6807,7 +6828,7 @@
     "deadline": null,
     "isDemo": false,
     "jobType": "unknown",
-    "remoteFriendly": false,
+    "remoteFriendly": true,
     "gradWindow": null,
     "overseasGrad": false,
     "visaCatgory": "unknown",
@@ -6815,12 +6836,12 @@
     "visaConfidence": "low",
     "confidence": "low",
     "visaMatchedKeyword": "",
-    "matchScore": 76,
+    "matchScore": 61,
     "matchBreakdown": {
       "visa": 8,
-      "language": 28,
+      "language": 24,
       "function": 25,
-      "background": 15
+      "background": 4
     }
   },
   {
@@ -6861,12 +6882,12 @@
     "visaConfidence": "low",
     "confidence": "low",
     "visaMatchedKeyword": "",
-    "matchScore": 72,
+    "matchScore": 48,
     "matchBreakdown": {
       "visa": 8,
-      "language": 24,
-      "function": 25,
-      "background": 15
+      "language": 28,
+      "function": 8,
+      "background": 4
     }
   },
   {
@@ -8474,7 +8495,10 @@
       "language": 24,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "jobkorea",
@@ -8515,7 +8539,10 @@
       "language": 24,
       "function": 8,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "jobkorea",
@@ -8556,7 +8583,10 @@
       "language": 24,
       "function": 8,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "jobkorea",
@@ -8597,7 +8627,10 @@
       "language": 24,
       "function": 8,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "jobkorea",
@@ -8638,7 +8671,10 @@
       "language": 24,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "jobkorea",
@@ -8679,7 +8715,10 @@
       "language": 24,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "jobkorea",
@@ -8720,7 +8759,10 @@
       "language": 24,
       "function": 25,
       "background": 4
-    }
+    },
+    "remoteFriendly": false,
+    "gradWindow": null,
+    "overseasGrad": false
   },
   {
     "source": "jobkorea",
@@ -8758,12 +8800,12 @@
     "visaConfidence": "low",
     "confidence": "low",
     "visaMatchedKeyword": "internship + foreign/cross-border; season not explicit",
-    "matchScore": 92,
+    "matchScore": 81,
     "matchBreakdown": {
       "visa": 24,
       "language": 28,
       "function": 25,
-      "background": 15
+      "background": 4
     }
   },
   {
