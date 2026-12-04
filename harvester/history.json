@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastScan": "2026-12-01T17:12:05Z",
-  "nextScan": "2026-12-04T17:12:05Z",
+  "lastScan": "2026-12-04T13:41:03Z",
+  "nextScan": "2026-12-07T13:41:03Z",
   "intervalHours": 72,
   "jobs": {
     "dd239a437beaaa2586cf48f26b13341eda1f860e": {
@@ -191,7 +191,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-26",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "2835f5be7fc80af458c878e51c5ab2bee2d4b004": {
@@ -368,7 +368,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-26",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "def7c0ee432a97e6fd7de64915475e224180adda": {
@@ -378,7 +378,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-31",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "99f6e86d8185efd64c0d0248e5005c616989a47b": {
@@ -388,7 +388,7 @@
       "source": "saramin",
       "deadline": "2026-12-10",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "fb47e10c8e0b3b899cf7700fc2c8ecf938bf4be4": {
@@ -483,7 +483,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-31",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "93cbf1f3a1af81db837dd9ab8527d40714621931": {
@@ -493,7 +493,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-23",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "93c8a50f65516b31885b5fc677ea808851dde047": {
@@ -503,7 +503,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-06",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "91d888d6a0cb0a0028efbb6fcc4bbe3da4198ccb": {
@@ -513,7 +513,7 @@
       "source": "saramin",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "ec9df1659ab65bbb3d91db12b4705686dbb056fa": {
@@ -523,7 +523,7 @@
       "source": "saramin",
       "deadline": "2027-01-23",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "3ce0b49a36d50111989e8f788f4d9e7d55452ae8": {
@@ -561,7 +561,7 @@
       "source": "saramin",
       "deadline": "2026-12-13",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "6fee8fff940e634d42d68002ffe6c0b7eb91bbf9": {
@@ -601,7 +601,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-31",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "c623110ef6dfae7e845534355341e86d15805433": {
@@ -640,7 +640,7 @@
       "source": "saramin",
       "deadline": "2026-12-06",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "3dff2bca0c2a44c087688fe1fa910fdef69eabc7": {
@@ -650,7 +650,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-06",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "3af3928de2c3a45732008602c50fdc29a58cb8a1": {
@@ -679,7 +679,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-21",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "958285e8a7b7832757efad1972bad4734d72f4ae": {
@@ -689,7 +689,7 @@
       "source": "saramin",
       "deadline": "2027-01-19",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "9111f80186d2611db6bc8ebef9444b344eae5623": {
@@ -699,7 +699,7 @@
       "source": "saramin",
       "deadline": "2026-12-06",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "0e148a3bfdf547e601171ed3a9a368df1bbe1eb2": {
@@ -719,7 +719,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-13",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "8150afd2eb0cbf9f859271a1f86c974918e30099": {
@@ -748,7 +748,7 @@
       "source": "saramin",
       "deadline": "2026-12-21",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "b9adc96016dfa3cc2c23a03ada394ade3d074bcc": {
@@ -768,7 +768,7 @@
       "source": "saramin",
       "deadline": "2026-12-13",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "83f218ac2cb07484dcafc2ea69afaa6fac0eb93f": {
@@ -788,7 +788,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-16",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "bcfa06073a83d24443dde545926fe82ff39d7071": {
@@ -857,7 +857,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-12",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "3a41ac3f6c96972f9cc972b3eb33c1d13c356f68": {
@@ -867,7 +867,7 @@
       "source": "saramin",
       "deadline": "2026-12-11",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "4b3affc820c8c8f61bbf96ca01aec2370a81d062": {
@@ -896,7 +896,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-10",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "888ddbe4f82871c999994fbf6bccc071df8d610b": {
@@ -906,7 +906,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-07",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "3b822c10eb2af38196fbce2d8fbdaa8e0efe62d2": {
@@ -926,7 +926,7 @@
       "source": "saramin",
       "deadline": "2026-12-13",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "a9a791b9eec8658a6845d2632a973556d45dcbae": {
@@ -936,7 +936,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-31",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "6371053d12b75beaf41a6e864518d5c44f1ff483": {
@@ -946,7 +946,7 @@
       "source": "jasoseol",
       "deadline": "2026-12-15",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "f858fe5e9e9bb5baeecea303523739245c3c9472": {
@@ -956,7 +956,7 @@
       "source": "saramin",
       "deadline": "2026-12-12",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "494935de7a49539991dca124fc7beb6421f6cc93": {
@@ -1055,7 +1055,8 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-11-28T08:49:33Z"
+      "lastSeen": "2026-12-04T13:41:03Z",
+      "market": "KR"
     },
     "41a31a1242b930432d83ffaa2244f9cbc76d4f93": {
       "company": "한국서치",
@@ -1119,7 +1120,7 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-11-29T09:27:13Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "4b0b7333ff9abc9f520cfa1f20fc00459b8a2b2a": {
@@ -1202,7 +1203,7 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "51cc4289159e462a73aad1f95575c1720762eb2b": {
@@ -1222,7 +1223,8 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-11-27T12:17:37Z"
+      "lastSeen": "2026-12-04T13:41:03Z",
+      "market": "KR"
     },
     "26abd0310794eadd9e67e9a5485c6276ab9f4d9f": {
       "company": "크레돈컨설팅",
@@ -1231,7 +1233,8 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-11-27T12:17:37Z"
+      "lastSeen": "2026-12-04T13:41:03Z",
+      "market": "KR"
     },
     "011613f7e0e7e0c7f9686c510b8a0fde5fe1872a": {
       "company": "크레돈컨설팅",
@@ -1258,7 +1261,8 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-11-27T12:17:37Z"
+      "lastSeen": "2026-12-04T13:41:03Z",
+      "market": "KR"
     },
     "dfacce29ea91174dbcc1821a6e2a10940c822dd2": {
       "company": "크레돈컨설팅",
@@ -1267,7 +1271,8 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-11-27T12:17:37Z"
+      "lastSeen": "2026-12-04T13:41:03Z",
+      "market": "KR"
     },
     "d2e7f3f8d87a3925c76ae604c336a2bddb90f492": {
       "company": "크레돈컨설팅",
@@ -1276,7 +1281,8 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-11-27T12:17:37Z"
+      "lastSeen": "2026-12-04T13:41:03Z",
+      "market": "KR"
     },
     "5a89d46f2b5a7adf5b062e9a2586b8d8fac18c45": {
       "company": "크레돈컨설팅",
@@ -1285,7 +1291,8 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-11-27T12:17:37Z"
+      "lastSeen": "2026-12-04T13:41:03Z",
+      "market": "KR"
     },
     "a6a464e9e87b66f32fb997ecf92c39120da8a81a": {
       "company": "크레돈컨설팅",
@@ -1294,7 +1301,8 @@
       "source": "peoplenjob",
       "deadline": null,
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-11-27T12:17:37Z"
+      "lastSeen": "2026-12-04T13:41:03Z",
+      "market": "KR"
     },
     "2ce9881a34b88de30c0c135e377a712029ba9238": {
       "company": "로레알코리아",
@@ -1341,7 +1349,7 @@
       "source": "kowork",
       "deadline": "2026-12-30",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "89f16d1a606d3e0ed39f1251aa4432e573815da2": {
@@ -1351,7 +1359,7 @@
       "source": "kowork",
       "deadline": "2026-12-25",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "834af7134d4eb7c08bd32579850db586569b2fb8": {
@@ -1361,7 +1369,7 @@
       "source": "kowork",
       "deadline": "2026-12-25",
       "firstSeen": "2026-11-27T12:17:37Z",
-      "lastSeen": "2026-12-01T17:12:05Z",
+      "lastSeen": "2026-12-04T13:41:03Z",
       "market": "KR"
     },
     "f769ea785cb5706547404dc4ab44a3d9fbce478c": {
@@ -1442,7 +1450,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "91ebf1894c73a9aea7569644514cb448619d66c9": {
       "company": "惠远制药有限公司",
@@ -1452,7 +1460,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "1bf058826b8d1ef8d8545ad51f6a72518828ab7c": {
       "company": "无锡东海岸化学集团有限公司",
@@ -1472,7 +1480,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "d860361710a8af9a72af460d9e68bb1f8f3e4d51": {
       "company": "上海松柏盛通企业管理咨询有限公司",
@@ -1522,7 +1530,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-11-29T09:27:13Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "2da93f94f340e12dcc5a6e2df25b2c5fbad7dcb6": {
       "company": "某北京大型人力资源服务公司",
@@ -1532,7 +1540,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-11-29T09:27:13Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "0066cb3b94838a4ae23b9c15f7fc19cac6e38cfe": {
       "company": "联合投资",
@@ -1542,7 +1550,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "e3f0362fd0660d22e035d55140b973ba75b9a340": {
       "company": "某上海大型电子/半导体/集成电路公司",
@@ -1602,7 +1610,7 @@
       "market": "KR",
       "deadline": "2026-12-18",
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "9a8bc5086c1e075392e6fa8d2df6ad9d624dbcd5": {
       "company": "한국타이어앤테크놀로지(주)",
@@ -1610,9 +1618,9 @@
       "location": "대전 대덕구",
       "source": "saramin",
       "market": "KR",
-      "deadline": "2026-12-04",
+      "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "e3a8a384616cbd3ae3cb3052b0b4a0c90b4a8f42": {
       "company": "주식회사에스원텍",
@@ -1712,7 +1720,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "1baa0b51c99f2e0efc1cf216303f6bc504be987a": {
       "company": "字节跳动",
@@ -1722,7 +1730,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "96f27a89f8e63de906f2abd88d92d034353afadf": {
       "company": "주식회사에스원텍",
@@ -1742,7 +1750,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "33cd6b1a9a71e6e47cadd59d6b01bf92a727d566": {
       "company": "한화모멘텀(주)",
@@ -1772,7 +1780,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "0d80c3bd61ebe6a347859b185a478e6357381bca": {
       "company": "주식회사에스원텍",
@@ -1792,7 +1800,7 @@
       "market": "KR",
       "deadline": "2026-12-30",
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "8154fed8f853431659183204bf509ced25d2c1ff": {
       "company": "帆软软件",
@@ -1802,7 +1810,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "2822ae899e622096c67e6b10438ab2a22f3b011a": {
       "company": "网易",
@@ -1832,7 +1840,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "99b86d5e2373690b387f1b40354f2e920f2df438": {
       "company": "昊坤能源",
@@ -1842,7 +1850,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "847170544aa73999d6259556c80c72617c575587": {
       "company": "游畅",
@@ -1852,7 +1860,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "6b30a679edb5d18532ceecd1e2b5a74c68142735": {
       "company": "华人通信",
@@ -1862,7 +1870,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "587624720933c2d00cea2ed5be7a15ccc29009e8": {
       "company": "莉莉丝游戏",
@@ -1872,7 +1880,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "779d5606a9d359423b67f09afcd06eb662ae2bc2": {
       "company": "莉莉丝游戏",
@@ -1882,7 +1890,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "52f25c2c7536efdb33ed0a3aa7139989843eb65c": {
       "company": "百词斩",
@@ -1892,7 +1900,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "70ae070b52a10562bbd37d74643b821bd7285743": {
       "company": "韶音科技",
@@ -1902,7 +1910,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "c9ebd63df0561c59dd2fe585af396c070cc9ee15": {
       "company": "库洛游戏",
@@ -1912,7 +1920,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "cba5242387d35470747969f939150d92800ac756": {
       "company": "百词斩",
@@ -1922,7 +1930,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "ffa0dae3dfa8ab5f2697c4c840f8720b57fb536a": {
       "company": "베스트네트워크(주)",
@@ -2172,7 +2180,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "6defed9f617bce2b54aa44daa633ab5a07ddfdaf": {
       "company": "ByteDance / TikTok",
@@ -2182,7 +2190,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "0ef4eaf72bd8aeaba8792a346f8bc341ddcc41cb": {
       "company": "Temu (PDD Holdings)",
@@ -2192,7 +2200,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "17518a42055ec9a3b16bc2d2e91e970c415ad838": {
       "company": "P&G China",
@@ -2202,7 +2210,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "054ee24396954aee79f817f532260d20732036c8": {
       "company": "L'Oréal China",
@@ -2212,7 +2220,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "5086545f1ff41e173664fbdab8eec2b5484bf544": {
       "company": "Xiaohongshu",
@@ -2222,7 +2230,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "02fb60fd9ac8b5a1845d4f72a6af2f3f29920f78": {
       "company": "Alibaba International",
@@ -2232,7 +2240,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-11-29T06:29:43Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "56221c90c8da23f4c0f4ad3d38edad87edc9e95b": {
       "company": "苏州工业园区海归人才子女学校",
@@ -2282,7 +2290,7 @@
       "market": "KR",
       "deadline": null,
       "firstSeen": "2026-11-29T09:15:42Z",
-      "lastSeen": "2026-11-29T09:27:13Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "93760a0d1d34e65f23874307e479ea33c7113ce9": {
       "company": "드림HR",
@@ -2382,7 +2390,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "cbb27858c0120c88ce89b86ebe9c69178efc147f": {
       "company": "뷰티셀렉션",
@@ -2552,7 +2560,7 @@
       "market": "CN",
       "deadline": null,
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "cce0c39479b2f09e30468b8d36e20aab6ee14736": {
       "company": "주식회사 하이앤드",
@@ -2592,7 +2600,7 @@
       "market": "KR",
       "deadline": "2026-12-31",
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "32fd62bb0fa55c93021f172c557d500f4c142c94": {
       "company": "㈜온앤온정보시스템",
@@ -2602,7 +2610,7 @@
       "market": "KR",
       "deadline": "2026-12-31",
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "208c27a045ce5004c64f1d939ad7ace639473573": {
       "company": "구미미르치과병원",
@@ -2622,7 +2630,7 @@
       "market": "KR",
       "deadline": "2026-12-15",
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "f242f604861d2937a9b4233b713aab010abfe8b9": {
       "company": "(주)마녀공장",
@@ -2632,7 +2640,7 @@
       "market": "KR",
       "deadline": "2026-12-15",
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "cafd52cea347da1e090c2dedc1d21e9376745682": {
       "company": "(주)카카오",
@@ -2702,7 +2710,7 @@
       "market": "KR",
       "deadline": "2026-12-13",
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "dc853d4192cc2db478438d52eee74dd2f98f6164": {
       "company": "(주)크라운제과",
@@ -2712,7 +2720,7 @@
       "market": "KR",
       "deadline": "2026-12-13",
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "46a32d5e56d07db9a5ecc1af2240882d0fb3c77c": {
       "company": "원리스트",
@@ -2862,7 +2870,7 @@
       "market": "KR",
       "deadline": "2026-12-30",
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "8f28391627e332bc2acefeac2b7cfda43cdd1329": {
       "company": "퍼펙트커리어 주식회사",
@@ -2882,7 +2890,7 @@
       "market": "KR",
       "deadline": "2026-12-09",
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "fb35dadf8cd01a29673698bc21e31eda8f9cae43": {
       "company": "에스케이스페셜티(주)",
@@ -2902,7 +2910,7 @@
       "market": "KR",
       "deadline": "2026-12-13",
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
     },
     "ac36666c788e88285fdf1c11845adf83792a0f8c": {
       "company": "영화진흥위원회",
@@ -3302,7 +3310,717 @@
       "market": "KR",
       "deadline": null,
       "firstSeen": "2026-12-01T17:12:05Z",
-      "lastSeen": "2026-12-01T17:12:05Z"
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "80beb35dc544b6f1a4e3241a6316644c32ac78b5": {
+      "company": "联合投资",
+      "title": "海外市场",
+      "location": "上海-徐汇区",
+      "source": "liepin_overseas",
+      "market": "CN",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "5fb9697c139c32518254361e93ae29f1a13602dd": {
+      "company": "联合投资",
+      "title": "海外市场",
+      "location": "杭州-上城区",
+      "source": "liepin_overseas",
+      "market": "CN",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "ef35c6432782c5e7806ca50db1def11dc4c4a0b1": {
+      "company": "联合投资",
+      "title": "海外市场",
+      "location": "上海-虹口区",
+      "source": "liepin_overseas",
+      "market": "CN",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "40b779453d85c4f494cf6460df533f352214ccf0": {
+      "company": "某深圳电子/半导体/集成电路上市公司",
+      "title": "海外市场营销（俄语 tob）",
+      "location": "深圳",
+      "source": "liepin_overseas",
+      "market": "CN",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "ed61af8220fd19c8ccb5673f4b898e70b1ef0f51": {
+      "company": "韶音科技",
+      "title": "海外市场营销（B端市场）",
+      "location": "深圳-南山区",
+      "source": "liepin_overseas",
+      "market": "CN",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "af7ced8194efa57a570e99069ecef47254ca7fa7": {
+      "company": "딥다이브",
+      "title": "글로벌 그로스 마케팅 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "76b2658c632ffebe1e8e57c0b4c7a8c853dbb411": {
+      "company": "더파운더즈",
+      "title": "글로벌 인플루언서 마케팅 채용전환형 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "fbab9ded0d53520e678f1003d17c1b3b4acf9f67": {
+      "company": "딥다이브",
+      "title": "글로벌 콘텐츠 마케터 인턴 (영미권)",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "405aad0765929aaf4d01d8e4608c5b9da687e3c6": {
+      "company": "플랜핏",
+      "title": "Content Marketer 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "e0a72a550227c6cf1f3e658e8e3942691ca37f95": {
+      "company": "플랜핏",
+      "title": "Product Owner 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "a7711b7b866e8dfb2c16f3f2bc2e4d0f66106b20": {
+      "company": "카카오페이",
+      "title": "[어시스턴트] 상생사업 업무 지원",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "78259434851026950d049723cab21d4c39130173": {
+      "company": "플랜핏",
+      "title": "Product Engineer 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "d47a29131fd44ecf5e4e69d0557f2c80f74ea82f": {
+      "company": "카카오페이",
+      "title": "[어시스턴트] 오프라인결제 마케팅 업무 지원",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "9098f1a556b0be485f9d492a9528fbca2ff16a0e": {
+      "company": "카카오페이",
+      "title": "[어시스턴트] 서비스 마케팅 업무 지원",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "d42a6777a762821c8c6804986a9e973ca354aab9": {
+      "company": "대학내일ES",
+      "title": "[대학내일] 마케팅(AE)_비즈니스임팩트6본부_인턴(체험형)",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "dc9350049b29f5a48c7f5e28d3f03dfb33957d53": {
+      "company": "대학내일ES",
+      "title": "[대학내일] 마케팅(AE)_비즈니스임팩트1팀_인턴(체험형)",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "0853541feddb95d055b378d7467d32c1307c31a3": {
+      "company": "대학내일ES",
+      "title": "[대학내일] STAFF(HRM)_인사팀_인턴(체험형)",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "b73ea953ca6bc520d30255980eb85cf3ac6569b1": {
+      "company": "대학내일ES",
+      "title": "[대학내일] 에디터(자사미디어)_캐릿콘텐츠팀_인턴(체험형)",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "96be63b3f7bd08a1ba4752ded66a257630eafffe": {
+      "company": "이큐브랩",
+      "title": "Global Operations Billing Intern (경력무관)",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "ada0a5d27391ba6a6233a07d08a526f663f8aebf": {
+      "company": "이큐브랩",
+      "title": "Global Operations",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "3b1ca3b391c5d3444d7f84a00efe6a422549a3e8": {
+      "company": "이큐브랩",
+      "title": "Global Business Analyst",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "ecbddbe87dceb7a73e49382554a119c88f4ccc40": {
+      "company": "대학내일ES",
+      "title": "[대학내일] 마케팅(AE)_익스피리언스플래닝6팀_인턴(체험형)",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "171fb2a49208699de2bce7282394bc74ce23f198": {
+      "company": "이큐브랩",
+      "title": "Global HR",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "150c45a51ee2578cd6d49f1d1821040aac726fa6": {
+      "company": "딥다이브",
+      "title": "SCM 운영 지원 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "57158f2499f1286abb91e263d4ef740b4b736f9e": {
+      "company": "에너자이",
+      "title": "사업개발 매니저",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "7929e872a13d240fc25759ce2ea14b4c592f3b69": {
+      "company": "딥다이브",
+      "title": "패키지&오브젝트 제작관리 인턴",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "f3f380461176111cdf7a172b913740bd649ad9a2": {
+      "company": "에이비티아시아",
+      "title": "중남미 숏폼 인턴 (스페인어·포르투갈어)",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "94aff129ce37710a799fa9cd6426db9a726a18a8": {
+      "company": "㈜딥엑스",
+      "title": "채용담당자(6개월 전환형인턴)",
+      "location": "경기",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "2942caa46d34e000740d0d92ba195666aee98356": {
+      "company": "KATRI시험연구원",
+      "title": "2027년 신입직원 채용공고",
+      "location": "서울",
+      "source": "superookie",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "826c3e92f4412db6e19ee3c235da0d8faa8e93d9": {
+      "company": "우리자산신탁(주)",
+      "title": "채용연계형 인턴 모집 공고",
+      "location": "서울 강남구",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-13",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "1bb79dcba943c21527edfdcbca10ca17ef8aaebf": {
+      "company": "(주)신한은행",
+      "title": "2027년 신한은행 동계 체험형 청년 인턴 채용",
+      "location": "서울전체",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-10",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "6b7c78609c6d425d0275786f623006d8d49f934b": {
+      "company": "(주)빙그레",
+      "title": "빙그레 김해공장 정규직 전환형 기술직 인턴 채용",
+      "location": "경남 김해시",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-10",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "2cf8459d97dba7172400f975625cadb7282ae5b4": {
+      "company": "네이버클라우드(주)",
+      "title": "[NAVER Cloud] AI 클라우드 포털 서비스 기획 (체험형 인턴 )",
+      "location": "경기 성남시 분당구",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-09",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "ac185202b5fc9e32916632dd361707db7699611f": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "연봉 4300 시급 10820ㅣ텃세XㅣPCB BBT & CNC드릴 공채",
+      "location": "경기 안산시 단원구",
+      "source": "jasoseol",
+      "market": "KR",
+      "deadline": "2027-01-02",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "e4304a6896a59dd4ad26552d8d412779352f85f3": {
+      "company": "주식회사에스원텍",
+      "title": "ㅣAI 반도체 ㅣPCB 전공정 특별 공채 상여금300 보너스30ㅣ기숙사",
+      "location": "경기 안산시 단원구",
+      "source": "jasoseol",
+      "market": "KR",
+      "deadline": "2027-01-02",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "95824e8142f72ca0053177c9b9a95cc51579f7b8": {
+      "company": "퍼펙트커리어 주식회사",
+      "title": "매출1조 BH계열사 공채 ㅣ워라밸有 상여금有 통근有",
+      "location": "충남 아산시",
+      "source": "jasoseol",
+      "market": "KR",
+      "deadline": "2027-01-02",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "58238900703c81ccf6ed5f66d5de9fea427f8705": {
+      "company": "주식회사에스원텍",
+      "title": "GOOD JOBㅣ 잡매니저 ㅣ2026 하반기 공채 ㅣ성과금보상",
+      "location": "경기 안산시 단원구",
+      "source": "jasoseol",
+      "market": "KR",
+      "deadline": "2027-01-02",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "085b0b14fc5d046639c98b78a4e0a012a03096f5": {
+      "company": "(주)유한양행",
+      "title": "2026년도 (주)유한양행 인턴 사원 채용",
+      "location": "서울 동작구",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-21",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "6ba1d86b90ed087764024846cb84faaae3195d55": {
+      "company": "씨엔에스(주)",
+      "title": "[본사/정규직 공채 ] 신규직원 채용 (신입/경력/시니어)",
+      "location": "전남광주 서구",
+      "source": "jasoseol",
+      "market": "KR",
+      "deadline": "2026-12-14",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "175aa3b0692a47bfd8aa39fc96543fcf9daac231": {
+      "company": "한국장애인고용공단",
+      "title": "[대전지역본부] 체험형 청년 인턴 채용",
+      "location": "대전 서구",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-10",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "fae9bec4614e784efcb9def608af2bb075d1934e": {
+      "company": "GS바이오(주)",
+      "title": "GS바이오 신입(정규직전환형 인턴 )/경력사원 채용",
+      "location": "전남광주 여수시",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-10",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "a86b4602916c9262f3bbb33aa667da33976108a2": {
+      "company": "中国三星",
+      "title": "SDIC-朝鲜语/韩语翻译（深圳）",
+      "location": "深圳",
+      "source": "shixiseng",
+      "market": "CN",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "506c83fa84f86be93e2890cd15bdaf3217060464": {
+      "company": "주식회사에스원텍",
+      "title": "영풍그룹계열사 공채 ㅣ연봉4800 상여금300 보너스30ㅣ기숙사有",
+      "location": "경기 안산시 단원구",
+      "source": "jasoseol",
+      "market": "KR",
+      "deadline": "2027-01-01",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "a30957627f8c23153dd62728744b410e558b0b8f": {
+      "company": "주식회사에스원텍",
+      "title": "삼성1차협력사 공채 ㅣ상여금매월지급 명절보너스ㅣPCB 생산제조",
+      "location": "세종특별자치시",
+      "source": "jasoseol",
+      "market": "KR",
+      "deadline": "2027-01-01",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "84f3db1b212a8a9782792cb959e6ea52de75976c": {
+      "company": "(주)케이에프씨코리아",
+      "title": "[KFC] 체험형 인턴 채용 (개발본부)",
+      "location": "서울 송파구",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-31",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "25fd42e29b09d6001006fbd82f2fb554a0896924": {
+      "company": "(주)빙그레",
+      "title": "빙그레 정규직 전환형 인턴 채용(전기설비, 유틸리티)",
+      "location": "충남 논산시",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-15",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "b7b65ec5939a973775ca6dff2b4afa8acbc48c57": {
+      "company": "(주)에스에프에이반도체",
+      "title": "[ 공채 ] [신입] PKG기술팀 Back-End 공정 Engineer",
+      "location": "충남 천안시 서북구",
+      "source": "jasoseol",
+      "market": "KR",
+      "deadline": "2026-12-14",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "2753b423a92f6a097da3c903f341dfd40c0421e9": {
+      "company": "아진산업(주)",
+      "title": "아진산업(주) 안전보건팀 보건관리자 채용 (채용연계형 인턴 )",
+      "location": "경북 경산시",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-13",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "ccb93f2ff7da7bbf49f069270c804405c93313c3": {
+      "company": "(주)에이피알",
+      "title": "해외 B2B 영업지원 채용연계형 인턴 모집",
+      "location": "서울 송파구",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-30",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "5c78c73072b3e6a6b6c31af1d68cf34f64c8f97a": {
+      "company": "(사)강원의료기기산업협회",
+      "title": "[미래내일 일경험] 인턴 형 참여청년 모집",
+      "location": "강원 원주시",
+      "source": "saramin",
+      "market": "KR",
+      "deadline": "2026-12-07",
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "5660937c04a9eea3d238a43e30fb67bd9071525d": {
+      "company": "拓核教育",
+      "title": "韩语商务拓展实习生",
+      "location": "上海",
+      "source": "shixiseng",
+      "market": "CN",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "2b62d6e2507b07b8764c7276434df6dc2e28bebc": {
+      "company": "UPS KOREA",
+      "title": "Healthcare Sales Executive (육아휴직 대체 계약직)",
+      "location": "서울",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "70adaca1e4aa754d2e0118df6a5c10516e8a49e6": {
+      "company": "VALUE LiNK KOREA",
+      "title": "[강남/1년 후 전환검토] 외국계기업 무역CS 채용 (산휴대체)",
+      "location": "서울 / 서울 강남",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "fa39a29f8cc4260775db626c69b1e402c9ae917e": {
+      "company": "더파운더즈",
+      "title": "[프롬랩스] 글로벌 인플루언서 마케팅 채용전환형 인턴",
+      "location": "서울 / 서울 강남",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "f3ee5b31f7a77e69bcb35d41a102d9d7ebceb915": {
+      "company": "엠브레이스",
+      "title": "[외국계패션리테일기업] Accountant (1 year contract, 신입지원 가능)",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "b014681f8e734585276a244f3c8e06b3eda62b9c": {
+      "company": "폭스바겐파이낸셜서비스코리아",
+      "title": "IT Operation Associate",
+      "location": "서울 중구",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "2b1d10206b86c454011e2cdb5b750cb272f2debe": {
+      "company": "(주)키스템프그룹",
+      "title": "[경복궁역/성과급/워라벨] 유명 공기업 회계사무 채용",
+      "location": "서울 / 경기 / 인천",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "6330f038a788a3c49ec3f2f53524c3231959e1d3": {
+      "company": "Ecube Labs",
+      "title": "이큐브랩(Haulla) Global HR Manager (경력무관)",
+      "location": "서울 구로구",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "7cb869e14beb815ae09224afa126a1d08b964304": {
+      "company": "Ecube Labs",
+      "title": "이큐브랩(Haulla) Global HR Intern (경력무관)",
+      "location": "서울 구로구",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "e49b0cf6eb95d13261f2630dd5a24547de1ba369": {
+      "company": "Ecube Labs",
+      "title": "이큐브랩(Haulla) Global Operations Billing Intern (경력무관)",
+      "location": "서울 구로구",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "03f57997fd309781f1d5183fc6272651a6ac0844": {
+      "company": "Ecube Labs",
+      "title": "이큐브랩(Haulla) Global Operations Intern (경력무관)",
+      "location": "서울 구로구",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "6b992ae0f28dc128282778fea976e8610f501cd4": {
+      "company": "Ecube Labs",
+      "title": "이큐브랩(Haulla) Global Business Analyst Intern(신입)",
+      "location": "서울 구로구",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "9ebd2854abc5efc700c86c2644442cebf8b4cb4a": {
+      "company": "아데코코리아",
+      "title": "[Cartier/리치몬트코리아] Event Coordinator",
+      "location": "서울 / 서울 중구",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "026f8fdfd711b2fbffa97c6b0dadd7d4c8333ff9": {
+      "company": "크레돈컨설팅",
+      "title": "PV Associate _ 외국계 제약사 (송파구)",
+      "location": "서울 / 송파구",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "b51dd975c22d783f1f57412eca3fe2ecd931c063": {
+      "company": "(주)키스템프그룹",
+      "title": "[외국계/일본어] 유명 외국계 영업관리 채용",
+      "location": "서울 / 경기 / 인천",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "428e0d48e9bd1e76e30dfc101537fd032bb87aa8": {
+      "company": "ABTASIA",
+      "title": "[파파레서피/잉가] 패키지디자이너 (경력 1~2년)",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "c83454d050b8a9f108c38a270b59bbeece4b50fe": {
+      "company": "ABTASIA",
+      "title": "[파파레서피/잉가] 글로벌 MD 인턴 (채용 전환형)",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "cbb7054d36c74e00c04f14f350c54e868e86c675": {
+      "company": "퍼솔코리아",
+      "title": "[강남/오늘의집페이] Finance Operation 담당자 채용",
+      "location": "서울 / 서울 강남",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "c4dcf17e250ba4a381f3f45c0f12be49023f74c8": {
+      "company": "퍼솔코리아",
+      "title": "[글로벌 스킨케어 브랜드/강남] PR 홍보 마케팅 Assistant 채용",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "3c482850efed325d13c2a5d058d4617fb1c09154": {
+      "company": "퍼솔코리아",
+      "title": "[글로벌 스킨케어 브랜드/강남] 브랜드 마케터 Junior 채용",
+      "location": "서울 강남",
+      "source": "peoplenjob",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
+    },
+    "8b09b977ce3954b66e167225a18cd3e8b252b99c": {
+      "company": "RocketPunch company",
+      "title": "Untitled role",
+      "location": "Korea",
+      "source": "rocketpunch",
+      "market": "KR",
+      "deadline": null,
+      "firstSeen": "2026-12-04T13:41:03Z",
+      "lastSeen": "2026-12-04T13:41:03Z"
     }
   }
 }
